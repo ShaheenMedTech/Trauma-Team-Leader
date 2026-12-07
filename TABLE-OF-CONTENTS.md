@@ -2,9 +2,13 @@
 
 ## A Practical Guide to Major Trauma Resuscitation
 
+_Updated 2026-12-07 to match the 30 chapters in `manuscript/`. Part headings
+are the planning grouping from FINAL-STRUCTURE.md; they are not yet in the
+chapter files._
+
 ---
 
-# Part I — Understanding Major Trauma
+# Part I — Trauma Foundations
 
 ## Chapter 1 — The Major Trauma Patient
 
@@ -17,88 +21,82 @@
 
 # Part II — The Trauma Team
 
-## Chapter 5 — The Trauma Team
+## Chapter 5 — The Trauma Team and Team Activation
 
-## Chapter 6 — Trauma Team Activation
+## Chapter 6 — Roles and Responsibilities
 
-## Chapter 7 — Roles and Responsibilities
-
-## Chapter 8 — Team Briefing Before Patient Arrival
-
-## Chapter 9 — Communication During Resuscitation
+## Chapter 7 — Team Briefing Before Patient Arrival
 
 
 # Part III — The Trauma Team Leader
 
-## Chapter 10 — Who Is the Trauma Team Leader?
+## Chapter 8 — Who Is the Trauma Team Leader?
 
-## Chapter 11 — Responsibilities of the Trauma Team Leader
+## Chapter 9 — Responsibilities of the Trauma Team Leader
 
-## Chapter 12 — The Leader's Mental Model
-
-## Chapter 13 — Leading the Primary Survey
-
-## Chapter 14 — Decision-Making Under Pressure
-
-## Chapter 15 — Prioritisation and Delegation
-
-## Chapter 16 — Communication and Closed-Loop Communication
-
-## Chapter 17 — Common Leadership Errors
+## Chapter 10 — Leading the Primary Survey
 
 
-# Part IV — Trauma Resuscitation
+# Part IV — Clinical Resuscitation by System
 
-## Chapter 18 — Airway and Cervical Spine
+## Chapter 11 — Airway Management in Major Trauma
 
-## Chapter 19 — Breathing and Chest Trauma
+## Chapter 12 — Breathing and Chest Trauma
 
-## Chapter 20 — Circulation and Haemorrhage
+## Chapter 13 — Circulation and Haemorrhage
 
-## Chapter 21 — Disability and Traumatic Brain Injury
+## Chapter 14 — Disability, Neurological Assessment and Head Injury
 
-## Chapter 22 — Exposure and Environmental Control
+## Chapter 15 — Exposure, Environment and Temperature Control
 
-## Chapter 23 — Pelvic Trauma
+## Chapter 16 — Pelvic Trauma, Genitourinary Injury and Perineal Assessment
 
-## Chapter 24 — Extremity Trauma
-
-## Chapter 25 — Burns and Associated Trauma
-
-## Chapter 26 — Paediatric Trauma
-
-## Chapter 27 — Trauma in Pregnancy
+## Chapter 17 — Extremity Trauma and Limb Threats
 
 
-# Part V — Decisions Beyond the Resuscitation Room
+# Part V — Special Injuries and Populations
 
-## Chapter 28 — CT, Operating Theatre or Interventional Radiology?
+## Chapter 18 — Burns and Thermal Trauma
 
-## Chapter 29 — Massive Haemorrhage and Damage-Control Resuscitation
+## Chapter 19 — Paediatric Trauma
 
-## Chapter 30 — Handover and Transfer of Care
-
-## Chapter 31 — Documentation
-
-## Chapter 32 — When Resuscitation Ends
+## Chapter 20 — Pregnancy and Trauma
 
 
-# Part VI — Human Factors and Team Performance
+# Part VI — Leadership Skills During Resuscitation
 
-## Chapter 33 — Human Factors in Trauma
+## Chapter 21 — Prioritisation and Delegation
 
-## Chapter 34 — Situational Awareness
+## Chapter 22 — Communication and Closed-Loop Communication
 
-## Chapter 35 — Cognitive Errors and Cognitive Bias
+## Chapter 23 — Situational Awareness
 
-## Chapter 36 — Conflict and Difficult Team Dynamics
+## Chapter 24 — Anticipating the Next Problem
 
-## Chapter 37 — Trauma Team Debrief
-
-## Chapter 38 — Simulation and Team Training
+## Chapter 25 — Managing the Team During Crisis
 
 
-# Appendices
+# Part VII — Human Factors, Safety and Learning
+
+## Chapter 26 — Debriefing and Team Reflection
+
+## Chapter 27 — Team Performance and Human Factors
+
+## Chapter 28 — Error Management, Safety and Clinical Governance
+
+
+# Part VIII — Beyond the Resuscitation Room
+
+## Chapter 29 — Handover, Transfer, Complex Trauma and Resource Constraints
+
+- Handover and Transfer
+- Leading Complex and Multi-System Trauma
+- Leading in Resource-Limited and Constrained Environments
+
+## Chapter 30 — Leading the Trauma Team in Uncertain and Evolving Situations
+
+
+# Appendices (drafts in progress, not yet in the repository)
 
 ## Appendix A — Trauma Team Leader Cognitive Aid
 
@@ -113,4 +111,3 @@
 ## Appendix F — Trauma Debrief Template
 
 ## Appendix G — Simulation Scenarios
-

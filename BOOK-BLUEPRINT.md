@@ -49,17 +49,23 @@ team coordination, communication, and leadership of the major trauma patient.
 
 ## Major Sections
 
-### Part I — Understanding Major Trauma
+Current chapter-by-chapter structure: see FINAL-STRUCTURE.md.
 
-### Part II — The Trauma Team
+### Part I — Trauma Foundations (Chapters 1–4)
 
-### Part III — The Trauma Team Leader
+### Part II — The Trauma Team (Chapters 5–7)
 
-### Part IV — Trauma Resuscitation
+### Part III — The Trauma Team Leader (Chapters 8–10)
 
-### Part V — Decisions Beyond the Resuscitation Room
+### Part IV — Clinical Resuscitation by System (Chapters 11–17)
 
-### Part VI — Human Factors, Communication and Team Performance
+### Part V — Special Injuries and Populations (Chapters 18–20)
+
+### Part VI — Leadership Skills During Resuscitation (Chapters 21–25)
+
+### Part VII — Human Factors, Safety and Learning (Chapters 26–28)
+
+### Part VIII — Beyond the Resuscitation Room (Chapters 29–30)
 
 ### Appendices
 

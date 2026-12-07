@@ -1,13 +1,15 @@
 # Trauma Team Leader — Consolidation Plan
 
+_Updated 2026-12-07. Chapter numbers refer to the current 30 chapters in
+`manuscript/` (see FINAL-STRUCTURE.md). Sources are mapped in CONTENT-MAP.md;
+overlaps are listed in DUPLICATION-MAP.md._
+
 ## Purpose
 
-This document defines the execution plan for consolidating the existing
-manuscript into the approved 30-chapter architecture.
+This document tracks the work of turning the manuscript into a consolidated,
+non-repetitive book.
 
-No substantive content is deleted at this stage.
-
-Each existing section will be classified as:
+No substantive content is deleted. Each section is classified as:
 
 - KEEP — retain in its current canonical chapter
 - MERGE — merge with another section covering the same concept
@@ -16,574 +18,201 @@ Each existing section will be classified as:
 - REWRITE — preserve the substance while improving structure and reducing duplication
 - CREATE — new connective material required by the final architecture
 
+## Status Values
+
+- DONE — finished
+- PLACED — chapter is in its final position and numbered; text not yet de-duplicated
+- OPEN — work not started
+- DECISION NEEDED — the author must choose before work can start
+
 ---
 
-# Phase 1 — Leadership Core
+# Phase 0 — Rebuild Into 30 Chapters
 
-## Chapter 6 — The Trauma Team and Team Activation
+Completed 30 August 2026 (commits `117f4cc` to `d5abc1d`).
 
-Primary sources:
+- Chapter files renamed and renumbered 1–30.
+- Chapter 1 rewritten; Chapter 15 (Exposure) written new.
+- Chapter 5 built from the August consolidation of the trauma team and
+  activation drafts (commits `e298f7b`, `5cbe619`).
+- Chapter 28 formed by joining the error-management and clinical-governance drafts.
+- Chapter 29 formed by joining the handover, complex-trauma and
+  resource-limited drafts.
+- Earlier drafts moved to `archive/`.
 
-- 05-the-trauma-team.md
-- 06-trauma-team-activation.md
+Status: DONE
+
+---
+
+# Chapter Status
+
+| Ch | Title | Placement | De-duplication | Notes |
+|---|---|---|---|---|
+| 1 | The Major Trauma Patient | DONE | OPEN | New text; review archived old 01 (13,394 words) for material worth keeping |
+| 2 | First Minutes of Trauma Resuscitation | DONE | OPEN | Ends mid-chapter; restore the rest from archived old 02 |
+| 3 | Primary Survey: <C>ABCDE | DONE | OPEN | |
+| 4 | Secondary Survey and Definitive Assessment | DONE | OPEN | Ends mid-chapter; restore the rest from archived old 04 |
+| 5 | The Trauma Team and Team Activation | DONE | DONE (August) | Merged team + activation. Chapter heading reads "Trauma Team Activation"; file name says "The Trauma Team and Team Activation" |
+| 6 | Roles and Responsibilities | DONE | OPEN | |
+| 7 | Team Briefing Before Patient Arrival | DONE | OPEN | |
+| 8 | Who Is the Trauma Team Leader? | DONE | OPEN | Overlaps Ch 9 and Ch 10 |
+| 9 | Responsibilities of the Trauma Team Leader | DONE | OPEN | Overlaps Ch 8 |
+| 10 | Leading the Primary Survey | DONE | OPEN | Ends mid-chapter; no fuller draft in archive |
+| 11–20 | Clinical chapters | DONE | OPEN (light) | Keep clinical depth; cut repeated leadership theory only |
+| 21 | Prioritisation and Delegation | DONE | OPEN | |
+| 22 | Communication and Closed-Loop Communication | DONE | OPEN | Old "Communication During Resuscitation" never merged in |
+| 23 | Situational Awareness | DONE | OPEN | Section numbers still 17.x |
+| 24 | Anticipating the Next Problem | DONE | OPEN | |
+| 25 | Managing the Team During Crisis | DONE | OPEN | One section still numbered 19.1 |
+| 26 | Debriefing and Team Reflection | DONE | OPEN | Ends mid-chapter; no fuller draft in archive |
+| 27 | Team Performance and Human Factors | DONE | OPEN | |
+| 28 | Error Management, Safety and Clinical Governance | PLACED | OPEN | Joined chapter; internal repetition |
+| 29 | Handover, Transfer, Complex Trauma and Resource Constraints | PLACED | OPEN | Joined chapter (22,060 words); internal repetition; mixed section numbering |
+| 30 | Uncertain and Evolving Situations | DONE | OPEN | |
+
+---
+
+# Phase 1 — Decide on Chapters Not in the Manuscript
+
+Six drafts (about 41,000 words) are only in `archive/manuscript-pre-rebuild/`,
+and the planned closing chapter was never written. For each, choose: restore as
+a chapter, MERGE into an existing chapter, or keep in archive.
+
+## 1.1 The Leader's Mental Model
+Source: `12-the-leaders-mental-model.md` (6,596 words)
+Option: MERGE into Ch 8 or Ch 23, or restore after Ch 9.
+Status: DECISION NEEDED
+
+## 1.2 Decision-Making Under Pressure
+Source: `14-decision-making-under-pressure.md` (8,665 words)
+Option: restore in Part VI, or MERGE into Ch 30.
+Status: DECISION NEEDED
+
+## 1.3 Communication During Resuscitation
+Source: `09-communication-during-resuscitation.md` (5,080 words)
+Option: MERGE into Ch 22, as the August plan intended.
+Status: DECISION NEEDED
+
+## 1.4 Rare and High-Risk Scenarios
+Source: `26-leading-the-trauma-team-in-rare-and-high-risk-scenarios.md` (6,804 words)
+Option: restore in Part VIII.
+Status: DECISION NEEDED
+
+## 1.5 Special Populations (leadership)
+Source: `27-leading-the-trauma-team-in-special-populations.md` (7,056 words)
+Option: restore in Part V, or MOVE the paediatric and pregnancy sections into
+Chs 19–20 and keep older/frail, anticoagulation, obesity and disability as a
+new short chapter.
+Status: DECISION NEEDED
+
+## 1.6 Mass-Casualty and Disaster Incidents
+Source: `29-leading-the-trauma-team-in-mass-casualty-and-disaster-incidents.md` (6,873 words)
+Option: restore in Part VIII.
+Status: DECISION NEEDED
+
+## 1.7 Integrated Leadership Framework
+Source: none.
+Option: CREATE as a closing synthesis (See, Prioritise, Decide, Coordinate,
+Communicate, Anticipate, Reassess, Escalate, Transition) with no new theory.
+Status: DECISION NEEDED
+
+Restoring any of these changes the chapter count from 30. Renumber chapter
+files only once, after all Phase 1 decisions are made.
+
+---
+
+# Phase 2 — Joined Chapters
+
+## Chapter 28 — Error Management, Safety and Clinical Governance
+Action:
+- MERGE the repeated sections listed in DUPLICATION-MAP.md Part B
+  (speaking up ×3, cognitive bias ×2, safety pause ×2, handover ×2, escalation ×2).
+- Keep one introduction and one closing summary.
+- Consider REWRITE into two clear halves: safety during resuscitation, then
+  governance after it.
+Status: OPEN
+
+## Chapter 29 — Handover, Transfer, Complex Trauma and Resource Constraints
+Action:
+- Decide whether to split back into three chapters (29A, 29B, 29C) or keep
+  one chapter with three clearly headed parts.
+- Remove the repeated introductions, closing principles and checklists, or
+  keep one per part.
+- Renumber sections consistently.
+Status: DECISION NEEDED (split or keep), then OPEN
+
+---
+
+# Phase 3 — Leadership Core (Chapters 5–10)
 
 Action:
-
-- Merge the conceptual definition of the trauma team with activation.
-- Preserve activation criteria, escalation principles, preparation, and team composition.
-- Remove repeated introductory explanations of what a trauma team is.
-- Establish this chapter as the canonical location for team activation.
-
-Status: PLANNED
+- Ch 8 keeps leader identity and stance; MOVE duty lists to Ch 9.
+- Ch 8 §8 (primary survey walk-through): CROSS-REFERENCE Ch 10.
+- Chs 6, 8, 9: CROSS-REFERENCE Ch 21 for delegation and Ch 22 for
+  closed-loop communication.
+- Fix the Ch 5 chapter heading to match the agreed title.
+Status: OPEN
 
 ---
 
-## Chapter 7 — Roles and Responsibilities
-
-Primary source:
-
-- 07-roles-and-responsibilities.md
-
-Supporting sources:
-
-- 05-the-trauma-team.md
-- 06-trauma-team-activation.md
-- 11-responsibilities-of-the-trauma-team-leader.md
+# Phase 4 — Leadership Skills (Chapters 21–25)
 
 Action:
-
-- Establish role definitions and responsibility boundaries here.
-- Move generic role descriptions from other leadership chapters here.
-- Keep leader-specific accountability in Chapter 10.
-
-Status: PLANNED
+- Ch 22 is the only full explanation of closed-loop communication and call-outs.
+- Ch 23 §17.27–17.29 (next five minutes, if–then): CROSS-REFERENCE Ch 24.
+- Ch 25: keep crisis-specific behaviour; CROSS-REFERENCE Ch 22 and Ch 27 for theory.
+- Renumber Ch 23 sections (17.x → 23.x) and Ch 25 §19.1.
+Status: OPEN
 
 ---
 
-## Chapter 8 — Team Briefing Before Patient Arrival
-
-Primary source:
-
-- 08-team-briefing-before-patient-arrival.md
-
-Supporting sources:
-
-- 06-trauma-team-activation.md
-- 07-roles-and-responsibilities.md
+# Phase 5 — Human Factors, Safety and Learning (Chapters 26–28)
 
 Action:
-
-- Keep briefing as the canonical pre-arrival leadership process.
-- Remove repeated preparation material from activation and role chapters.
-- Preserve operational checklists and anticipatory preparation.
-
-Status: PLANNED
+- Ch 27 is canonical for cognitive bias, speaking up and psychological safety.
+- Ch 26 and Ch 28 apply them; CROSS-REFERENCE Ch 27.
+Status: OPEN
 
 ---
 
-## Chapter 9 — Who Is the Trauma Team Leader?
-
-Primary source:
-
-- 10-who-is-the-trauma-team-leader.md
-
-Supporting sources:
-
-- 05-the-trauma-team.md
-- 11-responsibilities-of-the-trauma-team-leader.md
+# Phase 6 — Beyond the Resuscitation Room (Chapters 29–30)
 
 Action:
-
-- Define identity, authority, leadership position, and scope.
-- Avoid repeating detailed responsibilities.
-- Detailed responsibilities belong in Chapter 10.
-
-Status: PLANNED
+- Ch 30: keep uncertainty-specific leadership; CROSS-REFERENCE Ch 23, 24 and
+  29B for awareness, anticipation and the complex-trauma model.
+- One "Reassessment After Every Major Intervention" section in the book
+  (currently in Chs 23, 28, 29B and 30).
+Status: OPEN
 
 ---
 
-## Chapter 10 — Responsibilities of the Trauma Team Leader
-
-Primary source:
-
-- 11-responsibilities-of-the-trauma-team-leader.md
-
-Supporting sources:
-
-- 07-roles-and-responsibilities.md
-- 10-who-is-the-trauma-team-leader.md
+# Phase 7 — Clinical Chapters (11–20)
 
 Action:
-
-- Establish this as the canonical chapter for leader responsibilities.
-- Merge repeated responsibility lists.
-- Preserve operational leadership duties.
-
-Status: PLANNED
+- Keep clinical content.
+- Shorten repeated "shared mental model", "closed loop" and "common
+  leadership errors" passages to brief applications with cross-references.
+Status: OPEN
 
 ---
 
-## Chapter 11 — The Leader's Mental Model
-
-Primary source:
-
-- 12-the-leaders-mental-model.md
-
-Supporting sources:
-
-- 17-situational-awareness.md
-- 18-anticipating-the-next-problem.md
-- 14-decision-making-under-pressure.md
-
-Action:
-
-- Establish the overarching cognitive model.
-- Keep detailed situational-awareness material in Chapter 16.
-- Keep detailed anticipation material in Chapter 17.
-- Keep decision-making mechanisms in Chapter 13.
-
-Status: PLANNED
-
----
-
-## Chapter 12 — Leading the Primary Survey
-
-Primary source:
-
-- 13-leading-the-primary-survey.md
-
-Supporting sources:
-
-- 03-primary-survey-cABCDE.md
-- 06-airway-management.md
-- 07-breathing-and-chest-trauma.md
-- 08-disability-and-head-injury.md
-- 05-circulation-and-haemorrhage.md
-
-Action:
-
-- Preserve the clinical primary-survey chapters as clinical reference material.
-- Make Chapter 12 specifically about the leader's role while the survey is performed.
-- Avoid duplicating clinical assessment algorithms.
-- Use cross-references to clinical chapters.
-
-Status: PLANNED
-
----
-
-# Phase 2 — Leadership During Resuscitation
-
-## Chapter 13 — Decision-Making Under Pressure
-
-Primary source:
-
-- 14-decision-making-under-pressure.md
-
-Supporting sources:
-
-- 12-the-leaders-mental-model.md
-- 17-situational-awareness.md
-- 18-anticipating-the-next-problem.md
-- 30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
-Action:
-
-- Establish decision-making as the canonical location for cognitive decision processes.
-- Avoid duplicating uncertainty-management material.
-- Preserve practical decision frameworks and case-based reasoning.
-
-Status: PLANNED
-
----
-
-## Chapter 14 — Prioritisation and Delegation
-
-Primary source:
-
-- 15-prioritisation-and-delegation.md
-
-Supporting sources:
-
-- 11-responsibilities-of-the-trauma-team-leader.md
-- 16-communication-and-closed-loop-communication.md
-- 19-managing-the-team-during-crisis.md
-
-Action:
-
-- Keep prioritisation and delegation together.
-- Move communication mechanics to Chapter 15.
-- Preserve delegation language, task allocation, escalation, and reprioritisation.
-
-Status: PLANNED
-
----
-
-## Chapter 15 — Communication and Closed-Loop Communication
-
-Primary sources:
-
-- 09-communication-during-resuscitation.md
-- 16-communication-and-closed-loop-communication.md
-
-Supporting sources:
-
-- 15-prioritisation-and-delegation.md
-- 19-managing-the-team-during-crisis.md
-- 24-leading-the-trauma-team-through-handover-and-transfer.md
-
-Action:
-
-- Merge both communication chapters.
-- Establish one canonical explanation of closed-loop communication.
-- Preserve call-outs, check-backs, read-backs, speaking-up, handover communication,
-  communication during procedures, and communication with other specialties.
-- Convert repeated examples into application examples rather than repeated theory.
-
-Status: PLANNED
-
----
-
-## Chapter 16 — Situational Awareness
-
-Primary source:
-
-- 17-situational-awareness.md
-
-Supporting sources:
-
-- 12-the-leaders-mental-model.md
-- 18-anticipating-the-next-problem.md
-- 19-managing-the-team-during-crisis.md
-- 21-team-performance-and-human-factors.md
-
-Action:
-
-- Establish situational awareness as the canonical cognitive monitoring framework.
-- Preserve perception, comprehension, projection, environmental awareness,
-  information management, and loss of situational awareness.
-- Cross-reference anticipation rather than duplicating it.
-
-Status: PLANNED
-
----
-
-## Chapter 17 — Anticipating the Next Problem
-
-Primary source:
-
-- 18-anticipating-the-next-problem.md
-
-Supporting sources:
-
-- 12-the-leaders-mental-model.md
-- 17-situational-awareness.md
-- 30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
-Action:
-
-- Keep anticipation as a distinct leadership competency.
-- Preserve the anticipation loop, forward scan, failure anticipation,
-  exit planning, and contingency preparation.
-- Avoid repeating general situational-awareness theory.
-
-Status: PLANNED
-
----
-
-## Chapter 18 — Managing the Team During Crisis
-
-Primary source:
-
-- 19-managing-the-team-during-crisis.md
-
-Supporting sources:
-
-- 15-prioritisation-and-delegation.md
-- 16-communication-and-closed-loop-communication.md
-- 21-team-performance-and-human-factors.md
-
-Action:
-
-- Focus on leadership during acute deterioration and team crisis.
-- Move generic communication theory to Chapter 15.
-- Move generic human-factors theory to Chapter 19.
-- Preserve crisis-specific leadership behaviours.
-
-Status: PLANNED
-
----
-
-## Chapter 19 — Team Performance and Human Factors
-
-Primary source:
-
-- 21-team-performance-and-human-factors.md
-
-Supporting sources:
-
-- 17-situational-awareness.md
-- 19-managing-the-team-during-crisis.md
-- 22-error-management-and-safety.md
-
-Action:
-
-- Establish canonical human-factors content here.
-- Preserve cognitive load, team dynamics, authority gradients,
-  psychological safety, fatigue, distraction, and performance degradation.
-- Avoid repeating crisis-management procedures.
-
-Status: PLANNED
-
----
-
-## Chapter 20 — Debriefing and Team Reflection
-
-Primary source:
-
-- 20-debriefing-and-team-reflection.md
-
-Supporting sources:
-
-- 21-team-performance-and-human-factors.md
-- 22-error-management-and-safety.md
-- 23-clinical-governance-and-accountability.md
-
-Action:
-
-- Preserve debriefing methodology.
-- Separate immediate hot debrief from formal reflective processes.
-- Cross-reference governance and error-management material.
-
-Status: PLANNED
-
----
-
-# Phase 3 — Safety, Governance and Transitions
-
-## Chapter 21 — Error Management and Safety
-
-Primary source:
-
-- 22-error-management-and-safety.md
-
-Supporting sources:
-
-- 21-team-performance-and-human-factors.md
-- 20-debriefing-and-team-reflection.md
-
-Action:
-
-- Establish canonical safety and error-management content.
-- Preserve error recognition, mitigation, reporting, recovery,
-  cognitive errors, and safety behaviours.
-
-Status: PLANNED
-
----
-
-## Chapter 22 — Clinical Governance and Accountability
-
-Primary source:
-
-- 23-clinical-governance-and-accountability.md
-
-Supporting sources:
-
-- 22-error-management-and-safety.md
-- 20-debriefing-and-team-reflection.md
-
-Action:
-
-- Preserve governance, accountability, documentation, audit,
-  quality improvement, and professional responsibility.
-
-Status: PLANNED
-
----
-
-## Chapter 23 — Handover and Transfer
-
-Primary source:
-
-- 24-leading-the-trauma-team-through-handover-and-transfer.md
-
-Supporting sources:
-
-- 09-communication-during-resuscitation.md
-- 16-communication-and-closed-loop-communication.md
-
-Action:
-
-- Establish transfer and handover as the canonical transition process.
-- Preserve structured handover, transfer preparation, destination planning,
-  communication, and failure anticipation.
-
-Status: PLANNED
-
----
-
-## Chapter 24 — Leading Complex and Multi-System Trauma
-
-Primary source:
-
-- 25-leading-the-trauma-team-in-complex-and-multi-system-trauma.md
-
-Supporting sources:
-
-- 12-the-leaders-mental-model.md
-- 14-decision-making-under-pressure.md
-- 15-prioritisation-and-delegation.md
-- 17-situational-awareness.md
-- 18-anticipating-the-next-problem.md
-- 30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
-Action:
-
-- Preserve complex-trauma leadership applications.
-- Remove duplicated generic leadership theory.
-- Keep clinical complexity, competing threats, multiple specialists,
-  persistent shock, diagnostic time-out, and integrated decision-making.
-
-Status: PLANNED
-
----
-
-# Phase 4 — Advanced Trauma Leadership
-
-## Chapter 25 — Rare and High-Risk Scenarios
-
-Primary source:
-
-- 26-leading-the-trauma-team-in-rare-and-high-risk-scenarios.md
-
-Action:
-
-- Preserve scenario-specific leadership.
-- Avoid recreating generic leadership frameworks.
-
-Status: PLANNED
-
----
-
-## Chapter 26 — Special Populations
-
-Primary sources:
-
-- 27-leading-the-trauma-team-in-special-populations.md
-- Paediatric Trauma
-- Pregnancy and Trauma
-
-Action:
-
-- Integrate population-specific leadership considerations.
-- Preserve clinical depth.
-- Avoid duplicating general paediatric or obstetric trauma assessment.
-
-Status: PLANNED
-
----
-
-## Chapter 27 — Resource-Limited and Constrained Environments
-
-Primary source:
-
-- 28-leading-the-trauma-team-in-resource-limited-and-constrained-environments.md
-
-Action:
-
-- Preserve resource limitation, adaptation, prioritisation, escalation,
-  equipment constraints, staffing constraints, and transfer issues.
-
-Status: PLANNED
-
----
-
-## Chapter 28 — Mass-Casualty and Disaster Incidents
-
-Primary source:
-
-- 29-leading-the-trauma-team-in-mass-casualty-and-disaster-incidents.md
-
-Action:
-
-- Preserve disaster leadership, triage, command structure,
-  resource allocation, surge management, and transition from individual
-  patient leadership to incident leadership.
-
-Status: PLANNED
-
----
-
-## Chapter 29 — Uncertain and Evolving Situations
-
-Primary source:
-
-- 30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
-Supporting sources:
-
-- 14-decision-making-under-pressure.md
-- 16-situational-awareness.md
-- 18-anticipating-the-next-problem.md
-- 25-leading-the-trauma-team-in-complex-and-multi-system-trauma.md
-
-Action:
-
-- Preserve uncertainty-specific leadership.
-- Remove generic decision-making and anticipation theory already established
-  in earlier chapters.
-- Focus on evolving information, changing priorities, ambiguity,
-  incomplete data, and dynamic plans.
-
-Status: PLANNED
-
----
-
-## Chapter 30 — The Trauma Team Leader — Integrated Leadership Framework
-
-Sources:
-
-- All preceding leadership chapters.
-
-Action:
-
-- Do not duplicate entire chapters.
-- Create an integrated framework synthesising:
-  - See
-  - Prioritise
-  - Coordinate
-  - Anticipate
-  - Reassess
-  - Escalate
-  - Transfer
-
-Status: PLANNED
-
----
-
-# Clinical Reference Integration
-
-The following clinical chapters remain substantive reference material:
-
-- Airway Management in Major Trauma
-- Breathing and Chest Trauma
-- Disability, Neurological Assessment and Head Injury
-- Pelvic Trauma, Genitourinary Injury and Perineal Assessment
-- Extremity Trauma and Limb Threats
-- Burns and Thermal Trauma
-- Paediatric Trauma
-- Pregnancy and Trauma
-
-They should not be mechanically deleted.
-
-Their leadership-relevant material will be referenced from the leadership chapters.
+# Phase 8 — Finishing
+
+| Task | Status |
+|---|---|
+| Finish Chapters 2, 4, 10 and 26, which end mid-chapter | OPEN |
+| Add Part headings to the manuscript (or the build) | OPEN |
+| Fix section numbering in Chs 23, 25 and 29 | OPEN |
+| References: 22 of 30 chapters have no References section, Ch 1 has a placeholder, and Chs 3, 5, 6, 8, 9, 21 and 22 have lists still to verify | OPEN |
+| Appendices A–G | IN PROGRESS (drafts not yet in the repository) |
+| Update README project-structure tree to list all planning documents and `archive/` | OPEN |
 
 ---
 
 # Execution Rules
 
 1. Do not delete source files before consolidation is verified.
-2. Do not renumber manuscript files until the architecture is stable.
+2. Renumber chapter files only once, after all Phase 1 decisions.
 3. Do not remove substantive clinical content.
 4. Do not duplicate complete explanations across chapters.
 5. Establish one canonical location for every major leadership concept.
@@ -594,6 +223,4 @@ Their leadership-relevant material will be referenced from the leadership chapte
    - run structural checks,
    - inspect the diff,
    - commit the change.
-10. The original `main` branch remains untouched until the entire restructuring
-    has been reviewed.
-
+10. Do consolidation work on a branch and review it before merging into `main`.
