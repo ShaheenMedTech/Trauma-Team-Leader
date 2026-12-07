@@ -1659,3 +1659,21 @@ That is the essence of anticipatory trauma leadership:
 > Act decisively.
 > Reassess continuously.
 > Stay one step ahead.**
+
+## References
+
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. Rossaint R, Afshari A, Bouillon B, Cerny V, Cimpoesu D, Curry N, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. *Crit Care*. 2023;27(1):80. doi:10.1186/s13054-023-04327-7
+
+4. National Institute for Health and Care Excellence. *Head injury: assessment and early management*. NICE guideline NG232. London: NICE; 18 May 2023. Available from: https://www.nice.org.uk/guidance/ng232
+
+5. Ahmad I, El-Boghdadly K, Iliff HA, Dua G, Higgs A, Huntington M, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. *Br J Anaesth*. 2026;136(1):283–307 (published online November 2025). doi:10.1016/j.bja.2025.10.006
+
+6. Endsley MR. Toward a theory of situation awareness in dynamic systems. *Hum Factors*. 1995;37(1):32–64. doi:10.1518/001872095779049543
+
+7. Croskerry P. The importance of cognitive errors in diagnosis and strategies to minimize them. *Acad Med*. 2003;78(8):775–780. doi:10.1097/00001888-200308000-00003
+
+8. Ford K, Menchine M, Burner E, Arora S, Inaba K, Demetriades D, et al. Leadership and teamwork in trauma and resuscitation. *West J Emerg Med*. 2016;17(5):549–556. doi:10.5811/westjem.2016.7.29812

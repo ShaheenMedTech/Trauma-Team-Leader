@@ -1876,21 +1876,37 @@ It is to ensure that the right information reaches the right person, at the righ
 
 # References
 
-1. Advanced Trauma Life Support (ATLS): Student Course Manual. American College of Surgeons Committee on Trauma.
-2. National Institute for Health and Care Excellence. Major Trauma: Assessment and Initial Management. NICE guideline NG39.
-3. National Institute for Health and Care Excellence. Major Trauma: Service Delivery. NICE guideline NG40.
-4. World Health Organization. Guidelines for Essential Trauma Care.
-5. World Health Organization. Trauma Care Systems.
-6. Agency for Healthcare Research and Quality. TeamSTEPPS: Team Strategies and Tools to Enhance Performance and Patient Safety.
-7. Gawande AA, Zinner MJ, Studdert DM, Brennan TA. Analysis of errors reported by surgeons at three teaching hospitals. Surgery.
-8. Manser T. Teamwork and patient safety in dynamic domains of healthcare: a review of the literature. Acta Anaesthesiologica Scandinavica.
-9. Salas E, Sims DE, Burke CS. Is there a "Big Five" in teamwork? Small Group Research.
-10. Flin R, O'Connor P, Crichton M. Safety at the Sharp End: A Guide to Non-Technical Skills.
-11. Catchpole KR, Dale TJ, Hirst DG, Smith JP, Giddings TAE. A multicentre trial of aviation-style training for surgical teams. Journal of Patient Safety.
-12. Brindley PG, Reynolds SF. Improving verbal communication in critical care medicine. Journal of Critical Care.
-13. Sutcliffe KM, Lewton E, Rosenthal MM. Communication failures: an insidious contributor to medical mishaps. Academic Medicine.
-14. Reader TW, Flin R, Cuthbertson BH. Communication skills and error in the intensive care unit. Current Opinion in Critical Care.
-15. Lingard L, Espin S, Whyte S, et al. Communication failures in the operating room: an observational classification of recurrent types and effects. Quality and Safety in Health Care.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. National Institute for Health and Care Excellence. *Major trauma: service delivery*. NICE guideline NG40. London: NICE; 17 February 2016. Available from: https://www.nice.org.uk/guidance/ng40
+
+4. Mock C, Lormand JD, Goosen J, Joshipura M, Peden M. *Guidelines for Essential Trauma Care*. Geneva: World Health Organization; 2004. ISBN 92-4-154640-9.
+
+5. Agency for Healthcare Research and Quality. *TeamSTEPPS 3.0: Team Strategies and Tools to Enhance Performance and Patient Safety*. Rockville, MD: AHRQ; 2023. Available from: https://www.ahrq.gov/teamstepps-program/
+
+6. Härgestam M, Lindkvist M, Brulin C, Jacobsson M, Hultin M. Communication in interdisciplinary teams: exploring closed-loop communication during in situ trauma team training. *BMJ Open*. 2013;3(10):e003525. doi:10.1136/bmjopen-2013-003525
+
+7. El-Shafy IA, Delgado J, Akerman M, Bullaro F, Christopherson NAM, Prince JM. Closed-loop communication improves task completion in pediatric trauma resuscitation. *J Surg Educ*. 2018;75(1):58–64. doi:10.1016/j.jsurg.2017.06.025
+
+8. Gawande AA, Zinner MJ, Studdert DM, Brennan TA. Analysis of errors reported by surgeons at three teaching hospitals. *Surgery*. 2003;133(6):614–621. doi:10.1067/msy.2003.169
+
+9. Manser T. Teamwork and patient safety in dynamic domains of healthcare: a review of the literature. *Acta Anaesthesiol Scand*. 2009;53(2):143–151. doi:10.1111/j.1399-6576.2008.01717.x
+
+10. Salas E, Sims DE, Burke CS. Is there a "Big Five" in teamwork? *Small Group Res*. 2005;36(5):555–599. doi:10.1177/1046496405277134
+
+11. Flin R, O'Connor P, Crichton M. *Safety at the Sharp End: A Guide to Non-Technical Skills*. Aldershot: Ashgate; 2008. ISBN 978-0-7546-4600-6.
+
+12. Catchpole K, Dale T, Hirst D, Smith J, Giddings T. A multicenter trial of aviation-style training for surgical teams. *J Patient Saf*. 2010;6(3):180–186. doi:10.1097/PTS.0b013e3181f100ea
+
+13. Brindley PG, Reynolds SF. Improving verbal communication in critical care medicine. *J Crit Care*. 2011;26(2):155–159. doi:10.1016/j.jcrc.2011.03.004
+
+14. Sutcliffe KM, Lewton E, Rosenthal MM. Communication failures: an insidious contributor to medical mishaps. *Acad Med*. 2004;79(2):186–194. doi:10.1097/00001888-200402000-00019
+
+15. Reader TW, Flin R, Cuthbertson BH. Communication skills and error in the intensive care unit. *Curr Opin Crit Care*. 2007;13(6):732–736. doi:10.1097/MCC.0b013e3282f1bb0e
+
+16. Lingard L, Espin S, Whyte S, Regehr G, Baker GR, Reznick R, et al. Communication failures in the operating room: an observational classification of recurrent types and effects. *Qual Saf Health Care*. 2004;13(5):330–334. doi:10.1136/qshc.2003.008425
 
 ---
 

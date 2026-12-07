@@ -931,3 +931,18 @@ CT considered
 Patient deteriorates
       ↓
 Transfer to theatre
+```
+
+## References
+
+1. Rudolph JW, Simon R, Dufresne RL, Raemer DB. There's no such thing as "nonjudgmental" debriefing: a theory and method for debriefing with good judgment. *Simul Healthc*. 2006;1(1):49–55. doi:10.1097/01266021-200600110-00006
+
+2. Tannenbaum SI, Cerasoli CP. Do team and individual debriefs enhance performance? A meta-analysis. *Hum Factors*. 2013;55(1):231–245. doi:10.1177/0018720812448394
+
+3. Kessler DO, Cheng A, Mullan PC. Debriefing in the emergency department after clinical events: a practical guide. *Ann Emerg Med*. 2015;65(6):690–698. doi:10.1016/j.annemergmed.2014.10.019
+
+4. Edmondson A. Psychological safety and learning behavior in work teams. *Adm Sci Q*. 1999;44(2):350–383. doi:10.2307/2666999
+
+5. Flin R, O'Connor P, Crichton M. *Safety at the Sharp End: A Guide to Non-Technical Skills*. Aldershot: Ashgate; 2008. ISBN 978-0-7546-4600-6.
+
+6. Agency for Healthcare Research and Quality. *TeamSTEPPS 3.0: Team Strategies and Tools to Enhance Performance and Patient Safety*. Rockville, MD: AHRQ; 2023. Available from: https://www.ahrq.gov/teamstepps-program/

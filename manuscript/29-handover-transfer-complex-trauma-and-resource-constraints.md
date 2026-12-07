@@ -6941,3 +6941,27 @@ The leader asks:
 That is adaptive trauma leadership.
 
 That is safe leadership under constraint.
+
+## References
+
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. National Institute for Health and Care Excellence. *Major trauma: service delivery*. NICE guideline NG40. London: NICE; 17 February 2016. Available from: https://www.nice.org.uk/guidance/ng40
+
+4. Rossaint R, Afshari A, Bouillon B, Cerny V, Cimpoesu D, Curry N, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. *Crit Care*. 2023;27(1):80. doi:10.1186/s13054-023-04327-7
+
+5. Ditzel RM Jr, Anderson JL, Eisenhart WJ, Rankin CJ, DeFeo DR, Oak S, et al. A review of transfusion- and trauma-induced hypocalcemia: is it time to change the lethal triad to the lethal diamond? *J Trauma Acute Care Surg*. 2020;88(3):434–439. doi:10.1097/TA.0000000000002570
+
+6. National Institute for Health and Care Excellence. *Head injury: assessment and early management*. NICE guideline NG232. London: NICE; 18 May 2023. Available from: https://www.nice.org.uk/guidance/ng232
+
+7. Carney N, Totten AM, O'Reilly C, Ullman JS, Hawryluk GW, Bell MJ, et al. Guidelines for the management of severe traumatic brain injury, fourth edition. *Neurosurgery*. 2017;80(1):6–15. doi:10.1227/NEU.0000000000001432
+
+8. Iedema R, Ball C, Daly B, Young J, Green T, Middleton PM, et al. Design and trial of a new ambulance-to-emergency department handover protocol: 'IMIST-AMBO'. *BMJ Qual Saf*. 2012;21(8):627–633. doi:10.1136/bmjqs-2011-000766
+
+9. Starmer AJ, Spector ND, Srivastava R, West DC, Rosenbluth G, Allen AD, et al. Changes in medical errors after implementation of a handoff program. *N Engl J Med*. 2014;371(19):1803–1812. doi:10.1056/NEJMsa1405556
+
+10. Intensive Care Society, Faculty of Intensive Care Medicine. *Guidance on the Transfer of the Critically Ill Adult*. London: ICS/FICM; 2019. Available from: https://ics.ac.uk/resource/transfer-critically-adult.html
+
+11. NHS England. *Clinical Guidelines for Major Incidents and Mass Casualty Events*. Version 2. London: NHS England; September 2020. Available from: https://www.england.nhs.uk/publication/clinical-guidelines-for-major-incidents-and-mass-casualty-events/

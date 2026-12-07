@@ -3100,3 +3100,31 @@ The leader's role is to make that possible.
 > **Good trauma leadership turns individual expertise into coordinated performance.**
 
 > **Human factors turns coordinated performance into reliable patient care.**
+
+## References
+
+1. Flin R, O'Connor P, Crichton M. *Safety at the Sharp End: A Guide to Non-Technical Skills*. Aldershot: Ashgate; 2008. ISBN 978-0-7546-4600-6.
+
+2. Salas E, Sims DE, Burke CS. Is there a "Big Five" in teamwork? *Small Group Res*. 2005;36(5):555–599. doi:10.1177/1046496405277134
+
+3. Manser T. Teamwork and patient safety in dynamic domains of healthcare: a review of the literature. *Acta Anaesthesiol Scand*. 2009;53(2):143–151. doi:10.1111/j.1399-6576.2008.01717.x
+
+4. Reader TW, Flin R, Cuthbertson BH. Team leadership in the intensive care unit: the perspective of specialists. *Crit Care Med*. 2011;39(7):1683–1691. doi:10.1097/CCM.0b013e318218a4c7
+
+5. LeBlanc VR. The effects of acute stress on performance: implications for health professions education. *Acad Med*. 2009;84(10 Suppl):S25–S33. doi:10.1097/ACM.0b013e3181b37b8f
+
+6. Arora S, Sevdalis N, Nestel D, Woloshynowych M, Darzi A, Kneebone R. The impact of stress on surgical performance: a systematic review of the literature. *Surgery*. 2010;147(3):318–330. doi:10.1016/j.surg.2009.10.007
+
+7. Krage R, Zwaan L, Tjon Soei Len L, Kolenbrander MW, van Groeningen D, Loer SA, et al. Relationship between non-technical skills and technical performance during cardiopulmonary resuscitation: does stress have an influence? *Emerg Med J*. 2017;34(11):728–733. doi:10.1136/emermed-2016-205754
+
+8. Hughes KM, Benenson RS, Krichten AE, Clancy KD, Ryan JP, Hammond C. A crew resource management program tailored to trauma resuscitation improves team behavior and communication. *J Am Coll Surg*. 2014;219(3):545–551. doi:10.1016/j.jamcollsurg.2014.03.049
+
+9. Fernandez R, Rosenman ED, Olenick J, Misisco A, Brolliar SM, Chipman AK, et al. Simulation-based team leadership training improves team leadership during actual trauma resuscitations: a randomized controlled trial. *Crit Care Med*. 2020;48(1):73–82. doi:10.1097/CCM.0000000000004077
+
+10. Edmondson A. Psychological safety and learning behavior in work teams. *Adm Sci Q*. 1999;44(2):350–383. doi:10.2307/2666999
+
+11. Croskerry P. The importance of cognitive errors in diagnosis and strategies to minimize them. *Acad Med*. 2003;78(8):775–780. doi:10.1097/00001888-200308000-00003
+
+12. Catchpole K, Dale T, Hirst D, Smith J, Giddings T. A multicenter trial of aviation-style training for surgical teams. *J Patient Saf*. 2010;6(3):180–186. doi:10.1097/PTS.0b013e3181f100ea
+
+13. Georgiou A, Lockey DJ. The performance and assessment of hospital trauma teams. *Scand J Trauma Resusc Emerg Med*. 2010;18:66. doi:10.1186/1757-7241-18-66

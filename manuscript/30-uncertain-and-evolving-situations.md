@@ -1888,3 +1888,20 @@ REVISE PLAN
 ANTICIPATE
    ↓
 ACT AGAIN
+```
+
+## References
+
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. Croskerry P. The importance of cognitive errors in diagnosis and strategies to minimize them. *Acad Med*. 2003;78(8):775–780. doi:10.1097/00001888-200308000-00003
+
+4. Graber ML, Franklin N, Gordon R. Diagnostic error in internal medicine. *Arch Intern Med*. 2005;165(13):1493–1499. doi:10.1001/archinte.165.13.1493
+
+5. Simpkin AL, Schwartzstein RM. Tolerating uncertainty: the next medical revolution? *N Engl J Med*. 2016;375(18):1713–1715. doi:10.1056/NEJMp1606402
+
+6. Endsley MR. Toward a theory of situation awareness in dynamic systems. *Hum Factors*. 1995;37(1):32–64. doi:10.1518/001872095779049543
+
+7. Flin R, O'Connor P, Crichton M. *Safety at the Sharp End: A Guide to Non-Technical Skills*. Aldershot: Ashgate; 2008. ISBN 978-0-7546-4600-6.

@@ -1888,3 +1888,22 @@ A useful mental picture is:
                        │
                        ▼
                     DESTINATION
+```
+
+## References
+
+1. Endsley MR. Toward a theory of situation awareness in dynamic systems. *Hum Factors*. 1995;37(1):32–64. doi:10.1518/001872095779049543
+
+2. Flin R, O'Connor P, Crichton M. *Safety at the Sharp End: A Guide to Non-Technical Skills*. Aldershot: Ashgate; 2008. ISBN 978-0-7546-4600-6.
+
+3. Manser T. Teamwork and patient safety in dynamic domains of healthcare: a review of the literature. *Acta Anaesthesiol Scand*. 2009;53(2):143–151. doi:10.1111/j.1399-6576.2008.01717.x
+
+4. Croskerry P. The importance of cognitive errors in diagnosis and strategies to minimize them. *Acad Med*. 2003;78(8):775–780. doi:10.1097/00001888-200308000-00003
+
+5. Graber ML, Franklin N, Gordon R. Diagnostic error in internal medicine. *Arch Intern Med*. 2005;165(13):1493–1499. doi:10.1001/archinte.165.13.1493
+
+6. Ford K, Menchine M, Burner E, Arora S, Inaba K, Demetriades D, et al. Leadership and teamwork in trauma and resuscitation. *West J Emerg Med*. 2016;17(5):549–556. doi:10.5811/westjem.2016.7.29812
+
+7. Hjortdahl M, Ringen AH, Naess AC, Wisborg T. Leadership is the essential non-technical skill in the trauma team: results of a qualitative study. *Scand J Trauma Resusc Emerg Med*. 2009;17:48. doi:10.1186/1757-7241-17-48
+
+8. Edmondson A. Psychological safety and learning behavior in work teams. *Adm Sci Q*. 1999;44(2):350–383. doi:10.2307/2666999
