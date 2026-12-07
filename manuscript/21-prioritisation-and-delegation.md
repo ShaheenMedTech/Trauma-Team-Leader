@@ -2059,22 +2059,26 @@ The quality of trauma leadership is therefore measured not by how many tasks the
 
 ## References
 
-1. American College of Surgeons Committee on Trauma. ATLS®: Advanced Trauma Life Support Student Course Manual. Latest available edition.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
 
-2. European Resuscitation Council. European Resuscitation Council Guidelines. Current edition.
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
 
-3. Rossaint R, Bouillon B, Cerny V, et al. The European guideline on management of major bleeding and coagulopathy following trauma. Critical Care.
+3. National Institute for Health and Care Excellence. *Major trauma: service delivery*. NICE guideline NG40. London: NICE; 17 February 2016. Available from: https://www.nice.org.uk/guidance/ng40
 
-4. Spahn DR, Bouillon B, Cerny V, et al. Management of bleeding and coagulopathy following major trauma: an updated European guideline. Critical Care.
+4. Rossaint R, Afshari A, Bouillon B, Cerny V, Cimpoesu D, Curry N, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. *Crit Care*. 2023;27(1):80. doi:10.1186/s13054-023-04327-7
 
-5. National Institute for Health and Care Excellence. Major Trauma: Assessment and Initial Management. NICE Guideline NG39.
+5. Tiel Groenestege-Kreb D, van Maarseveen O, Leenen L. Trauma team. *Br J Anaesth*. 2014;113(2):258–265. doi:10.1093/bja/aeu236
 
-6. National Institute for Health and Care Excellence. Major Trauma: Service Delivery. NICE Guideline NG40.
+6. Hjortdahl M, Ringen AH, Naess AC, Wisborg T. Leadership is the essential non-technical skill in the trauma team: results of a qualitative study. *Scand J Trauma Resusc Emerg Med*. 2009;17:48. doi:10.1186/1757-7241-17-48
 
-7. World Health Organization. Guidelines and resources relevant to trauma and emergency care.
+7. Ford K, Menchine M, Burner E, Arora S, Inaba K, Demetriades D, et al. Leadership and teamwork in trauma and resuscitation. *West J Emerg Med*. 2016;17(5):549–556. doi:10.5811/westjem.2016.7.29812
 
-8. Trauma Quality Improvement Program. Best practice guidance and resources for trauma care.
+8. Leeper WR, Leeper TJ, Vogt KN, Charyk-Stewart T, Gray DK, Parry NG. The role of trauma team leaders in missed injuries: does specialty matter? *J Trauma Acute Care Surg*. 2013;75(3):387–390. doi:10.1097/TA.0b013e31829cfa32
 
-9. American College of Surgeons Committee on Trauma. Resources for trauma team organisation, resuscitation and team performance.
+9. Fernandez R, Rosenman ED, Olenick J, Misisco A, Brolliar SM, Chipman AK, et al. Simulation-based team leadership training improves team leadership during actual trauma resuscitations: a randomized controlled trial. *Crit Care Med*. 2020;48(1):73–82. doi:10.1097/CCM.0000000000004077
 
-10. Peer-reviewed literature on trauma team leadership, human factors, situational awareness, communication, delegation and non-technical skills in emergency and trauma care.
+10. Hughes KM, Benenson RS, Krichten AE, Clancy KD, Ryan JP, Hammond C. A crew resource management program tailored to trauma resuscitation improves team behavior and communication. *J Am Coll Surg*. 2014;219(3):545–551. doi:10.1016/j.jamcollsurg.2014.03.049
+
+11. Härgestam M, Lindkvist M, Brulin C, Jacobsson M, Hultin M. Communication in interdisciplinary teams: exploring closed-loop communication during in situ trauma team training. *BMJ Open*. 2013;3(10):e003525. doi:10.1136/bmjopen-2013-003525
+
+12. Reader TW, Flin R, Cuthbertson BH. Team leadership in the intensive care unit: the perspective of specialists. *Crit Care Med*. 2011;39(7):1683–1691. doi:10.1097/CCM.0b013e318218a4c7

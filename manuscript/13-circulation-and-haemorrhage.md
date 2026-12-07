@@ -165,7 +165,7 @@ The response may require simultaneous involvement of:
 
 The Trauma Team Leader should activate the appropriate resources early rather than waiting until physiological collapse makes coordination more difficult.
 
-NICE recommends using physiological criteria that include haemodynamic status and response to initial volume resuscitation when deciding whether to activate a major haemorrhage protocol, rather than relying on a single risk score at one time point. :contentReference[oaicite:1]{index=1}
+NICE recommends using physiological criteria that include haemodynamic status and response to initial volume resuscitation when deciding whether to activate a major haemorrhage protocol, rather than relying on a single risk score at one time point.
 
 ### Haemorrhage Control Is the Priority
 
@@ -183,7 +183,7 @@ This may require:
 - interventional radiology;
 - or other definitive haemorrhage-control techniques.
 
-NICE recommends rapid progression towards haemorrhage control and a restrictive approach to volume resuscitation until definitive control has been achieved in patients with active bleeding. :contentReference[oaicite:2]{index=2}
+NICE recommends rapid progression towards haemorrhage control and a restrictive approach to volume resuscitation until definitive control has been achieved in patients with active bleeding.
 
 ---
 
@@ -226,7 +226,7 @@ Appropriate measures may include:
 - tourniquet application for life-threatening limb haemorrhage when direct pressure is inadequate;
 - and escalation to definitive surgical control when required.
 
-NICE recommends direct pressure for external haemorrhage and tourniquet use when direct pressure fails to control life-threatening bleeding from major limb trauma. :contentReference[oaicite:3]{index=3}
+NICE recommends direct pressure for external haemorrhage and tourniquet use when direct pressure fails to control life-threatening bleeding from major limb trauma.
 
 The leader should ensure that the intervention has a clearly identified owner and that its effectiveness is reassessed.
 
@@ -240,7 +240,7 @@ This may include:
 - additional intravenous access when required;
 - or intraosseous access when peripheral access cannot be established promptly.
 
-NICE recommends peripheral intravenous access for major trauma and consideration of intraosseous access when peripheral access fails. :contentReference[oaicite:4]{index=4}
+NICE recommends peripheral intravenous access for major trauma and consideration of intraosseous access when peripheral access fails.
 
 The leader should avoid allowing repeated unsuccessful attempts to consume valuable time.
 
@@ -304,9 +304,9 @@ In major traumatic haemorrhage, resuscitation should focus on restoring circulat
 
 Blood component strategies vary between institutions and should follow the local major haemorrhage protocol.
 
-NICE recommends an initial fixed-ratio approach for blood components in active bleeding, followed by transition to laboratory-guided therapy at the earliest opportunity. :contentReference[oaicite:5]{index=5}
+NICE recommends an initial fixed-ratio approach for blood components in active bleeding, followed by transition to laboratory-guided therapy at the earliest opportunity.
 
-The European guideline similarly emphasises structured, protocolised management of major traumatic bleeding and trauma-induced coagulopathy. :contentReference[oaicite:6]{index=6}
+The European guideline similarly emphasises structured, protocolised management of major traumatic bleeding and trauma-induced coagulopathy.
 
 The leader should therefore know:
 
@@ -320,7 +320,7 @@ The leader should therefore know:
 
 Large volumes of crystalloid can dilute clotting factors and contribute to tissue oedema and other complications.
 
-In patients with active bleeding, NICE recommends a restrictive approach to volume resuscitation until definitive haemorrhage control has been achieved and recommends blood components rather than crystalloids in hospital patients with active bleeding. :contentReference[oaicite:7]{index=7}
+In patients with active bleeding, NICE recommends a restrictive approach to volume resuscitation until definitive haemorrhage control has been achieved and recommends blood components rather than crystalloids in hospital patients with active bleeding.
 
 The practical leadership principle is:
 
@@ -332,7 +332,7 @@ The exact resuscitation target must take into account the clinical situation, in
 
 Tranexamic acid should be considered early in patients with major trauma and active or suspected active bleeding according to current guidance and local protocol.
 
-NICE recommends intravenous tranexamic acid as soon as possible in major trauma with active or suspected active bleeding and advises against routine intravenous administration more than three hours after injury unless there is evidence of hyperfibrinolysis. :contentReference[oaicite:8]{index=8}
+NICE recommends intravenous tranexamic acid as soon as possible in major trauma with active or suspected active bleeding and advises against routine intravenous administration more than three hours after injury unless there is evidence of hyperfibrinolysis.
 
 The important leadership principle is timing.
 
@@ -378,7 +378,7 @@ Potential clues include:
 
 When pelvic haemorrhage is suspected, the team should use appropriate pelvic stabilisation according to local trauma protocols.
 
-NICE recommends a purpose-made pelvic binder when active bleeding is suspected from a pelvic fracture following blunt high-energy trauma. :contentReference[oaicite:9]{index=9}
+NICE recommends a purpose-made pelvic binder when active bleeding is suspected from a pelvic fracture following blunt high-energy trauma.
 
 The leader should simultaneously consider the need for definitive haemorrhage control rather than treating the binder as definitive treatment.
 
@@ -410,7 +410,7 @@ The leader should integrate:
 - ultrasound where appropriate;
 - and other available information.
 
-A negative FAST examination does not exclude intra-abdominal or retroperitoneal haemorrhage. NICE specifically warns against using a negative FAST to exclude these sources. :contentReference[oaicite:10]{index=10}
+A negative FAST examination does not exclude intra-abdominal or retroperitoneal haemorrhage. NICE specifically warns against using a negative FAST to exclude these sources.
 
 The absence of a positive imaging finding should therefore not override a convincing clinical picture of ongoing haemorrhage.
 
@@ -463,7 +463,7 @@ The appropriate response is:
 
 Imaging should answer a clinical question and should not delay definitive treatment in an unstable patient who requires immediate intervention.
 
-In suspected haemorrhage with haemodynamic instability and inadequate response to resuscitation, NICE recommends limiting diagnostic imaging to the minimum required to direct intervention. Patients who are responding to resuscitation or who have normal haemodynamic status may proceed to CT when appropriate. :contentReference[oaicite:11]{index=11}
+In suspected haemorrhage with haemodynamic instability and inadequate response to resuscitation, NICE recommends limiting diagnostic imaging to the minimum required to direct intervention. Patients who are responding to resuscitation or who have normal haemodynamic status may proceed to CT when appropriate.
 
 The leader should therefore distinguish between:
 
@@ -484,7 +484,7 @@ Depending on the source and physiological state, definitive management may inclu
 - critical care;
 - or transfer to a higher-level trauma facility.
 
-NICE recommends damage-control surgery for haemodynamically unstable patients who do not respond to volume resuscitation, while definitive surgery may be considered in selected patients who are responding and is recommended when haemodynamic status is normal. :contentReference[oaicite:12]{index=12}
+NICE recommends damage-control surgery for haemodynamically unstable patients who do not respond to volume resuscitation, while definitive surgery may be considered in selected patients who are responding and is recommended when haemodynamic status is normal.
 
 The leader should identify the likely pathway early.
 
@@ -703,4 +703,28 @@ It is the one that recognises ongoing bleeding early, coordinates resuscitation 
 
 ## References
 
-References will be added and verified during the evidence-review stage of the manuscript.
+1. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+2. Rossaint R, Afshari A, Bouillon B, Cerny V, Cimpoesu D, Curry N, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. *Crit Care*. 2023;27(1):80. doi:10.1186/s13054-023-04327-7
+
+3. Stanworth SJ, Dowling K, Curry N, Doughty H, Hunt BJ, Fraser L, et al. Haematological management of major haemorrhage: a British Society for Haematology Guideline. *Br J Haematol*. 2022;198(4):654–667. doi:10.1111/bjh.18275
+
+4. CRASH-2 trial collaborators; Shakur H, Roberts I, Bautista R, et al. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2): a randomised, placebo-controlled trial. *Lancet*. 2010;376(9734):23–32. doi:10.1016/S0140-6736(10)60835-5
+
+5. CRASH-2 collaborators; Roberts I, Shakur H, Afolabi A, Brohi K, Coats T, et al. The importance of early treatment with tranexamic acid in bleeding trauma patients: an exploratory analysis of the CRASH-2 randomised controlled trial. *Lancet*. 2011;377(9771):1096–1101. doi:10.1016/S0140-6736(11)60278-X
+
+6. Holcomb JB, Tilley BC, Baraniuk S, Fox EE, Wade CE, et al.; PROPPR Study Group. Transfusion of plasma, platelets, and red blood cells in a 1:1:1 vs a 1:1:2 ratio and mortality in patients with severe trauma: the PROPPR randomized clinical trial. *JAMA*. 2015;313(5):471–482. doi:10.1001/jama.2015.12
+
+7. Kragh JF Jr, Walters TJ, Baer DG, Fox CJ, Wade CE, Salinas J, et al. Survival with emergency tourniquet use to stop bleeding in major limb trauma. *Ann Surg*. 2009;249(1):1–7. doi:10.1097/SLA.0b013e31818842ba
+
+8. Bickell WH, Wall MJ Jr, Pepe PE, Martin RR, Ginger VF, Allen MK, et al. Immediate versus delayed fluid resuscitation for hypotensive patients with penetrating torso injuries. *N Engl J Med*. 1994;331(17):1105–1109. doi:10.1056/NEJM199410273311701
+
+9. Cannon JW. Hemorrhagic shock. *N Engl J Med*. 2018;378(4):370–379. doi:10.1056/NEJMra1705649
+
+10. Mutschler M, Nienaber U, Brockamp T, Wafaisade A, Wyen H, Peiniger S, et al. A critical reappraisal of the ATLS classification of hypovolaemic shock: does it really reflect clinical reality? *Resuscitation*. 2013;84(3):309–313. doi:10.1016/j.resuscitation.2012.07.012
+
+11. Ley EJ, Clond MA, Srour MK, Barnajian M, Mirocha J, Margulies DR, et al. Emergency department crystalloid resuscitation of 1.5 L or more is associated with increased mortality in elderly and nonelderly trauma patients. *J Trauma*. 2011;70(2):398–400. doi:10.1097/TA.0b013e318208f99b
+
+12. Vasudeva M, Mathew JK, Groombridge C, Tee JW, Johnny CS, Maini A, et al. Hypocalcemia in trauma patients: a systematic review. *J Trauma Acute Care Surg*. 2021;90(2):396–402. doi:10.1097/TA.0000000000003027
+
+13. Ditzel RM Jr, Anderson JL, Eisenhart WJ, Rankin CJ, DeFeo DR, Oak S, et al. A review of transfusion- and trauma-induced hypocalcemia: is it time to change the lethal triad to the lethal diamond? *J Trauma Acute Care Surg*. 2020;88(3):434–439. doi:10.1097/TA.0000000000002570

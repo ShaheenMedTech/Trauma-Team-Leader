@@ -648,4 +648,24 @@ The leader should establish this before the first attempt whenever possible.
 
 ## References
 
-References will be added and verified during the evidence-review stage of the manuscript.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. National Institute for Health and Care Excellence. *Spinal injury: assessment and initial management*. NICE guideline NG41. London: NICE; 17 February 2016 (minor update May 2021). Available from: https://www.nice.org.uk/guidance/ng41
+
+4. Ahmad I, El-Boghdadly K, Iliff HA, Dua G, Higgs A, Huntington M, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. *Br J Anaesth*. 2026;136(1):283–307 (published online November 2025). doi:10.1016/j.bja.2025.10.006
+
+5. Higgs A, McGrath BA, Goddard C, Rangasami J, Suntharalingam G, Gale R, et al. Guidelines for the management of tracheal intubation in critically ill adults. *Br J Anaesth*. 2018;120(2):323–352. doi:10.1016/j.bja.2017.10.021
+
+6. Lockey DJ, Crewdson K, Davies G, Jenkins B, Klein J, Laird C, et al. AAGBI: Safer pre-hospital anaesthesia 2017. *Anaesthesia*. 2017;72(3):379–390. doi:10.1111/anae.13779
+
+7. Cook TM, Woodall N, Frerk C; Fourth National Audit Project. Major complications of airway management in the UK: results of the Fourth National Audit Project of the Royal College of Anaesthetists and the Difficult Airway Society. Part 1: anaesthesia. *Br J Anaesth*. 2011;106(5):617–631. doi:10.1093/bja/aer058
+
+8. Cook TM, Harrop-Griffiths W. Capnography prevents avoidable deaths. *BMJ*. 2019;364:l439. doi:10.1136/bmj.l439
+
+9. Kornas RL, Owyang CG, Sakles JC, Foley LJ, Mosier JM; Society for Airway Management's Special Projects Committee. Evaluation and management of the physiologically difficult airway: consensus recommendations from Society for Airway Management. *Anesth Analg*. 2021;132(2):395–405. doi:10.1213/ANE.0000000000005233
+
+10. Hansel J, Rogers AM, Lewis SR, Cook TM, Smith AF. Videolaryngoscopy versus direct laryngoscopy for adults undergoing tracheal intubation. *Cochrane Database Syst Rev*. 2022;4(4):CD011136. doi:10.1002/14651858.CD011136.pub3
+
+11. Chesnut RM, Marshall LF, Klauber MR, Blunt BA, Baldwin N, Eisenberg HM, et al. The role of secondary brain injury in determining outcome from severe head injury. *J Trauma*. 1993;34(2):216–222. doi:10.1097/00005373-199302000-00006

@@ -627,4 +627,20 @@ The team should prepare for the next likely problem rather than waiting for it t
 
 ## References
 
-References will be added and verified during the evidence-review stage of the manuscript.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. Leigh-Smith S, Harris T. Tension pneumothorax: time for a re-think? *Emerg Med J*. 2005;22(1):8–16. doi:10.1136/emj.2003.010421
+
+4. Laan DV, Vu TD, Thiels CA, Pandian TK, Schiller HJ, Murad MH, et al. Chest wall thickness and decompression failure: a systematic review and meta-analysis comparing anatomic locations in needle thoracostomy. *Injury*. 2016;47(4):797–804. doi:10.1016/j.injury.2015.11.045
+
+5. Chan KK, Joo D, McRae AD, Takwoingi Y, Premji Z, Lang E, et al. Chest ultrasonography versus supine chest radiography for diagnosis of pneumothorax in trauma patients in the emergency department. *Cochrane Database Syst Rev*. 2020;CD013031. doi:10.1002/14651858.CD013031.pub2
+
+6. Roberts ME, Rahman NM, Maskell NA, Bibby AC, Blyth KG, Corcoran JP, et al. British Thoracic Society Guideline for pleural disease. *Thorax*. 2023;78(Suppl 3):s1–s42. doi:10.1136/thorax-2022-219784
+
+7. Simon B, Ebert J, Bokhari F, Capella J, Emhoff T, Hayward T 3rd, et al. Management of pulmonary contusion and flail chest: an Eastern Association for the Surgery of Trauma practice management guideline. *J Trauma Acute Care Surg*. 2012;73(5 Suppl 4):S351–S361. doi:10.1097/TA.0b013e31827019fd
+
+8. Battle CE, Hutchings H, Evans PA. Risk factors that predict mortality in patients with blunt chest wall trauma: a systematic review and meta-analysis. *Injury*. 2012;43(1):8–17. doi:10.1016/j.injury.2011.01.004
+
+9. Battle C, Carter K, Newey L, Giamello JD, Melchio R, Hutchings H. Risk factors that predict mortality in patients with blunt chest wall trauma: an updated systematic review and meta-analysis. *Emerg Med J*. 2023;40(5):369–378. doi:10.1136/emermed-2021-212184

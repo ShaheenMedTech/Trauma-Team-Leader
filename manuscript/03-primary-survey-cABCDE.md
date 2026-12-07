@@ -566,10 +566,22 @@ The sequence provides structure, but the patient's physiology determines what ma
 
 ## References
 
-1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®), 11th Edition*. Chicago, IL: American College of Surgeons; 2025.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
 
-2. National Institute for Health and Care Excellence (NICE). *Major trauma: assessment and initial management*. NICE guideline NG39. Updated 2025.
+2. Hodgetts TJ, Mahoney PF, Russell MQ, Byers M. ABC to <C>ABC: redefining the military trauma paradigm. *Emerg Med J*. 2006;23(10):745–746. doi:10.1136/emj.2006.039610
 
-3. American College of Surgeons Committee on Trauma. *Resources for Optimal Care of the Injured Patient*. Chicago, IL: American College of Surgeons.
+3. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
 
-4. European Resuscitation Council. *European Resuscitation Council Guidelines*. Current edition.
+4. National Institute for Health and Care Excellence. *Spinal injury: assessment and initial management*. NICE guideline NG41. London: NICE; 17 February 2016 (minor update May 2021). Available from: https://www.nice.org.uk/guidance/ng41
+
+5. National Institute for Health and Care Excellence. *Head injury: assessment and early management*. NICE guideline NG232. London: NICE; 18 May 2023. Available from: https://www.nice.org.uk/guidance/ng232
+
+6. Kragh JF Jr, Walters TJ, Baer DG, Fox CJ, Wade CE, Salinas J, et al. Survival with emergency tourniquet use to stop bleeding in major limb trauma. *Ann Surg*. 2009;249(1):1–7. doi:10.1097/SLA.0b013e31818842ba
+
+7. Rossaint R, Afshari A, Bouillon B, Cerny V, Cimpoesu D, Curry N, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. *Crit Care*. 2023;27(1):80. doi:10.1186/s13054-023-04327-7
+
+8. Mutschler M, Nienaber U, Brockamp T, Wafaisade A, Wyen H, Peiniger S, et al. A critical reappraisal of the ATLS classification of hypovolaemic shock: does it really reflect clinical reality? *Resuscitation*. 2013;84(3):309–313. doi:10.1016/j.resuscitation.2012.07.012
+
+9. Teasdale G, Maas A, Lecky F, Manley G, Stocchetti N, Murray G. The Glasgow Coma Scale at 40 years: standing the test of time. *Lancet Neurol*. 2014;13(8):844–854. doi:10.1016/S1474-4422(14)70120-6
+
+10. Lott C, Karageorgos V, Abelairas-Gómez C, Alfonzo A, Bierens J, Cantellow S, et al. European Resuscitation Council Guidelines 2025: Special circumstances in resuscitation. *Resuscitation*. 2025;215:110753. doi:10.1016/j.resuscitation.2025.110753

@@ -358,4 +358,20 @@ For the trauma team leader, the central task is to maintain the overall picture 
 
 ## References
 
-References will be added and verified during the evidence-review stage of the manuscript.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. National Institute for Health and Care Excellence. *Major trauma: service delivery*. NICE guideline NG40. London: NICE; 17 February 2016. Available from: https://www.nice.org.uk/guidance/ng40
+
+4. Baker SP, O'Neill B, Haddon W Jr, Long WB. The Injury Severity Score: a method for describing patients with multiple injuries and evaluating emergency care. *J Trauma*. 1974;14(3):187–196. doi:10.1097/00005373-197403000-00001
+
+5. Kehoe A, Smith JE, Edwards A, Yates D, Lecky F. The changing face of major trauma in the UK. *Emerg Med J*. 2015;32(12):911–915. doi:10.1136/emermed-2015-205265
+
+6. Moran CG, Lecky F, Bouamra O, Lawrence T, Edwards A, Woodford M, et al. Changing the system: major trauma patients and their outcomes in the NHS (England) 2008–17. *EClinicalMedicine*. 2018;2–3:13–21. doi:10.1016/j.eclinm.2018.07.001
+
+7. Lerner EB, Moscati RM. The golden hour: scientific fact or medical "urban legend"? *Acad Emerg Med*. 2001;8(7):758–760. doi:10.1111/j.1553-2712.2001.tb00201.x
+
+8. Tiel Groenestege-Kreb D, van Maarseveen O, Leenen L. Trauma team. *Br J Anaesth*. 2014;113(2):258–265. doi:10.1093/bja/aeu236
+
+9. Croskerry P. The importance of cognitive errors in diagnosis and strategies to minimize them. *Acad Med*. 2003;78(8):775–780. doi:10.1097/00001888-200308000-00003

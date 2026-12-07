@@ -2048,4 +2048,22 @@ And the entire system remains focused on one objective:
 
 ## References
 
-References will be added and verified during the evidence-review stage of the manuscript.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. Flin R, O'Connor P, Crichton M. *Safety at the Sharp End: A Guide to Non-Technical Skills*. Aldershot: Ashgate; 2008. ISBN 978-0-7546-4600-6.
+
+3. LeBlanc VR. The effects of acute stress on performance: implications for health professions education. *Acad Med*. 2009;84(10 Suppl):S25–S33. doi:10.1097/ACM.0b013e3181b37b8f
+
+4. Arora S, Sevdalis N, Nestel D, Woloshynowych M, Darzi A, Kneebone R. The impact of stress on surgical performance: a systematic review of the literature. *Surgery*. 2010;147(3):318–330. doi:10.1016/j.surg.2009.10.007
+
+5. Krage R, Zwaan L, Tjon Soei Len L, Kolenbrander MW, van Groeningen D, Loer SA, et al. Relationship between non-technical skills and technical performance during cardiopulmonary resuscitation: does stress have an influence? *Emerg Med J*. 2017;34(11):728–733. doi:10.1136/emermed-2016-205754
+
+6. Hughes KM, Benenson RS, Krichten AE, Clancy KD, Ryan JP, Hammond C. A crew resource management program tailored to trauma resuscitation improves team behavior and communication. *J Am Coll Surg*. 2014;219(3):545–551. doi:10.1016/j.jamcollsurg.2014.03.049
+
+7. Fernandez R, Rosenman ED, Olenick J, Misisco A, Brolliar SM, Chipman AK, et al. Simulation-based team leadership training improves team leadership during actual trauma resuscitations: a randomized controlled trial. *Crit Care Med*. 2020;48(1):73–82. doi:10.1097/CCM.0000000000004077
+
+8. Edmondson A. Psychological safety and learning behavior in work teams. *Adm Sci Q*. 1999;44(2):350–383. doi:10.2307/2666999
+
+9. Brindley PG, Reynolds SF. Improving verbal communication in critical care medicine. *J Crit Care*. 2011;26(2):155–159. doi:10.1016/j.jcrc.2011.03.004
+
+10. Agency for Healthcare Research and Quality. *TeamSTEPPS 3.0: Team Strategies and Tools to Enhance Performance and Patient Safety*. Rockville, MD: AHRQ; 2023. Available from: https://www.ahrq.gov/teamstepps-program/

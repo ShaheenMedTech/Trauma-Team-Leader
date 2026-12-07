@@ -3062,4 +3062,20 @@ The objective is a system that detects problems early, limits their consequences
 
 ## References
 
-References will be added and verified during the evidence-review stage of the manuscript.
+1. Institute of Medicine; Kohn LT, Corrigan JM, Donaldson MS, editors. *To Err Is Human: Building a Safer Health System*. Washington, DC: National Academy Press; 2000. doi:10.17226/9728
+
+2. Reason J. Human error: models and management. *BMJ*. 2000;320(7237):768–770. doi:10.1136/bmj.320.7237.768
+
+3. Gawande AA, Zinner MJ, Studdert DM, Brennan TA. Analysis of errors reported by surgeons at three teaching hospitals. *Surgery*. 2003;133(6):614–621. doi:10.1067/msy.2003.169
+
+4. Croskerry P. The importance of cognitive errors in diagnosis and strategies to minimize them. *Acad Med*. 2003;78(8):775–780. doi:10.1097/00001888-200308000-00003
+
+5. Graber ML, Franklin N, Gordon R. Diagnostic error in internal medicine. *Arch Intern Med*. 2005;165(13):1493–1499. doi:10.1001/archinte.165.13.1493
+
+6. Pfeifer R, Pape HC. Missed injuries in trauma patients: a literature review. *Patient Saf Surg*. 2008;2:20. doi:10.1186/1754-9493-2-20
+
+7. Leeper WR, Leeper TJ, Vogt KN, Charyk-Stewart T, Gray DK, Parry NG. The role of trauma team leaders in missed injuries: does specialty matter? *J Trauma Acute Care Surg*. 2013;75(3):387–390. doi:10.1097/TA.0b013e31829cfa32
+
+8. Edmondson A. Psychological safety and learning behavior in work teams. *Adm Sci Q*. 1999;44(2):350–383. doi:10.2307/2666999
+
+9. NHS England. *Patient Safety Incident Response Framework*. London: NHS England; August 2022. Available from: https://www.england.nhs.uk/patient-safety/patient-safety-incident-response-framework/

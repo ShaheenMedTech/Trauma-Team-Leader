@@ -725,4 +725,16 @@ The key sequence is:
 
 ## References
 
-References will be added and verified during the evidence-review stage of the manuscript.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. Rossaint R, Afshari A, Bouillon B, Cerny V, Cimpoesu D, Curry N, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. *Crit Care*. 2023;27(1):80. doi:10.1186/s13054-023-04327-7
+
+4. Coccolini F, Stahel PF, Montori G, Biffl W, Hörer TM, Catena F, et al. Pelvic trauma: WSES classification and guidelines. *World J Emerg Surg*. 2017;12:5. doi:10.1186/s13017-017-0117-6
+
+5. Coccolini F, Moore EE, Kluger Y, Biffl W, Leppäniemi A, et al.; WSES-AAST Expert Panel. Kidney and uro-trauma: WSES-AAST guidelines. *World J Emerg Surg*. 2019;14:54. doi:10.1186/s13017-019-0274-x
+
+6. British Orthopaedic Association. *BOAST: The management of patients with pelvic fractures*. London: BOA; January 2018. Available from: https://www.boa.ac.uk/standards-guidance/boasts/trauma-boasts.html
+
+7. British Orthopaedic Association. *BOAST: The management of urological trauma associated with pelvic fractures*. London: BOA; August 2016. Available from: https://www.boa.ac.uk/standards-guidance/boasts/trauma-boasts.html

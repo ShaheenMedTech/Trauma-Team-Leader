@@ -571,4 +571,16 @@ Transfer should not create a period in which responsibility becomes unclear.
 
 ## References
 
-References will be added and verified during the evidence-review stage of the manuscript.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. National Institute for Health and Care Excellence. *Spinal injury: assessment and initial management*. NICE guideline NG41. London: NICE; 17 February 2016 (minor update May 2021). Available from: https://www.nice.org.uk/guidance/ng41
+
+4. National Institute for Health and Care Excellence. *Head injury: assessment and early management*. NICE guideline NG232. London: NICE; 18 May 2023. Available from: https://www.nice.org.uk/guidance/ng232
+
+5. Huber-Wagner S, Lefering R, Qvick LM, Körner M, Kay MV, Pfeifer KJ, et al. Effect of whole-body CT during trauma resuscitation on survival: a retrospective, multicentre study. *Lancet*. 2009;373(9673):1455–1461. doi:10.1016/S0140-6736(09)60232-4
+
+6. Sierink JC, Treskes K, Edwards MJ, Beuker BJ, den Hartog D, Hohmann J, et al. Immediate total-body CT scanning versus conventional imaging and selective CT scanning in patients with severe trauma (REACT-2): a randomised controlled trial. *Lancet*. 2016;388(10045):673–683. doi:10.1016/S0140-6736(16)30932-1
+
+7. Pfeifer R, Pape HC. Missed injuries in trauma patients: a literature review. *Patient Saf Surg*. 2008;2:20. doi:10.1186/1754-9493-2-20

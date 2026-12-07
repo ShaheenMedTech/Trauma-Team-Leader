@@ -332,4 +332,16 @@ Several steps occur simultaneously, and the cycle may need to restart whenever t
 
 ## References
 
-References will be added and verified during the evidence-review stage of the manuscript.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. National Institute for Health and Care Excellence. *Major trauma: service delivery*. NICE guideline NG40. London: NICE; 17 February 2016. Available from: https://www.nice.org.uk/guidance/ng40
+
+4. Tiel Groenestege-Kreb D, van Maarseveen O, Leenen L. Trauma team. *Br J Anaesth*. 2014;113(2):258–265. doi:10.1093/bja/aeu236
+
+5. Driscoll PA, Vincent CA. Organizing an efficient trauma team. *Injury*. 1992;23(2):107–110. doi:10.1016/0020-1383(92)90043-R
+
+6. Hjortdahl M, Ringen AH, Naess AC, Wisborg T. Leadership is the essential non-technical skill in the trauma team: results of a qualitative study. *Scand J Trauma Resusc Emerg Med*. 2009;17:48. doi:10.1186/1757-7241-17-48
+
+7. Lerner EB, Moscati RM. The golden hour: scientific fact or medical "urban legend"? *Acad Emerg Med*. 2001;8(7):758–760. doi:10.1111/j.1553-2712.2001.tb00201.x
