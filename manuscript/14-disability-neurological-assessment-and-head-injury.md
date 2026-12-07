@@ -1,5 +1,7 @@
 # Chapter 14 — Disability, Neurological Assessment and Head Injury
 
+---
+
 ## Clinical Scenario
 
 A 29-year-old man is brought to the resuscitation room following a high-speed motorcycle collision.
@@ -36,6 +38,8 @@ It is:
 
 > **"What has changed, why has it changed, and what needs to happen now?"**
 
+---
+
 ## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
@@ -52,6 +56,8 @@ By the end of this chapter, the reader should be able to:
 10. Recognise when urgent imaging, specialist review, critical care, or transfer is required.
 11. Coordinate the team when neurological status changes during resuscitation.
 12. Reassess the patient after interventions and whenever the clinical picture changes.
+
+---
 
 ## Key Concepts
 
@@ -153,9 +159,13 @@ If the airway is failing, airway management takes precedence.
 
 The disability assessment should be integrated into the resuscitation rather than performed as an isolated exercise.
 
-## Establishing the Neurological Baseline
+---
 
-### What Should Be Established?
+## Practical Approach
+
+### Establishing the Neurological Baseline
+
+#### What Should Be Established?
 
 The initial neurological assessment should establish, as quickly as practical:
 
@@ -182,7 +192,7 @@ These include:
 - intubation;
 - and severe agitation.
 
-### Obtain the Pre-Hospital Trend
+#### Obtain the Pre-Hospital Trend
 
 The pre-hospital neurological assessment may provide valuable information that cannot be recreated later.
 
@@ -200,7 +210,7 @@ The leader should ask:
 
 A patient who has deteriorated before arrival may already have an evolving intracranial injury even if the current examination appears relatively reassuring.
 
-### Establish the Best Reliable Examination
+#### Establish the Best Reliable Examination
 
 The leader should distinguish between:
 
@@ -212,9 +222,9 @@ For example, an intubated patient cannot provide a verbal GCS component in the s
 
 The neurological record should therefore communicate the limitations of the examination rather than create a false impression of precision.
 
-## Glasgow Coma Scale
+### Glasgow Coma Scale
 
-### Use the Components
+#### Use the Components
 
 The Glasgow Coma Scale assesses:
 
@@ -228,7 +238,7 @@ The trend in the components may provide useful information.
 
 A change in motor response, for example, may be particularly concerning even if the total score changes only modestly.
 
-### Eye Opening
+#### Eye Opening
 
 Eye opening should be assessed according to the patient's response to:
 
@@ -240,7 +250,7 @@ The assessment should be performed consistently.
 
 The leader should avoid interpreting eye opening in isolation.
 
-### Verbal Response
+#### Verbal Response
 
 Verbal assessment includes consideration of:
 
@@ -252,7 +262,7 @@ Verbal assessment includes consideration of:
 
 The patient's language, hearing, facial trauma, and ability to communicate should be considered when interpreting the result.
 
-### Motor Response
+#### Motor Response
 
 Motor assessment should establish whether the patient:
 
@@ -267,7 +277,7 @@ Asymmetry should be actively sought.
 
 A unilateral change in motor function may provide important information about a focal neurological process.
 
-### Do Not Let the Number Replace the Examination
+#### Do Not Let the Number Replace the Examination
 
 A GCS score is a communication tool.
 
@@ -288,9 +298,9 @@ rather than:
 
 > **"What is the GCS?"**
 
-## Pupillary Assessment
+### Pupillary Assessment
 
-### Assess Both Pupils
+#### Assess Both Pupils
 
 The leader should establish:
 
@@ -302,7 +312,7 @@ The examination should be compared over time.
 
 A new asymmetry or deterioration in reactivity may be clinically important.
 
-### Interpret Pupils in Context
+#### Interpret Pupils in Context
 
 Pupil abnormalities may be associated with:
 
@@ -315,7 +325,7 @@ Pupil abnormalities may be associated with:
 
 The presence of an abnormal pupil should therefore trigger clinical assessment rather than automatic attribution to a single diagnosis.
 
-### A New Fixed or Markedly Abnormal Pupil Is a Time-Critical Finding
+#### A New Fixed or Markedly Abnormal Pupil Is a Time-Critical Finding
 
 A new major pupillary abnormality, particularly when accompanied by deterioration in consciousness or motor function, should raise concern for significant intracranial pathology.
 
@@ -334,9 +344,9 @@ Urgent escalation and definitive assessment may be required.
 
 The team should not allow routine processes to create avoidable delay when the clinical picture suggests neurological deterioration.
 
-## Motor Examination and Focal Deficits
+### Motor Examination and Focal Deficits
 
-### Look for Asymmetry
+#### Look for Asymmetry
 
 The neurological examination should identify obvious asymmetry in:
 
@@ -348,7 +358,7 @@ The neurological examination should identify obvious asymmetry in:
 
 The presence of a focal deficit may indicate a structural neurological problem.
 
-### Compare With the Previous Examination
+#### Compare With the Previous Examination
 
 The significance of weakness depends partly on whether it is:
 
@@ -361,7 +371,7 @@ The leader should therefore establish the baseline whenever possible.
 
 A new unilateral weakness during resuscitation is particularly important.
 
-### Do Not Assume Reduced Movement Is Neurological
+#### Do Not Assume Reduced Movement Is Neurological
 
 Reduced limb movement may result from:
 
@@ -375,9 +385,9 @@ Reduced limb movement may result from:
 
 The finding must be interpreted in context.
 
-## Traumatic Brain Injury
+### Traumatic Brain Injury
 
-### Recognise the Possibility Early
+#### Recognise the Possibility Early
 
 Traumatic brain injury may occur with:
 
@@ -393,7 +403,7 @@ Traumatic brain injury may occur with:
 
 The absence of an obvious external head injury does not exclude significant intracranial injury.
 
-### Mechanism Matters
+#### Mechanism Matters
 
 The leader should consider:
 
@@ -408,7 +418,7 @@ The leader should consider:
 
 The mechanism should modify the level of suspicion but should not replace clinical assessment.
 
-### The Examination May Initially Be Reassuring
+#### The Examination May Initially Be Reassuring
 
 A patient with intracranial injury may initially have:
 
@@ -421,9 +431,9 @@ This does not eliminate the possibility of evolving intracranial pathology.
 
 The leader should therefore maintain an appropriate level of vigilance when the mechanism and clinical context are concerning.
 
-## Recognising Neurological Deterioration
+### Recognising Neurological Deterioration
 
-### Deterioration May Be Subtle
+#### Deterioration May Be Subtle
 
 Neurological deterioration may present as:
 
@@ -440,7 +450,7 @@ Neurological deterioration may present as:
 
 A small change may be clinically important when it represents a clear departure from the previous state.
 
-### Reassess the Whole Patient
+#### Reassess the Whole Patient
 
 When neurological status worsens, the leader should immediately ask:
 
@@ -457,7 +467,7 @@ When neurological status worsens, the leader should immediately ask:
 
 This prevents premature fixation on a single explanation.
 
-### Return to the Primary Survey
+#### Return to the Primary Survey
 
 Neurological deterioration should prompt reconsideration of the primary survey.
 
@@ -469,9 +479,9 @@ The practical cycle is:
 
 > **Recognise → Reassess <C>ABCDE → Identify Cause → Intervene → Reassess**
 
-## Signs Suggesting Raised Intracranial Pressure or Herniation
+### Signs Suggesting Raised Intracranial Pressure or Herniation
 
-### Clinical Concern
+#### Clinical Concern
 
 The team should be alert to combinations of:
 
@@ -486,7 +496,7 @@ No single clinical finding should be interpreted in isolation.
 
 The pattern and trend are important.
 
-### Do Not Wait for Complete Neurological Collapse
+#### Do Not Wait for Complete Neurological Collapse
 
 If the clinical picture suggests serious intracranial deterioration, the leader should escalate early.
 
@@ -503,7 +513,7 @@ Potential actions may include:
 
 The exact treatment pathway depends on local capability, patient physiology, imaging findings, and specialist advice.
 
-### Hyperventilation Is Not a Routine Treatment
+#### Hyperventilation Is Not a Routine Treatment
 
 Routine aggressive hyperventilation should not be used simply because a patient has a head injury.
 
@@ -513,9 +523,9 @@ If severe intracranial hypertension or impending herniation is suspected, tempor
 
 The priority remains adequate oxygenation, appropriate ventilation, perfusion, and definitive treatment of the underlying problem.
 
-## Preventing Secondary Brain Injury
+### Preventing Secondary Brain Injury
 
-### Hypoxia
+#### Hypoxia
 
 Hypoxia is a major preventable threat to the injured brain.
 
@@ -530,7 +540,7 @@ If oxygenation is unexpectedly poor, the team should reassess:
 - circulation;
 - and the reliability of the measurement.
 
-### Hypotension
+#### Hypotension
 
 Hypotension is particularly concerning in a patient with significant brain injury.
 
@@ -545,7 +555,7 @@ In trauma, hypotension should prompt consideration of:
 
 The presence of a head injury should not distract the team from controlling extracranial haemorrhage.
 
-### Ventilation
+#### Ventilation
 
 Ventilation should be managed to avoid both inadequate ventilation and unnecessary excessive ventilation.
 
@@ -557,13 +567,13 @@ The leader should integrate:
 - end-tidal carbon dioxide where available and appropriate;
 - and the overall trauma picture.
 
-### Temperature
+#### Temperature
 
 Temperature should be monitored and significant abnormalities addressed.
 
 The general trauma principle of preventing avoidable heat loss remains important, particularly in patients with major haemorrhage and severe injury.
 
-### Glucose
+#### Glucose
 
 Glucose should be checked when clinically indicated.
 
@@ -571,7 +581,7 @@ Hypoglycaemia can cause altered consciousness and may mimic or worsen neurologic
 
 A reversible metabolic abnormality should be identified and treated without abandoning the possibility of concurrent traumatic brain injury.
 
-### Seizures
+#### Seizures
 
 Seizure activity after trauma may indicate significant brain injury.
 
@@ -585,9 +595,9 @@ The leader should ensure:
 
 A patient who remains altered after a witnessed seizure should not automatically be assumed to have only a post-ictal state.
 
-## Spinal Cord Injury
+### Spinal Cord Injury
 
-### Consider the Spine as Part of the Neurological Assessment
+#### Consider the Spine as Part of the Neurological Assessment
 
 Neurological assessment after trauma should include consideration of spinal cord injury.
 
@@ -605,7 +615,7 @@ Potential clues include:
 
 The absence of severe pain does not exclude spinal injury.
 
-### Protect While Assessing
+#### Protect While Assessing
 
 Spinal precautions and movement strategies should be applied according to the mechanism, examination, local protocol, and current trauma guidance.
 
@@ -613,7 +623,7 @@ The priority remains prevention of secondary neurological injury while ensuring 
 
 Suspected spinal injury should not prevent appropriate airway management when the airway is threatened.
 
-### Cervical Spinal Cord Injury and Breathing
+#### Cervical Spinal Cord Injury and Breathing
 
 High cervical spinal cord injury may impair respiratory function.
 
@@ -628,7 +638,7 @@ The leader should therefore integrate:
 - neurological findings;
 - and the level of suspected spinal injury.
 
-### Neurogenic Shock
+#### Neurogenic Shock
 
 Neurogenic shock should be considered in an appropriate trauma context, particularly when hypotension occurs with features suggesting loss of sympathetic vascular tone.
 
@@ -645,9 +655,9 @@ A patient with spinal injury can also have major haemorrhage.
 
 The leader should therefore continue to search actively for bleeding.
 
-## Imaging and Definitive Assessment
+### Imaging and Definitive Assessment
 
-### Imaging Should Answer a Clinical Question
+#### Imaging Should Answer a Clinical Question
 
 The decision to obtain neuroimaging should be based on:
 
@@ -662,7 +672,7 @@ The leader should ask:
 
 > **"What decision will this scan help us make?"**
 
-### CT Is Often the Key Initial Investigation
+#### CT Is Often the Key Initial Investigation
 
 In patients with clinically important head trauma, CT is commonly the principal imaging modality for identifying acute intracranial haemorrhage and other significant traumatic abnormalities.
 
@@ -670,7 +680,7 @@ The precise indication and timing should follow current trauma guidance and loca
 
 The decision should also take into account whether the patient is stable enough to leave the resuscitation environment.
 
-### An Unstable Patient May Not Be Suitable for Routine Imaging
+#### An Unstable Patient May Not Be Suitable for Routine Imaging
 
 A patient who requires immediate life-saving intervention should not be sent to imaging simply because a scan has been requested.
 
@@ -686,7 +696,7 @@ The question is:
 
 > **"Is the patient stable enough to leave the resuscitation room?"**
 
-### Imaging Does Not Replace Clinical Reassessment
+#### Imaging Does Not Replace Clinical Reassessment
 
 A normal or apparently reassuring scan does not eliminate the need for clinical observation when the patient's neurological state remains abnormal or deteriorates.
 
@@ -694,9 +704,9 @@ Likewise, a scan should not become the endpoint of management.
 
 The result must be integrated into the definitive plan.
 
-## Sedation, Intubation and the Neurological Examination
+### Sedation, Intubation and the Neurological Examination
 
-### Establish the Examination Before Sedation When Practical
+#### Establish the Examination Before Sedation When Practical
 
 When clinically possible, a reliable neurological assessment should be documented before interventions that will alter the examination.
 
@@ -709,7 +719,7 @@ This may include:
 
 However, this should never delay an emergency intervention required to protect the patient.
 
-### Document What Can No Longer Be Assessed
+#### Document What Can No Longer Be Assessed
 
 After intubation or sedation, the neurological examination may become less informative.
 
@@ -722,7 +732,7 @@ The leader should ensure that the record communicates:
 
 This allows future clinicians to understand the neurological trajectory.
 
-### Do Not Misinterpret Drug Effects
+#### Do Not Misinterpret Drug Effects
 
 Sedation and analgesia may cause:
 
@@ -735,9 +745,148 @@ The team should therefore interpret subsequent neurological observations in the 
 
 A change should not automatically be attributed to drugs when other causes remain possible.
 
-## The Trauma Team Leader's Role
+### Practical Approach to Neurological Deterioration
 
-### Maintain the Neurological Trend
+When a patient's neurological state worsens, use a structured response.
+
+#### Step 1 — Recognise
+
+Identify the change.
+
+Examples include:
+
+- falling GCS;
+- new pupil asymmetry;
+- new weakness;
+- new seizure;
+- increasing agitation;
+- or reduced responsiveness.
+
+#### Step 2 — Confirm
+
+Repeat the assessment.
+
+Check:
+
+- GCS components;
+- pupils;
+- motor findings;
+- vital signs;
+- oxygenation;
+- and glucose when indicated.
+
+#### Step 3 — Reassess the Primary Survey
+
+Return to:
+
+> **<C>ABCDE**
+
+Do not assume the cause is neurological before reassessing the whole patient.
+
+#### Step 4 — Correct Reversible Threats
+
+Address:
+
+- airway compromise;
+- hypoxia;
+- inadequate ventilation;
+- hypotension;
+- haemorrhage;
+- hypoglycaemia;
+- seizures;
+- and other immediately reversible abnormalities.
+
+#### Step 5 — Identify the Likely Cause
+
+Consider:
+
+- traumatic intracranial injury;
+- expanding haemorrhage;
+- cerebral oedema;
+- seizure;
+- hypoxia;
+- hypotension;
+- medication;
+- intoxication;
+- metabolic disturbance;
+- or spinal injury.
+
+#### Step 6 — Escalate
+
+Activate the appropriate:
+
+- senior clinician;
+- neurosurgical service;
+- critical care team;
+- imaging pathway;
+- trauma service;
+- or transfer pathway.
+
+#### Step 7 — Reassess After Intervention
+
+The patient's response provides additional information.
+
+Ask:
+
+> **"Did the neurological and physiological state improve as expected?"**
+
+If not, reconsider the diagnosis and strategy.
+
+### Practical Mental Model
+
+The disability assessment can be summarised as:
+
+> **Baseline → GCS → Pupils → Motor → Physiology → Trend → Cause → Action → Reassess**
+
+This is not a rigid sequence.
+
+Several components should occur in parallel.
+
+The leader should continuously integrate the neurological examination with the patient's overall physiology.
+
+### Practical Checklist for the Trauma Team Leader
+
+#### Before the Assessment
+
+- Establish the pre-hospital neurological trend.
+- Ask about loss of consciousness.
+- Ask about seizure activity.
+- Ask about medications and sedation.
+- Review episodes of hypoxia or hypotension.
+- Identify factors that may make the examination unreliable.
+
+#### During the Assessment
+
+- Record GCS.
+- Record individual components where possible.
+- Assess pupils.
+- Assess motor symmetry.
+- Look for focal neurological deficits.
+- Check glucose when indicated.
+- Assess oxygenation and circulation.
+- Consider spinal cord injury.
+
+#### When the Patient Deteriorates
+
+- State the change clearly.
+- Reassess <C>ABCDE.
+- Check airway and oxygenation.
+- Check circulation and haemorrhage.
+- Check glucose.
+- Repeat GCS and pupils.
+- Review medications and sedation.
+- Consider intracranial pathology.
+- Escalate early.
+- Arrange appropriate definitive assessment.
+- Reassess response.
+
+---
+
+## Role of the Trauma Team Leader
+
+### The Trauma Team Leader's Role
+
+#### Maintain the Neurological Trend
 
 The leader should know:
 
@@ -750,7 +899,7 @@ The leader should know:
 
 The leader should not delegate neurological awareness completely to another team member.
 
-### Assign a Clear Owner
+#### Assign a Clear Owner
 
 One clinician should be responsible for performing and communicating the neurological assessment.
 
@@ -760,7 +909,7 @@ For example:
 
 This creates a clear communication pathway.
 
-### Communicate Deterioration Explicitly
+#### Communicate Deterioration Explicitly
 
 If the patient's GCS falls, the leader should state the change clearly.
 
@@ -770,7 +919,7 @@ For example:
 
 This prevents the change from being treated as an isolated observation.
 
-### Escalate Early
+#### Escalate Early
 
 When the neurological trajectory is concerning, the leader should activate the appropriate senior and specialist resources.
 
@@ -786,7 +935,7 @@ This may include:
 
 The exact pathway depends on local trauma capability.
 
-### Prepare for the Next Step
+#### Prepare for the Next Step
 
 If significant traumatic brain injury is suspected, the leader should anticipate:
 
@@ -800,9 +949,19 @@ If significant traumatic brain injury is suspected, the leader should anticipate
 
 The goal is to avoid discovering the next requirement only after deterioration occurs.
 
-## Common Cognitive Errors
+---
 
-### Anchoring on the Head Injury
+## Team Communication
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Common Pitfalls
+
+### Common Cognitive Errors
+
+#### Anchoring on the Head Injury
 
 A patient with trauma and altered consciousness may have multiple simultaneous problems.
 
@@ -812,7 +971,7 @@ The leader should repeatedly ask:
 
 > **"What else could explain this finding?"**
 
-### Anchoring on Intoxication
+#### Anchoring on Intoxication
 
 Intoxication may coexist with significant traumatic brain injury.
 
@@ -820,13 +979,13 @@ The presence of alcohol or recreational drug use should not automatically explai
 
 A patient with suspected intoxication should still receive appropriate trauma assessment.
 
-### False Reassurance From a Single GCS
+#### False Reassurance From a Single GCS
 
 A relatively preserved GCS does not exclude significant injury.
 
 The mechanism, examination, trend, and other clinical findings remain important.
 
-### Treating the GCS as the Diagnosis
+#### Treating the GCS as the Diagnosis
 
 GCS describes neurological responsiveness.
 
@@ -842,13 +1001,13 @@ The leader must continue to consider:
 - seizures;
 - and spinal injury.
 
-### Forgetting Extracranial Haemorrhage
+#### Forgetting Extracranial Haemorrhage
 
 A patient with a head injury may also have severe bleeding.
 
 Neurological findings should never cause the team to abandon the haemorrhage assessment.
 
-### Delaying Treatment for Documentation
+#### Delaying Treatment for Documentation
 
 Accurate documentation is important.
 
@@ -856,108 +1015,79 @@ However, documentation should not delay treatment of an immediately life-threate
 
 The leader should obtain the best possible baseline while maintaining the priority of resuscitation.
 
-## Practical Approach to Neurological Deterioration
+### Error Prevention
 
-When a patient's neurological state worsens, use a structured response.
+#### Error 1 — Documenting Only the Total GCS
 
-### Step 1 — Recognise
+A total score without the components provides less information about the neurological trajectory.
 
-Identify the change.
+**Prevention:**
 
-Examples include:
+Record the individual components whenever possible.
 
-- falling GCS;
-- new pupil asymmetry;
-- new weakness;
-- new seizure;
-- increasing agitation;
-- or reduced responsiveness.
+#### Error 2 — Assuming a Low GCS Is the Diagnosis
 
-### Step 2 — Confirm
+The GCS describes responsiveness but does not identify the cause.
 
-Repeat the assessment.
+**Prevention:**
 
-Check:
+Always interpret the score within the clinical context.
 
-- GCS components;
-- pupils;
-- motor findings;
-- vital signs;
-- oxygenation;
-- and glucose when indicated.
+#### Error 3 — Ignoring the Trend
 
-### Step 3 — Reassess the Primary Survey
+A falling GCS may be more important than a single absolute value.
 
-Return to:
+**Prevention:**
 
-> **<C>ABCDE**
+Compare every assessment with the previous one.
 
-Do not assume the cause is neurological before reassessing the whole patient.
+#### Error 4 — Attributing Deterioration to Intoxication
 
-### Step 4 — Correct Reversible Threats
+Intoxication may coexist with significant intracranial injury.
 
-Address:
+**Prevention:**
 
-- airway compromise;
-- hypoxia;
-- inadequate ventilation;
-- hypotension;
-- haemorrhage;
-- hypoglycaemia;
-- seizures;
-- and other immediately reversible abnormalities.
+Do not use intoxication as a diagnosis of exclusion for traumatic neurological deterioration.
 
-### Step 5 — Identify the Likely Cause
+#### Error 5 — Forgetting Hypoxia and Hypotension
 
-Consider:
+Secondary physiological insults may worsen neurological outcome.
 
-- traumatic intracranial injury;
-- expanding haemorrhage;
-- cerebral oedema;
-- seizure;
-- hypoxia;
-- hypotension;
-- medication;
-- intoxication;
-- metabolic disturbance;
-- or spinal injury.
+**Prevention:**
 
-### Step 6 — Escalate
+Reassess oxygenation and perfusion whenever neurological status changes.
 
-Activate the appropriate:
+#### Error 6 — Forgetting Spinal Cord Injury
 
-- senior clinician;
-- neurosurgical service;
-- critical care team;
-- imaging pathway;
-- trauma service;
-- or transfer pathway.
+Weakness or altered consciousness may occur in patients with spinal injury.
 
-### Step 7 — Reassess After Intervention
+**Prevention:**
 
-The patient's response provides additional information.
+Integrate motor and sensory findings with mechanism and examination.
 
-Ask:
+#### Error 7 — Sending an Unstable Patient to Imaging
 
-> **"Did the neurological and physiological state improve as expected?"**
+Diagnostic imaging is not automatically the next step for every patient.
 
-If not, reconsider the diagnosis and strategy.
+**Prevention:**
 
-## Practical Mental Model
+Ask whether the patient is stable enough to leave the resuscitation environment.
 
-The disability assessment can be summarised as:
+#### Error 8 — Waiting for Complete Neurological Collapse
 
-> **Baseline → GCS → Pupils → Motor → Physiology → Trend → Cause → Action → Reassess**
+A patient may deteriorate progressively before catastrophic signs appear.
 
-This is not a rigid sequence.
+**Prevention:**
 
-Several components should occur in parallel.
+Escalate when the trajectory is concerning rather than waiting for irreversible deterioration.
 
-The leader should continuously integrate the neurological examination with the patient's overall physiology.
+---
 
-## Case-Based Leadership Discussion
+## Case-Based Discussion
 
-### The Initial Assessment
+### Case-Based Leadership Discussion
+
+#### The Initial Assessment
 
 The patient arrives after a high-energy motorcycle collision.
 
@@ -982,7 +1112,7 @@ The leader should:
 
 The leader should also anticipate the possibility of deterioration.
 
-### Ten Minutes Later
+#### Ten Minutes Later
 
 The patient's GCS falls to 10/15.
 
@@ -1013,7 +1143,7 @@ The important leadership decision is not simply recognising that the GCS has fal
 
 It is recognising that the patient's trajectory has changed and that the plan must change with it.
 
-### Leadership Lessons
+#### Leadership Lessons
 
 The case illustrates several principles:
 
@@ -1028,117 +1158,19 @@ The case illustrates several principles:
 9. Anticipate the need for imaging, specialist review, and critical care.
 10. Communicate deterioration explicitly to the entire team.
 
-## Practical Checklist for the Trauma Team Leader
+---
 
-### Before the Assessment
+## Key Takeaways
 
-- Establish the pre-hospital neurological trend.
-- Ask about loss of consciousness.
-- Ask about seizure activity.
-- Ask about medications and sedation.
-- Review episodes of hypoxia or hypotension.
-- Identify factors that may make the examination unreliable.
-
-### During the Assessment
-
-- Record GCS.
-- Record individual components where possible.
-- Assess pupils.
-- Assess motor symmetry.
-- Look for focal neurological deficits.
-- Check glucose when indicated.
-- Assess oxygenation and circulation.
-- Consider spinal cord injury.
-
-### When the Patient Deteriorates
-
-- State the change clearly.
-- Reassess <C>ABCDE.
-- Check airway and oxygenation.
-- Check circulation and haemorrhage.
-- Check glucose.
-- Repeat GCS and pupils.
-- Review medications and sedation.
-- Consider intracranial pathology.
-- Escalate early.
-- Arrange appropriate definitive assessment.
-- Reassess response.
-
-## Error Prevention
-
-### Error 1 — Documenting Only the Total GCS
-
-A total score without the components provides less information about the neurological trajectory.
-
-**Prevention:**
-
-Record the individual components whenever possible.
-
-### Error 2 — Assuming a Low GCS Is the Diagnosis
-
-The GCS describes responsiveness but does not identify the cause.
-
-**Prevention:**
-
-Always interpret the score within the clinical context.
-
-### Error 3 — Ignoring the Trend
-
-A falling GCS may be more important than a single absolute value.
-
-**Prevention:**
-
-Compare every assessment with the previous one.
-
-### Error 4 — Attributing Deterioration to Intoxication
-
-Intoxication may coexist with significant intracranial injury.
-
-**Prevention:**
-
-Do not use intoxication as a diagnosis of exclusion for traumatic neurological deterioration.
-
-### Error 5 — Forgetting Hypoxia and Hypotension
-
-Secondary physiological insults may worsen neurological outcome.
-
-**Prevention:**
-
-Reassess oxygenation and perfusion whenever neurological status changes.
-
-### Error 6 — Forgetting Spinal Cord Injury
-
-Weakness or altered consciousness may occur in patients with spinal injury.
-
-**Prevention:**
-
-Integrate motor and sensory findings with mechanism and examination.
-
-### Error 7 — Sending an Unstable Patient to Imaging
-
-Diagnostic imaging is not automatically the next step for every patient.
-
-**Prevention:**
-
-Ask whether the patient is stable enough to leave the resuscitation environment.
-
-### Error 8 — Waiting for Complete Neurological Collapse
-
-A patient may deteriorate progressively before catastrophic signs appear.
-
-**Prevention:**
-
-Escalate when the trajectory is concerning rather than waiting for irreversible deterioration.
-
-## Clinical Pearl
+### Clinical Pearl
 
 > **A falling GCS is not merely a number that has changed. It is a change in the patient's clinical trajectory until proven otherwise.**
 
-## Leadership Pearl
+### Leadership Pearl
 
 > **The Trauma Team Leader should know the patient's neurological baseline, the current neurological state, and the direction of travel at all times.**
 
-## Final Takeaway
+### Final Takeaway
 
 The disability assessment is a rapid, structured neurological assessment performed within the wider trauma resuscitation.
 
@@ -1160,7 +1192,7 @@ The purpose of the disability assessment is ultimately simple:
 
 > **Recognise neurological deterioration early enough to change the patient's outcome.**
 
-## Summary
+### Summary
 
 The key principles of disability assessment in trauma are:
 
@@ -1181,3 +1213,9 @@ The key principles of disability assessment in trauma are:
 - and anticipate the next step before the patient deteriorates further.
 
 > **Disability assessment is not the final step of the primary survey. It is a continuous process of recognising neurological change, protecting the injured brain, and directing the patient towards definitive care.**
+
+---
+
+## References
+
+References will be added and verified during the evidence-review stage of the manuscript.

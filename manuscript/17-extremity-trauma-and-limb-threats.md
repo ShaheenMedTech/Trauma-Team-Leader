@@ -1,5 +1,7 @@
 # Chapter 17 — Extremity Trauma and Limb Threats
 
+---
+
 ## Clinical Scenario
 
 A 29-year-old man is brought to the resuscitation room following a high-speed motorcycle collision.
@@ -53,9 +55,9 @@ By the end of this chapter, the reader should be able to:
 
 ---
 
-# Key Concepts
+## Key Concepts
 
-## Extremity Trauma Can Threaten Life
+### Extremity Trauma Can Threaten Life
 
 Limb injuries are often associated with fractures, dislocations, soft-tissue injury, and pain.
 
@@ -80,7 +82,7 @@ Equally, apparently isolated limb trauma should not be assumed to be minor.
 
 ---
 
-## Extremity Trauma Can Threaten the Limb
+### Extremity Trauma Can Threaten the Limb
 
 Limb-threatening pathology may result from:
 
@@ -100,7 +102,7 @@ The leader should therefore continuously integrate:
 
 ---
 
-## The Neurovascular Examination Is a Core Trauma Skill
+### The Neurovascular Examination Is a Core Trauma Skill
 
 A neurovascular examination should not be regarded as a single examination performed once.
 
@@ -120,9 +122,11 @@ A vague statement such as "neurovascularly intact" is less useful than a structu
 
 ---
 
-# Initial Limb Assessment
+## Practical Approach
 
-## Look
+### Initial Limb Assessment
+
+#### Look
 
 The first assessment should identify obvious abnormalities.
 
@@ -148,7 +152,7 @@ The limb should be compared with the contralateral side when appropriate.
 
 ---
 
-## Feel
+#### Feel
 
 Assessment should include:
 
@@ -165,7 +169,7 @@ If a fracture or dislocation is obvious, the priority is to assess whether immed
 
 ---
 
-## Move
+#### Move
 
 Movement should be assessed carefully.
 
@@ -181,11 +185,9 @@ Movement should not be forced through an unstable injury.
 
 Particular attention should be paid to pain associated with passive stretch when compartment syndrome is suspected.
 
----
+### Neurovascular Assessment
 
-# Neurovascular Assessment
-
-## Vascular Assessment
+#### Vascular Assessment
 
 The vascular examination should include assessment of:
 
@@ -212,7 +214,7 @@ The leader should interpret the vascular findings in the context of:
 
 ---
 
-## Neurological Assessment
+#### Neurological Assessment
 
 The neurological examination should assess the major peripheral nerve territories relevant to the injured limb.
 
@@ -235,7 +237,7 @@ A new neurological deficit following trauma may indicate:
 
 ---
 
-## Document the Examination
+#### Document the Examination
 
 The team should document the neurovascular status in clear terms.
 
@@ -259,11 +261,9 @@ This becomes particularly important when the patient undergoes:
 - surgery;
 - or changes in clinical condition.
 
----
+### Hard Signs of Vascular Injury
 
-# Hard Signs of Vascular Injury
-
-## Recognising Major Arterial Injury
+#### Recognising Major Arterial Injury
 
 Certain findings should raise immediate concern for major arterial injury.
 
@@ -283,7 +283,7 @@ However, the key principle is:
 
 ---
 
-## Limb Ischaemia Is Time Critical
+#### Limb Ischaemia Is Time Critical
 
 A poorly perfused limb requires urgent assessment.
 
@@ -298,11 +298,9 @@ The leader should consider:
 
 The longer a critically ischaemic limb remains without adequate perfusion, the greater the risk of irreversible tissue injury.
 
----
+### Fracture and Dislocation
 
-# Fracture and Dislocation
-
-## Realignment
+#### Realignment
 
 Gross deformity may compromise:
 
@@ -317,7 +315,7 @@ The procedure should be performed with appropriate analgesia, sedation, expertis
 
 ---
 
-## Reassess After Reduction
+#### Reassess After Reduction
 
 A neurovascular assessment must be repeated after:
 
@@ -332,11 +330,9 @@ The leader should specifically ask:
 
 A previously perfused limb that becomes poorly perfused after reduction or splinting requires immediate reassessment.
 
----
+### Splinting
 
-# Splinting
-
-## Purpose of Splinting
+#### Purpose of Splinting
 
 Appropriate splinting may:
 
@@ -351,7 +347,7 @@ Splinting should not compromise circulation.
 
 ---
 
-## Avoid Excessive Tightness
+#### Avoid Excessive Tightness
 
 After applying a splint or dressing, reassess:
 
@@ -365,11 +361,9 @@ After applying a splint or dressing, reassess:
 
 A well-intentioned intervention can become harmful if it compromises perfusion or increases compartment pressure.
 
----
+### Major Limb Haemorrhage
 
-# Major Limb Haemorrhage
-
-## Immediate Control
+#### Immediate Control
 
 Major external haemorrhage from an extremity should be controlled immediately.
 
@@ -386,7 +380,7 @@ The intervention should be appropriate to the source and severity of bleeding.
 
 ---
 
-## Tourniquets
+#### Tourniquets
 
 A tourniquet may be lifesaving in uncontrolled major extremity haemorrhage.
 
@@ -402,11 +396,9 @@ A tourniquet should not be applied casually to a minor wound.
 
 The decision should be based on the severity of haemorrhage and the ability to control it effectively by other means.
 
----
+### Open Fractures
 
-# Open Fractures
-
-## Recognise the Injury
+#### Recognise the Injury
 
 An open fracture should be suspected whenever there is a wound associated with a fracture, even when the wound appears small.
 
@@ -416,7 +408,7 @@ The leader should avoid unnecessary repeated examination or manipulation of the 
 
 ---
 
-## Initial Management
+#### Initial Management
 
 Initial management should include:
 
@@ -435,7 +427,7 @@ Antibiotics should be given as early as possible when indicated by the open frac
 
 ---
 
-## Do Not Perform Repeated Wound Manipulation
+#### Do Not Perform Repeated Wound Manipulation
 
 The open wound should not be repeatedly explored in the emergency department in an attempt to determine its depth or severity.
 
@@ -445,11 +437,9 @@ The priority is:
 
 Definitive wound assessment and debridement should occur through the appropriate surgical pathway.
 
----
+### Contamination
 
-# Contamination
-
-## Highly Contaminated Injuries
+#### Highly Contaminated Injuries
 
 The team should identify contamination involving:
 
@@ -465,11 +455,9 @@ The mechanism and contamination should be communicated clearly to the receiving 
 
 Highly contaminated wounds may require particularly urgent operative management.
 
----
+### Acute Compartment Syndrome
 
-# Acute Compartment Syndrome
-
-## Why It Matters
+#### Why It Matters
 
 Acute compartment syndrome is a limb-threatening emergency caused by increased pressure within a closed myofascial compartment resulting in impaired tissue perfusion.
 
@@ -487,7 +475,7 @@ The condition can result in irreversible muscle and nerve injury if diagnosis an
 
 ---
 
-## Clinical Features
+#### Clinical Features
 
 Important findings include:
 
@@ -503,7 +491,7 @@ Classical late findings such as paralysis or absent pulses may occur late and sh
 
 ---
 
-## Pulses Do Not Exclude Compartment Syndrome
+#### Pulses Do Not Exclude Compartment Syndrome
 
 A palpable distal pulse does not exclude acute compartment syndrome.
 
@@ -515,7 +503,7 @@ Therefore:
 
 ---
 
-## High-Risk Patients
+#### High-Risk Patients
 
 Particular vigilance is required in patients with:
 
@@ -529,7 +517,7 @@ Particular vigilance is required in patients with:
 
 ---
 
-## Immediate Actions
+#### Immediate Actions
 
 When compartment syndrome is suspected, the team should:
 
@@ -544,7 +532,7 @@ The limb should be reassessed repeatedly if the diagnosis remains uncertain.
 
 ---
 
-## Pressure Measurement
+#### Pressure Measurement
 
 Intracompartmental pressure measurement may be useful when:
 
@@ -561,7 +549,7 @@ However, pressure measurements must always be interpreted in the clinical contex
 
 ---
 
-## The Team Leader's Role in Compartment Syndrome
+#### The Team Leader's Role in Compartment Syndrome
 
 The leader should ensure that:
 
@@ -574,11 +562,9 @@ The leader should ensure that:
 
 A missed compartment syndrome can result in permanent disability.
 
----
+### Crush Injury
 
-# Crush Injury
-
-## Systemic Consequences
+#### Systemic Consequences
 
 Severe crush injury may produce complications beyond the injured limb.
 
@@ -597,7 +583,7 @@ The leader should therefore consider both:
 
 ---
 
-## Reassessment
+#### Reassessment
 
 Patients with significant crush injury require ongoing assessment of:
 
@@ -611,11 +597,9 @@ Patients with significant crush injury require ongoing assessment of:
 
 The precise resuscitation strategy should follow local major trauma and critical care protocols.
 
----
+### Mangled Extremity
 
-# Mangled Extremity
-
-## Definition
+#### Definition
 
 A mangled extremity may involve a combination of:
 
@@ -630,7 +614,7 @@ These injuries may threaten both limb viability and the patient's overall physio
 
 ---
 
-## Initial Priorities
+#### Initial Priorities
 
 The immediate priorities are:
 
@@ -645,11 +629,9 @@ The immediate priorities are:
 9. Activate the relevant specialist teams.
 10. Establish an early definitive management strategy.
 
----
+### Limb Salvage Versus Amputation
 
-# Limb Salvage Versus Amputation
-
-## A Multidisciplinary Decision
+#### A Multidisciplinary Decision
 
 The decision to salvage or amputate a severely injured limb should not be based on a single score or isolated clinical finding.
 
@@ -665,7 +647,7 @@ The decision may require input from:
 
 ---
 
-## Factors Affecting the Decision
+#### Factors Affecting the Decision
 
 The team should consider:
 
@@ -687,7 +669,7 @@ A technically salvageable limb is not necessarily a functionally salvageable lim
 
 ---
 
-## Do Not Decide in Isolation
+#### Do Not Decide in Isolation
 
 The trauma leader should avoid premature statements such as:
 
@@ -699,11 +681,9 @@ or:
 
 The correct approach is to establish the injury pattern, restore life-threatening physiology, obtain appropriate specialist input, and develop a multidisciplinary plan.
 
----
+### Vascular Injury Associated With Fracture or Dislocation
 
-# Vascular Injury Associated With Fracture or Dislocation
-
-## Think Anatomically
+#### Think Anatomically
 
 Certain fracture and dislocation patterns carry a high risk of vascular injury.
 
@@ -719,7 +699,7 @@ A normal pulse examination at one point in time does not eliminate the need for 
 
 ---
 
-## Reduction May Be the First Intervention
+#### Reduction May Be the First Intervention
 
 If a dislocation is causing vascular compromise, urgent reduction may be required.
 
@@ -727,11 +707,9 @@ The team should then immediately repeat the neurovascular examination.
 
 If perfusion remains compromised, urgent vascular assessment and intervention are required.
 
----
+### Imaging
 
-# Imaging
-
-## Imaging Should Answer a Question
+#### Imaging Should Answer a Question
 
 The leader should ask:
 
@@ -754,17 +732,15 @@ The choice depends on:
 
 ---
 
-## Do Not Delay Definitive Treatment
+#### Do Not Delay Definitive Treatment
 
 A critically ischaemic limb should not be sent through a prolonged diagnostic pathway when clinical findings already indicate the need for urgent intervention.
 
 Similarly, a patient who requires immediate operative management should not be delayed simply to complete imaging that will not alter the immediate decision.
 
----
+### Documentation
 
-# Documentation
-
-## What Should Be Recorded?
+#### What Should Be Recorded?
 
 The trauma record should include:
 
@@ -790,7 +766,7 @@ The trauma record should include:
 
 ---
 
-## Time Matters
+#### Time Matters
 
 Where important interventions occur, the time should be recorded.
 
@@ -805,11 +781,9 @@ This is particularly important for:
 
 Clear documentation improves communication and supports safe continuity of care.
 
----
+### Reassessment
 
-# Reassessment
-
-## The Limb Must Be Rechecked
+#### The Limb Must Be Rechecked
 
 The initial examination is only a snapshot.
 
@@ -827,7 +801,7 @@ Reassessment is required after:
 
 ---
 
-## A Changing Limb Is a New Clinical Problem
+#### A Changing Limb Is a New Clinical Problem
 
 The leader should treat a significant change in limb status as a trigger for reassessment.
 
@@ -845,11 +819,9 @@ requires immediate reassessment.
 
 requires immediate reassessment.
 
----
+### Transfer of the Patient
 
-# Transfer of the Patient
-
-## Transfer Does Not End Responsibility
+#### Transfer Does Not End Responsibility
 
 Patients with complex extremity trauma may require transfer to:
 
@@ -870,106 +842,17 @@ Before transfer, the leader should ensure that:
 - specialist communication has occurred;
 - and the receiving team understands the current limb status.
 
----
-
-# Common Errors
-
-## Error 1 — Treating the Fracture and Forgetting the Limb
-
-A fracture is not simply a radiological diagnosis.
-
-The team must ask:
-
-> **Is the limb perfused and neurologically functional?**
-
----
-
-## Error 2 — Documenting "Neurovascularly Intact" Without Details
-
-This may hide important changes.
-
-Record the actual findings.
-
----
-
-## Error 3 — Assuming Pulses Exclude Compartment Syndrome
-
-They do not.
-
-Clinical assessment remains essential.
-
----
-
-## Error 4 — Failing to Reassess After Reduction
-
-A reduction can improve or worsen vascular and neurological status.
-
-Always reassess.
-
----
-
-## Error 5 — Applying a Tight Circumferential Dressing
-
-A dressing or splint that compromises perfusion can worsen an already threatened limb.
-
-Reassess after application.
-
----
-
-## Error 6 — Delaying Antibiotics in an Open Fracture
-
-Early antibiotics are an important component of open fracture management.
-
-Follow the local open fracture protocol.
-
----
-
-## Error 7 — Repeatedly Manipulating an Open Wound
-
-Repeated emergency department wound exploration does not replace definitive surgical debridement.
-
-Protect the wound and activate the appropriate pathway.
-
----
-
-## Error 8 — Sending a Critically Ischaemic Limb for Unnecessary Imaging
-
-If clinical findings indicate immediate intervention, investigation should not create avoidable delay.
-
----
-
-## Error 9 — Focusing Only on the Limb
-
-A severely injured limb may coexist with:
-
-- major haemorrhage;
-- chest trauma;
-- abdominal injury;
-- head injury;
-- pelvic trauma;
-- or systemic shock.
-
-The patient remains a trauma patient.
-
----
-
-## Error 10 — Prematurely Declaring the Limb Unsalvageable
-
-Limb salvage decisions should involve appropriate multidisciplinary expertise and consideration of expected function.
-
----
-
-# Trauma Team Leader Decision Framework
+### Trauma Team Leader Decision Framework
 
 When faced with severe extremity trauma, the leader should ask:
 
-### 1. Is the patient bleeding?
+#### 1. Is the patient bleeding?
 
 - Is there major external haemorrhage?
 - Is a tourniquet required?
 - Is there another source of bleeding?
 
-### 2. Is the limb perfused?
+#### 2. Is the limb perfused?
 
 - Is the limb warm?
 - What is the colour?
@@ -977,13 +860,13 @@ When faced with severe extremity trauma, the leader should ask:
 - Are Doppler signals present?
 - Is there evidence of ischaemia?
 
-### 3. Is the limb neurologically intact?
+#### 3. Is the limb neurologically intact?
 
 - What is motor function?
 - What is sensation?
 - Has this changed?
 
-### 4. Is there a compartment syndrome?
+#### 4. Is there a compartment syndrome?
 
 - Is the pain disproportionate?
 - Is there pain on passive stretch?
@@ -991,7 +874,7 @@ When faced with severe extremity trauma, the leader should ask:
 - Is the examination reliable?
 - Does the patient require urgent surgical assessment?
 
-### 5. Is the injury open?
+#### 5. Is the injury open?
 
 - Is there a wound?
 - Is there contamination?
@@ -999,13 +882,13 @@ When faced with severe extremity trauma, the leader should ask:
 - Is tetanus prophylaxis required?
 - Has the limb been protected?
 
-### 6. Does the limb require reduction?
+#### 6. Does the limb require reduction?
 
 - Is there gross deformity?
 - Is vascular or neurological function compromised?
 - Is the skin threatened?
 
-### 7. What specialist input is required?
+#### 7. What specialist input is required?
 
 Consider:
 
@@ -1016,7 +899,7 @@ Consider:
 - critical care;
 - rehabilitation.
 
-### 8. Does the patient need immediate definitive treatment?
+#### 8. Does the patient need immediate definitive treatment?
 
 The leader should determine whether the next step is:
 
@@ -1029,7 +912,15 @@ The leader should determine whether the next step is:
 
 ---
 
-# Communication Within the Trauma Team
+## Role of the Trauma Team Leader
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Team Communication
+
+### Communication Within the Trauma Team
 
 The leader should communicate the limb threat explicitly.
 
@@ -1051,7 +942,98 @@ The communication should identify:
 
 ---
 
-# Clinical Scenario — Revisited
+## Common Pitfalls
+
+### Common Errors
+
+#### Error 1 — Treating the Fracture and Forgetting the Limb
+
+A fracture is not simply a radiological diagnosis.
+
+The team must ask:
+
+> **Is the limb perfused and neurologically functional?**
+
+---
+
+#### Error 2 — Documenting "Neurovascularly Intact" Without Details
+
+This may hide important changes.
+
+Record the actual findings.
+
+---
+
+#### Error 3 — Assuming Pulses Exclude Compartment Syndrome
+
+They do not.
+
+Clinical assessment remains essential.
+
+---
+
+#### Error 4 — Failing to Reassess After Reduction
+
+A reduction can improve or worsen vascular and neurological status.
+
+Always reassess.
+
+---
+
+#### Error 5 — Applying a Tight Circumferential Dressing
+
+A dressing or splint that compromises perfusion can worsen an already threatened limb.
+
+Reassess after application.
+
+---
+
+#### Error 6 — Delaying Antibiotics in an Open Fracture
+
+Early antibiotics are an important component of open fracture management.
+
+Follow the local open fracture protocol.
+
+---
+
+#### Error 7 — Repeatedly Manipulating an Open Wound
+
+Repeated emergency department wound exploration does not replace definitive surgical debridement.
+
+Protect the wound and activate the appropriate pathway.
+
+---
+
+#### Error 8 — Sending a Critically Ischaemic Limb for Unnecessary Imaging
+
+If clinical findings indicate immediate intervention, investigation should not create avoidable delay.
+
+---
+
+#### Error 9 — Focusing Only on the Limb
+
+A severely injured limb may coexist with:
+
+- major haemorrhage;
+- chest trauma;
+- abdominal injury;
+- head injury;
+- pelvic trauma;
+- or systemic shock.
+
+The patient remains a trauma patient.
+
+---
+
+#### Error 10 — Prematurely Declaring the Limb Unsalvageable
+
+Limb salvage decisions should involve appropriate multidisciplinary expertise and consideration of expected function.
+
+---
+
+## Case-Based Discussion
+
+### Clinical Scenario — Revisited
 
 The 29-year-old motorcycle collision patient has a grossly deformed open lower-limb injury.
 
@@ -1082,13 +1064,13 @@ The leader should not allow a diagnostic pathway to delay definitive treatment o
 
 ---
 
-# Clinical Pearl
+## Key Takeaways
+
+### Clinical Pearl
 
 > **A limb injury is never just a fracture. Always ask: Is it bleeding? Is it perfused? Is it neurologically intact? Is there a compartment syndrome? Is it open? And what does this patient need next?**
 
----
-
-# Final Takeaways
+### Final Takeaways
 
 1. Severe extremity trauma can threaten both life and limb.
 2. Major limb haemorrhage requires immediate recognition and control.
@@ -1105,7 +1087,7 @@ The leader should not allow a diagnostic pathway to delay definitive treatment o
 
 ---
 
-## Team Leader Checklist
+#### Team Leader Checklist
 
 **EXTREMITY TRAUMA**
 
@@ -1130,3 +1112,9 @@ The leader should not allow a diagnostic pathway to delay definitive treatment o
 - [ ] Imaging does not create avoidable delay
 - [ ] Reassessment plan established
 - [ ] Transfer and handover plan documented
+
+---
+
+## References
+
+References will be added and verified during the evidence-review stage of the manuscript.
