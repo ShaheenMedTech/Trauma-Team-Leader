@@ -1,6 +1,22 @@
 # Chapter 24 — Anticipating the Next Problem
 
-## Introduction
+---
+
+## Clinical Scenario
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Learning Objectives
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Key Concepts
+
+### Introduction
 
 A strong trauma team leader does not only respond to the problem that is visible now.
 
@@ -25,9 +41,7 @@ Anticipation is not prediction with certainty.
 
 It is the disciplined identification of plausible future problems, followed by preparation for those problems before they become critical.
 
----
-
-# 24.1 The Core Principle
+### The Core Principle
 
 The central principle is:
 
@@ -63,15 +77,13 @@ and:
 
 > **crisis → controlled response**
 
----
-
-# 24.2 Reactive Versus Anticipatory Leadership
+### Reactive Versus Anticipatory Leadership
 
 A reactive leader waits for events.
 
 An anticipatory leader prepares for them.
 
-### Reactive pattern
+#### Reactive pattern
 
 ```text
 Problem appears
@@ -87,7 +99,7 @@ Team prepares intervention
 Treatment begins
 ````
 
-### Anticipatory pattern
+#### Anticipatory pattern
 
 ```text
 Risk recognised
@@ -107,9 +119,7 @@ The difference may only be measured in seconds.
 
 In major trauma, seconds may matter.
 
----
-
-# 24.3 Anticipation Begins With the Mechanism
+### Anticipation Begins With the Mechanism
 
 The mechanism of injury provides an early forecast of potential problems.
 
@@ -128,7 +138,7 @@ Mechanism should therefore influence the leader's mental model from the beginnin
 
 Examples include:
 
-### High-energy blunt trauma
+#### High-energy blunt trauma
 
 Potential future problems include:
 
@@ -140,7 +150,7 @@ Potential future problems include:
 * traumatic brain injury
 * deterioration after initially normal observations
 
-### Penetrating trauma
+#### Penetrating trauma
 
 Potential future problems include:
 
@@ -152,7 +162,7 @@ Potential future problems include:
 * cardiac injury
 * delayed physiological deterioration
 
-### Crush injury
+#### Crush injury
 
 Potential future problems include:
 
@@ -170,9 +180,7 @@ The purpose is to develop a habit of asking:
 
 > **Given what happened, what could happen next?**
 
----
-
-# 24.4 The Leader Should Think in Time
+### The Leader Should Think in Time
 
 Trauma problems occur on different timescales.
 
@@ -198,9 +206,7 @@ Potential complications
 
 The leader should maintain awareness across all of these time horizons.
 
----
-
-# 24.5 The Immediate Future
+### The Immediate Future
 
 The first question is:
 
@@ -234,9 +240,7 @@ The aim is not to perform every intervention immediately.
 
 The aim is to avoid losing time when intervention becomes necessary.
 
----
-
-# 24.6 The Next Five to Ten Minutes
+### The Next Five to Ten Minutes
 
 The leader should then ask:
 
@@ -257,9 +261,7 @@ Examples:
 
 This allows the team to prepare the next phase while the current phase is still being managed.
 
----
-
-# 24.7 The Next Major Decision
+### The Next Major Decision
 
 Every major trauma resuscitation contains decision points.
 
@@ -289,9 +291,7 @@ And:
 
 > **Who is responsible for obtaining it?**
 
----
-
-# 24.8 Anticipating Failure
+### Anticipating Failure
 
 One of the most important forms of anticipation is preparing for treatment failure.
 
@@ -301,7 +301,7 @@ Every major intervention should have an implicit question:
 
 Examples:
 
-### Airway
+#### Airway
 
 If the initial airway strategy fails:
 
@@ -312,7 +312,7 @@ If the initial airway strategy fails:
 * Is suction functioning?
 * Is the patient adequately oxygenated?
 
-### Breathing
+#### Breathing
 
 If respiratory status deteriorates:
 
@@ -323,7 +323,7 @@ If respiratory status deteriorates:
 * Could a pneumothorax have developed?
 * Has an intervention failed?
 
-### Circulation
+#### Circulation
 
 If blood pressure remains poor:
 
@@ -333,7 +333,7 @@ If blood pressure remains poor:
 * Is the source of bleeding identified?
 * Is definitive haemorrhage control being pursued?
 
-### Neurology
+#### Neurology
 
 If neurological status deteriorates:
 
@@ -346,9 +346,7 @@ If neurological status deteriorates:
 
 Anticipation means having the next step mentally available before failure occurs.
 
----
-
-# 24.9 The "If This, Then That" Model
+### The "If This, Then That" Model
 
 A simple structure is:
 
@@ -368,37 +366,7 @@ Examples:
 
 This creates pre-planned responses.
 
----
-
-# 24.10 Anticipating the Next Problem Is Not Tunnel Vision
-
-Anticipation must not become fixation.
-
-A leader may correctly predict one problem and still miss another.
-
-For example:
-
-> "This patient is bleeding."
-
-may be true.
-
-But the team may simultaneously need to consider:
-
-* airway compromise
-* hypothermia
-* traumatic brain injury
-* chest injury
-* coagulopathy
-* pelvic injury
-* medication effects
-
-The leader should therefore avoid becoming attached to a single explanation.
-
-The mental model should remain dynamic.
-
----
-
-# 24.11 Maintain a Working Differential
+### Maintain a Working Differential
 
 The leader should maintain a working list of:
 
@@ -429,9 +397,132 @@ What could our interventions cause?
 
 This structure protects against premature closure.
 
+### Reassessment Is an Anticipatory Tool
+
+Reassessment is not simply confirmation of what has already been done.
+
+It is a mechanism for detecting what is changing.
+
+After every major intervention, ask:
+
+1. Did it work?
+2. How do we know?
+3. What changed?
+4. What did not change?
+5. What problem remains?
+6. What problem may appear next?
+
+This converts reassessment into forward-looking clinical reasoning.
+
+### Trend Over Time
+
+A single observation provides a snapshot.
+
+A series of observations provides a trajectory.
+
+The leader should therefore look for:
+
+```text
+Improving
+──────────────►
+
+Stable
+──────────────►
+
+Deteriorating
+──────────────►
+```
+
+The direction of travel may be more informative than a single value.
+
+For example:
+
+> A patient with a borderline observation that is improving may be less concerning than a patient with apparently acceptable observations that are progressively worsening.
+
+The leader should therefore continuously monitor the trajectory.
+
+### The Anticipation Loop
+
+A useful leadership loop is:
+
+```text
+ASSESS
+   ↓
+INTERPRET
+   ↓
+ANTICIPATE
+   ↓
+PREPARE
+   ↓
+ACT
+   ↓
+REASSESS
+   ↓
+ANTICIPATE AGAIN
+```
+
+This is continuous.
+
+It does not stop after one decision.
+
+### The Shared Mental Model
+
+Anticipation is most powerful when the entire team understands what is expected.
+
+A shared mental model means that team members know:
+
+* what is happening
+* what the leader is concerned about
+* what is likely to happen next
+* what each person is doing
+* what the next major decision will be
+
+The team therefore does not need to wait for every instruction.
+
+They can prepare intelligently within their roles.
+
+### Anticipation Does Not Replace Reassessment
+
+Even a well-constructed prediction can be wrong.
+
+Therefore:
+
+> **Anticipate, then verify.**
+
+The leader should remain willing to change the plan.
+
+If the patient behaves differently from expected:
+
+1. Recognise the discrepancy.
+2. Reassess.
+3. Reconsider the working diagnosis.
+4. Communicate the new plan.
+5. Reallocate tasks.
+6. Continue toward definitive treatment.
+
+Flexibility is essential.
+
+### Anticipation and Cognitive Flexibility
+
+A strong leader can hold two ideas simultaneously:
+
+> "This is the most likely explanation."
+
+and:
+
+> "I may still be wrong."
+
+This prevents premature closure.
+
+The leader should remain open to new information.
+
+A deteriorating patient is often telling the team that the current mental model is incomplete.
+
 ---
 
-# 24.12 Anticipating Deterioration in Haemorrhage
+## Practical Approach
+
+### Anticipating Deterioration in Haemorrhage
 
 Haemorrhage is one of the most important areas for anticipation.
 
@@ -461,9 +552,7 @@ A falling blood pressure after a period of apparent stability is not simply a ne
 
 It may represent progression of an existing problem.
 
----
-
-# 24.13 Anticipating Ongoing Bleeding
+### Anticipating Ongoing Bleeding
 
 The leader should ask:
 
@@ -484,9 +573,7 @@ The question remains:
 
 > **Could another source still be active?**
 
----
-
-# 24.14 Anticipating Hypothermia
+### Anticipating Hypothermia
 
 Hypothermia should be anticipated early rather than treated only after it develops.
 
@@ -514,9 +601,7 @@ Hypothermia is not simply a comfort issue.
 
 It may contribute to worsening physiological instability and impaired coagulation.
 
----
-
-# 24.15 Anticipating Coagulopathy
+### Anticipating Coagulopathy
 
 In major haemorrhage, the leader should anticipate deterioration in coagulation.
 
@@ -538,9 +623,7 @@ This reinforces the importance of:
 
 The exact resuscitation strategy should follow local major haemorrhage protocols.
 
----
-
-# 24.16 Anticipating Airway Failure
+### Anticipating Airway Failure
 
 Airway deterioration may be progressive.
 
@@ -571,9 +654,7 @@ Preparation may include:
 * appropriate positioning
 * a clearly communicated rescue plan
 
----
-
-# 24.17 Anticipating Respiratory Deterioration
+### Anticipating Respiratory Deterioration
 
 Respiratory physiology can deteriorate rapidly.
 
@@ -592,9 +673,7 @@ The leader should not wait for a dramatic fall in oxygen saturation before recog
 
 Clinical examination, respiratory effort, chest movement, oxygen requirement and overall trajectory remain important.
 
----
-
-# 24.18 Anticipating Neurological Deterioration
+### Anticipating Neurological Deterioration
 
 A trauma patient with brain injury may deteriorate because of:
 
@@ -626,9 +705,7 @@ Glucose / metabolic causes
 Neurological causes
 ```
 
----
-
-# 24.19 Anticipating the Need for Definitive Treatment
+### Anticipating the Need for Definitive Treatment
 
 Resuscitation is not the endpoint.
 
@@ -653,9 +730,7 @@ The leader must recognise when:
 
 > **resuscitation is becoming a bridge to definitive care.**
 
----
-
-# 24.20 The "Exit Plan"
+### The "Exit Plan"
 
 Every major resuscitation should have an exit plan.
 
@@ -676,9 +751,7 @@ A useful question is:
 
 This extends anticipation beyond the resuscitation itself.
 
----
-
-# 24.21 Anticipating Transfer Problems
+### Anticipating Transfer Problems
 
 Transfer is a high-risk transition.
 
@@ -703,318 +776,7 @@ The leader should avoid creating a situation where:
 
 > **the patient is moved before the team is ready.**
 
----
-
-# 24.22 Anticipating Team Problems
-
-Not every future problem is physiological.
-
-Teams also deteriorate.
-
-Potential team problems include:
-
-* unclear leadership
-* duplicated tasks
-* missed tasks
-* poor communication
-* excessive noise
-* fixation
-* loss of situational awareness
-* fatigue
-* conflict
-* lack of equipment
-* uncertainty about the plan
-
-The leader should therefore ask:
-
-> **What is the team likely to struggle with next?**
-
-If the team is becoming overloaded, redistribute tasks.
-
-If communication is becoming chaotic, re-establish structure.
-
-If several people are speaking simultaneously, restore one clear communication pathway.
-
----
-
-# 24.23 Anticipating Cognitive Overload
-
-As the complexity of the resuscitation increases, cognitive load increases.
-
-The leader may need to:
-
-* prioritise competing problems
-* make decisions
-* communicate
-* monitor the patient
-* supervise procedures
-* coordinate specialists
-* plan definitive care
-
-Trying to personally perform every task increases cognitive overload.
-
-A strong leader therefore uses delegation.
-
-The leader's role is not to personally solve every problem.
-
-The leader's role is to ensure that every important problem has an owner.
-
----
-
-# 24.24 Anticipating Information Failure
-
-A team may have the right personnel and equipment but still fail because critical information is not available.
-
-Examples include:
-
-* unknown anticoagulant use
-* unclear mechanism
-* missing previous medical history
-* incomplete medication history
-* unknown allergy status
-* unavailable imaging
-* delayed laboratory results
-* uncertain timing of deterioration
-
-The leader should ask:
-
-> **What information do we need next?**
-
-Then:
-
-> **Who will obtain it?**
-
-This prevents the entire team from waiting passively for information.
-
----
-
-# 24.25 Anticipating Equipment Failure
-
-Critical equipment should not be assumed to work.
-
-Before it is needed, the team should know:
-
-* where it is
-* who can operate it
-* whether it is functional
-* what the alternative is
-
-This is particularly important for:
-
-* suction
-* oxygen
-* airway equipment
-* monitoring
-* vascular access equipment
-* blood warming equipment
-* chest drainage equipment
-* difficult airway equipment
-
-The principle is:
-
-> **The best time to discover that equipment does not work is before the patient needs it.**
-
----
-
-# 24.26 Anticipating the Second Crisis
-
-One of the most dangerous moments in trauma is when the team believes the crisis has ended.
-
-The patient may initially improve after an intervention and then deteriorate again.
-
-The leader should therefore ask:
-
-> **What would make this patient deteriorate again?**
-
-Examples:
-
-* ongoing bleeding
-* recurrent airway obstruction
-* recurrent pneumothorax
-* displacement of equipment
-* loss of vascular access
-* sedation-related deterioration
-* delayed physiological consequences
-* progression of occult injury
-
-The end of one crisis does not necessarily mean the end of risk.
-
----
-
-# 24.27 Reassessment Is an Anticipatory Tool
-
-Reassessment is not simply confirmation of what has already been done.
-
-It is a mechanism for detecting what is changing.
-
-After every major intervention, ask:
-
-1. Did it work?
-2. How do we know?
-3. What changed?
-4. What did not change?
-5. What problem remains?
-6. What problem may appear next?
-
-This converts reassessment into forward-looking clinical reasoning.
-
----
-
-# 24.28 Trend Over Time
-
-A single observation provides a snapshot.
-
-A series of observations provides a trajectory.
-
-The leader should therefore look for:
-
-```text
-Improving
-──────────────►
-
-Stable
-──────────────►
-
-Deteriorating
-──────────────►
-```
-
-The direction of travel may be more informative than a single value.
-
-For example:
-
-> A patient with a borderline observation that is improving may be less concerning than a patient with apparently acceptable observations that are progressively worsening.
-
-The leader should therefore continuously monitor the trajectory.
-
----
-
-# 24.29 The Anticipation Loop
-
-A useful leadership loop is:
-
-```text
-ASSESS
-   ↓
-INTERPRET
-   ↓
-ANTICIPATE
-   ↓
-PREPARE
-   ↓
-ACT
-   ↓
-REASSESS
-   ↓
-ANTICIPATE AGAIN
-```
-
-This is continuous.
-
-It does not stop after one decision.
-
----
-
-# 24.30 Anticipation and Closed-Loop Communication
-
-Anticipation must be communicated.
-
-It is not sufficient for the leader to think:
-
-> "We may need blood."
-
-The team needs to know what is required.
-
-For example:
-
-> "There is ongoing concern about haemorrhage. Please activate the major haemorrhage protocol and confirm when blood is available."
-
-The receiver should confirm:
-
-> "Major haemorrhage protocol activated. I will confirm when blood arrives."
-
-The leader now knows the task has been understood and assigned.
-
----
-
-# 24.31 Make Future Tasks Visible
-
-If a task will probably become necessary, assign it early.
-
-Examples:
-
-> "Please prepare the airway equipment."
-
-> "Please ensure suction is ready."
-
-> "Please contact the operating theatre."
-
-> "Please inform the blood bank."
-
-> "Please prepare the patient for transfer."
-
-This avoids the delay that occurs when the team waits until the problem is fully established.
-
----
-
-# 24.32 Anticipation Without Premature Action
-
-Anticipation does not mean performing unnecessary interventions.
-
-There is an important distinction between:
-
-> **preparing for a possible problem**
-
-and:
-
-> **treating a problem that has not occurred.**
-
-The leader should avoid unnecessary intervention simply because deterioration is possible.
-
-Preparation may be appropriate while treatment remains conditional.
-
-For example:
-
-> "Prepare the equipment in case the airway deteriorates."
-
-is different from:
-
-> "Perform the intervention immediately."
-
-The decision to intervene should remain based on the clinical situation.
-
----
-
-# 24.33 Avoiding Overprediction
-
-The leader cannot predict everything.
-
-Trying to anticipate every possible complication creates:
-
-* unnecessary complexity
-* distraction
-* excessive communication
-* cognitive overload
-* delayed action
-
-The goal is therefore not:
-
-> **Predict everything.**
-
-The goal is:
-
-> **Predict the most important next problems.**
-
-Prioritise according to:
-
-1. Likelihood
-2. Consequence
-3. Time sensitivity
-4. Ability to prepare
-
----
-
-# 24.34 A Practical Anticipation Matrix
+### A Practical Anticipation Matrix
 
 | Potential problem          | Likelihood    | Consequence  | Time sensitivity      | Preparation                                |
 | -------------------------- | ------------- | ------------ | --------------------- | ------------------------------------------ |
@@ -1029,69 +791,23 @@ The exact assessment depends on the patient.
 
 The matrix is a thinking tool rather than a rigid protocol.
 
----
-
-# 24.35 Ask the Team to Anticipate
-
-Anticipation should not be limited to the leader.
-
-The leader can deliberately ask:
-
-> **"What do you think is going to become our next problem?"**
-
-This can be directed to:
-
-* airway lead
-* circulation lead
-* nursing team
-* anaesthesia
-* surgery
-* radiology
-* other specialists
-
-Different team members see different parts of the resuscitation.
-
-The leader can combine these perspectives into a more complete picture.
-
----
-
-# 24.36 Encourage Speaking Up
-
-A team member may notice deterioration before the leader.
-
-The leader should create an environment in which concerns can be voiced.
-
-Useful phrases include:
-
-> "Tell me if you see anything changing."
-
-> "Call out any deterioration immediately."
-
-> "If you think we are missing something, say so."
-
-This strengthens situational awareness.
-
----
-
-# 24.37 The Five-Question Anticipation Check
+### The Five-Question Anticipation Check
 
 At any point during resuscitation, the leader can ask:
 
-### 1. What is the biggest threat right now?
+#### 1. What is the biggest threat right now?
 
-### 2. What is likely to become the biggest threat next?
+#### 2. What is likely to become the biggest threat next?
 
-### 3. What would tell us that deterioration is occurring?
+#### 3. What would tell us that deterioration is occurring?
 
-### 4. What can we prepare now?
+#### 4. What can we prepare now?
 
-### 5. What is our next definitive step?
+#### 5. What is our next definitive step?
 
 These five questions provide a compact cognitive framework.
 
----
-
-# 24.38 The Thirty-Second Forward Scan
+### The Thirty-Second Forward Scan
 
 When the situation permits, the leader can perform a brief mental scan:
 
@@ -1107,9 +823,7 @@ When the situation permits, the leader can perform a brief mental scan:
 
 This can often be completed within seconds.
 
----
-
-# 24.39 Anticipation During Major Haemorrhage
+### Anticipation During Major Haemorrhage
 
 During major haemorrhage, anticipation becomes particularly important.
 
@@ -1135,9 +849,7 @@ Blood products support the patient.
 
 They do not replace definitive haemorrhage control.
 
----
-
-# 24.40 Anticipation During Difficult Airway Management
+### Anticipation During Difficult Airway Management
 
 During difficult airway management, the leader should anticipate failure before it occurs.
 
@@ -1153,9 +865,7 @@ Questions include:
 
 The team should never discover its rescue strategy only after the primary strategy has failed.
 
----
-
-# 24.41 Anticipation During Chest Trauma
+### Anticipation During Chest Trauma
 
 Chest trauma can evolve rapidly.
 
@@ -1170,9 +880,7 @@ The leader should consider:
 
 If the patient's respiratory condition changes, the leader should reassess rather than relying on an earlier diagnosis.
 
----
-
-# 24.42 Anticipation in Head Injury
+### Anticipation in Head Injury
 
 In significant head injury, deterioration may occur because of both primary and secondary injury.
 
@@ -1191,9 +899,7 @@ The principle remains:
 
 > **Prevent secondary physiological deterioration while pursuing definitive management.**
 
----
-
-# 24.43 Anticipation in Pelvic Trauma
+### Anticipation in Pelvic Trauma
 
 A patient with suspected pelvic haemorrhage may deteriorate despite limited external evidence of blood loss.
 
@@ -1208,9 +914,7 @@ The leader should consider:
 
 The absence of obvious external bleeding does not exclude major internal haemorrhage.
 
----
-
-# 24.44 Anticipating Diagnostic Delay
+### Anticipating Diagnostic Delay
 
 Diagnostic testing may take time.
 
@@ -1228,9 +932,7 @@ The correct balance is:
 
 > **Use the information available while continuing to treat the life-threatening problem.**
 
----
-
-# 24.45 Anticipating the Effect of Each Intervention
+### Anticipating the Effect of Each Intervention
 
 Every intervention changes the system.
 
@@ -1251,77 +953,7 @@ This does not mean avoiding necessary treatment.
 
 It means recognising that interventions have consequences.
 
----
-
-# 24.46 The Leader as a Step Ahead
-
-A useful description of effective trauma leadership is:
-
-> **The leader should be one step ahead of the resuscitation, not five steps behind it.**
-
-Being one step ahead means:
-
-* knowing the current problem
-* anticipating the next problem
-* preparing the team
-* communicating the plan
-* reassessing continuously
-
-Being five steps behind means:
-
-* reacting to deterioration
-* searching for equipment
-* discovering missing information
-* deciding who should act
-* communicating after the crisis has already developed
-
-The difference is preparation.
-
----
-
-# 24.47 Anticipation and Pace
-
-Anticipation improves pace without creating unnecessary haste.
-
-A team that prepares early can act rapidly when required.
-
-A team that prepares late may become frantic.
-
-The goal is:
-
-> **Calm preparation followed by decisive action.**
-
-This is one of the characteristics of a high-functioning trauma team.
-
----
-
-# 24.48 Avoiding the "Everything Is Fine" Trap
-
-Temporary improvement can be misleading.
-
-For example:
-
-* blood pressure improves
-* oxygen saturation improves
-* airway is secured
-* bleeding appears controlled
-* patient becomes more responsive
-
-The leader should still ask:
-
-> **What problem remains?**
-
-and:
-
-> **What could make the patient deteriorate again?**
-
-Improvement is reassuring.
-
-It is not permission to stop thinking.
-
----
-
-# 24.49 Anticipation Before Imaging
+### Anticipation Before Imaging
 
 Before moving a trauma patient to imaging, the leader should consider:
 
@@ -1336,9 +968,7 @@ Before moving a trauma patient to imaging, the leader should consider:
 
 The decision to image is therefore also a logistics and safety decision.
 
----
-
-# 24.50 Anticipation Before Theatre
+### Anticipation Before Theatre
 
 Before transfer to theatre, the leader should consider:
 
@@ -1352,9 +982,7 @@ Before transfer to theatre, the leader should consider:
 
 The objective is to make the transition controlled rather than improvised.
 
----
-
-# 24.51 Anticipation Before Handover
+### Anticipation Before Handover
 
 Before handover, the leader should ensure that the receiving team understands:
 
@@ -1381,27 +1009,140 @@ A good handover should answer:
 
 > **What needs to happen now?**
 
+### A Structured Anticipation Pause
+
+When the situation allows, the leader can briefly pause and state:
+
+> **"Current problem: ..."**
+
+> **"Expected next problem: ..."**
+
+> **"If that happens: ..."**
+
+> **"We are preparing: ..."**
+
+> **"Definitive plan: ..."**
+
+For example:
+
+> "Current problem is haemodynamic instability with suspected ongoing bleeding. Our next concern is continued blood loss. If the patient deteriorates further, we will escalate haemorrhage control and resuscitation. Blood is being prepared now. We need to move toward definitive haemorrhage control."
+
+This creates a shared mental model.
+
+### The Anticipation Checklist
+
+Before moving through a major phase of trauma resuscitation, consider:
+
+#### Patient
+
+* What is the most serious current problem?
+* Is the patient improving?
+* Is the patient deteriorating?
+* What could deteriorate next?
+
+#### Team
+
+* Does everyone know the plan?
+* Are responsibilities clear?
+* Is senior expertise available?
+* Is communication effective?
+
+#### Equipment
+
+* Is essential equipment ready?
+* Is backup equipment available?
+* Is monitoring functioning?
+
+#### Information
+
+* What information is missing?
+* Who is obtaining it?
+* Are pending results likely to change management?
+
+#### Treatment
+
+* Is the current treatment working?
+* What is the next intervention?
+* What is the backup plan?
+
+#### Definitive care
+
+* Where does the patient need to go?
+* What needs to happen before transfer?
+* Is the receiving team ready?
+
+### The Leader's Forward Scan
+
+A useful final mental model is:
+
+```text
+LOOK BACK
+What has happened?
+
+LOOK NOW
+What is happening?
+
+LOOK FORWARD
+What is likely to happen?
+
+PREPARE
+What can we do now?
+
+ACT
+What needs to happen?
+
+REASSESS
+Did it work?
+
+LOOK FORWARD AGAIN
+What comes next?
+```
+
+This creates a continuous cycle of anticipatory leadership.
+
 ---
 
-# 24.52 Anticipation as a Team Culture
+## Role of the Trauma Team Leader
 
-Anticipation becomes most effective when it becomes part of the team's culture.
+### The Leader as a Step Ahead
 
-The team should routinely think:
+A useful description of effective trauma leadership is:
 
-> **What is next?**
+> **The leader should be one step ahead of the resuscitation, not five steps behind it.**
 
-rather than:
+Being one step ahead means:
 
-> **What just happened?**
+* knowing the current problem
+* anticipating the next problem
+* preparing the team
+* communicating the plan
+* reassessing continuously
 
-The past remains important for understanding the patient.
+Being five steps behind means:
 
-But leadership must remain forward-looking.
+* reacting to deterioration
+* searching for equipment
+* discovering missing information
+* deciding who should act
+* communicating after the crisis has already developed
 
----
+The difference is preparation.
 
-# 24.53 Practical Language for the Trauma Team Leader
+### Anticipation and Pace
+
+Anticipation improves pace without creating unnecessary haste.
+
+A team that prepares early can act rapidly when required.
+
+A team that prepares late may become frantic.
+
+The goal is:
+
+> **Calm preparation followed by decisive action.**
+
+This is one of the characteristics of a high-functioning trauma team.
+
+### Practical Language for the Trauma Team Leader
 
 Useful phrases include:
 
@@ -1433,163 +1174,344 @@ These phrases make anticipation visible to the whole team.
 
 ---
 
-# 24.54 A Structured Anticipation Pause
+## Team Communication
 
-When the situation allows, the leader can briefly pause and state:
+### Anticipation and Closed-Loop Communication
 
-> **"Current problem: ..."**
+Anticipation must be communicated.
 
-> **"Expected next problem: ..."**
+It is not sufficient for the leader to think:
 
-> **"If that happens: ..."**
+> "We may need blood."
 
-> **"We are preparing: ..."**
-
-> **"Definitive plan: ..."**
+The team needs to know what is required.
 
 For example:
 
-> "Current problem is haemodynamic instability with suspected ongoing bleeding. Our next concern is continued blood loss. If the patient deteriorates further, we will escalate haemorrhage control and resuscitation. Blood is being prepared now. We need to move toward definitive haemorrhage control."
+> "There is ongoing concern about haemorrhage. Please activate the major haemorrhage protocol and confirm when blood is available."
 
-This creates a shared mental model.
+The receiver should confirm:
+
+> "Major haemorrhage protocol activated. I will confirm when blood arrives."
+
+The leader now knows the task has been understood and assigned.
+
+### Make Future Tasks Visible
+
+If a task will probably become necessary, assign it early.
+
+Examples:
+
+> "Please prepare the airway equipment."
+
+> "Please ensure suction is ready."
+
+> "Please contact the operating theatre."
+
+> "Please inform the blood bank."
+
+> "Please prepare the patient for transfer."
+
+This avoids the delay that occurs when the team waits until the problem is fully established.
+
+### Ask the Team to Anticipate
+
+Anticipation should not be limited to the leader.
+
+The leader can deliberately ask:
+
+> **"What do you think is going to become our next problem?"**
+
+This can be directed to:
+
+* airway lead
+* circulation lead
+* nursing team
+* anaesthesia
+* surgery
+* radiology
+* other specialists
+
+Different team members see different parts of the resuscitation.
+
+The leader can combine these perspectives into a more complete picture.
+
+### Encourage Speaking Up
+
+A team member may notice deterioration before the leader.
+
+The leader should create an environment in which concerns can be voiced.
+
+Useful phrases include:
+
+> "Tell me if you see anything changing."
+
+> "Call out any deterioration immediately."
+
+> "If you think we are missing something, say so."
+
+This strengthens situational awareness.
+
+### Anticipation as a Team Culture
+
+Anticipation becomes most effective when it becomes part of the team's culture.
+
+The team should routinely think:
+
+> **What is next?**
+
+rather than:
+
+> **What just happened?**
+
+The past remains important for understanding the patient.
+
+But leadership must remain forward-looking.
 
 ---
 
-# 24.55 The Shared Mental Model
+## Common Pitfalls
 
-Anticipation is most powerful when the entire team understands what is expected.
+### Anticipating the Next Problem Is Not Tunnel Vision
 
-A shared mental model means that team members know:
+Anticipation must not become fixation.
 
-* what is happening
-* what the leader is concerned about
-* what is likely to happen next
-* what each person is doing
-* what the next major decision will be
+A leader may correctly predict one problem and still miss another.
 
-The team therefore does not need to wait for every instruction.
+For example:
 
-They can prepare intelligently within their roles.
+> "This patient is bleeding."
 
----
+may be true.
 
-# 24.56 Anticipation Does Not Replace Reassessment
+But the team may simultaneously need to consider:
 
-Even a well-constructed prediction can be wrong.
+* airway compromise
+* hypothermia
+* traumatic brain injury
+* chest injury
+* coagulopathy
+* pelvic injury
+* medication effects
 
-Therefore:
+The leader should therefore avoid becoming attached to a single explanation.
 
-> **Anticipate, then verify.**
+The mental model should remain dynamic.
 
-The leader should remain willing to change the plan.
+### Anticipating Team Problems
 
-If the patient behaves differently from expected:
+Not every future problem is physiological.
 
-1. Recognise the discrepancy.
-2. Reassess.
-3. Reconsider the working diagnosis.
-4. Communicate the new plan.
-5. Reallocate tasks.
-6. Continue toward definitive treatment.
+Teams also deteriorate.
 
-Flexibility is essential.
+Potential team problems include:
 
----
+* unclear leadership
+* duplicated tasks
+* missed tasks
+* poor communication
+* excessive noise
+* fixation
+* loss of situational awareness
+* fatigue
+* conflict
+* lack of equipment
+* uncertainty about the plan
 
-# 24.57 Anticipation and Cognitive Flexibility
+The leader should therefore ask:
 
-A strong leader can hold two ideas simultaneously:
+> **What is the team likely to struggle with next?**
 
-> "This is the most likely explanation."
+If the team is becoming overloaded, redistribute tasks.
+
+If communication is becoming chaotic, re-establish structure.
+
+If several people are speaking simultaneously, restore one clear communication pathway.
+
+### Anticipating Cognitive Overload
+
+As the complexity of the resuscitation increases, cognitive load increases.
+
+The leader may need to:
+
+* prioritise competing problems
+* make decisions
+* communicate
+* monitor the patient
+* supervise procedures
+* coordinate specialists
+* plan definitive care
+
+Trying to personally perform every task increases cognitive overload.
+
+A strong leader therefore uses delegation.
+
+The leader's role is not to personally solve every problem.
+
+The leader's role is to ensure that every important problem has an owner.
+
+### Anticipating Information Failure
+
+A team may have the right personnel and equipment but still fail because critical information is not available.
+
+Examples include:
+
+* unknown anticoagulant use
+* unclear mechanism
+* missing previous medical history
+* incomplete medication history
+* unknown allergy status
+* unavailable imaging
+* delayed laboratory results
+* uncertain timing of deterioration
+
+The leader should ask:
+
+> **What information do we need next?**
+
+Then:
+
+> **Who will obtain it?**
+
+This prevents the entire team from waiting passively for information.
+
+### Anticipating Equipment Failure
+
+Critical equipment should not be assumed to work.
+
+Before it is needed, the team should know:
+
+* where it is
+* who can operate it
+* whether it is functional
+* what the alternative is
+
+This is particularly important for:
+
+* suction
+* oxygen
+* airway equipment
+* monitoring
+* vascular access equipment
+* blood warming equipment
+* chest drainage equipment
+* difficult airway equipment
+
+The principle is:
+
+> **The best time to discover that equipment does not work is before the patient needs it.**
+
+### Anticipating the Second Crisis
+
+One of the most dangerous moments in trauma is when the team believes the crisis has ended.
+
+The patient may initially improve after an intervention and then deteriorate again.
+
+The leader should therefore ask:
+
+> **What would make this patient deteriorate again?**
+
+Examples:
+
+* ongoing bleeding
+* recurrent airway obstruction
+* recurrent pneumothorax
+* displacement of equipment
+* loss of vascular access
+* sedation-related deterioration
+* delayed physiological consequences
+* progression of occult injury
+
+The end of one crisis does not necessarily mean the end of risk.
+
+### Anticipation Without Premature Action
+
+Anticipation does not mean performing unnecessary interventions.
+
+There is an important distinction between:
+
+> **preparing for a possible problem**
 
 and:
 
-> "I may still be wrong."
+> **treating a problem that has not occurred.**
 
-This prevents premature closure.
+The leader should avoid unnecessary intervention simply because deterioration is possible.
 
-The leader should remain open to new information.
+Preparation may be appropriate while treatment remains conditional.
 
-A deteriorating patient is often telling the team that the current mental model is incomplete.
+For example:
 
----
+> "Prepare the equipment in case the airway deteriorates."
 
-# 24.58 The Anticipation Checklist
+is different from:
 
-Before moving through a major phase of trauma resuscitation, consider:
+> "Perform the intervention immediately."
 
-### Patient
+The decision to intervene should remain based on the clinical situation.
 
-* What is the most serious current problem?
-* Is the patient improving?
-* Is the patient deteriorating?
-* What could deteriorate next?
+### Avoiding Overprediction
 
-### Team
+The leader cannot predict everything.
 
-* Does everyone know the plan?
-* Are responsibilities clear?
-* Is senior expertise available?
-* Is communication effective?
+Trying to anticipate every possible complication creates:
 
-### Equipment
+* unnecessary complexity
+* distraction
+* excessive communication
+* cognitive overload
+* delayed action
 
-* Is essential equipment ready?
-* Is backup equipment available?
-* Is monitoring functioning?
+The goal is therefore not:
 
-### Information
+> **Predict everything.**
 
-* What information is missing?
-* Who is obtaining it?
-* Are pending results likely to change management?
+The goal is:
 
-### Treatment
+> **Predict the most important next problems.**
 
-* Is the current treatment working?
-* What is the next intervention?
-* What is the backup plan?
+Prioritise according to:
 
-### Definitive care
+1. Likelihood
+2. Consequence
+3. Time sensitivity
+4. Ability to prepare
 
-* Where does the patient need to go?
-* What needs to happen before transfer?
-* Is the receiving team ready?
+### Avoiding the "Everything Is Fine" Trap
 
----
+Temporary improvement can be misleading.
 
-# 24.59 The Leader's Forward Scan
+For example:
 
-A useful final mental model is:
+* blood pressure improves
+* oxygen saturation improves
+* airway is secured
+* bleeding appears controlled
+* patient becomes more responsive
 
-```text
-LOOK BACK
-What has happened?
+The leader should still ask:
 
-LOOK NOW
-What is happening?
+> **What problem remains?**
 
-LOOK FORWARD
-What is likely to happen?
+and:
 
-PREPARE
-What can we do now?
+> **What could make the patient deteriorate again?**
 
-ACT
-What needs to happen?
+Improvement is reassuring.
 
-REASSESS
-Did it work?
-
-LOOK FORWARD AGAIN
-What comes next?
-```
-
-This creates a continuous cycle of anticipatory leadership.
+It is not permission to stop thinking.
 
 ---
 
-# 24.60 Key Principles
+## Case-Based Discussion
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Key Takeaways
+
+### Key Principles
 
 1. **Do not wait for the next problem to become obvious.**
 
@@ -1627,9 +1549,7 @@ This creates a continuous cycle of anticipatory leadership.
 
 18. **A good trauma leader is continuously one step ahead of the resuscitation.**
 
----
-
-# 24.61 Final Take-Home Message
+### Final Take-Home Message
 
 The trauma team leader should never be thinking only about the problem immediately in front of the team.
 
@@ -1659,3 +1579,9 @@ That is the essence of anticipatory trauma leadership:
 > Act decisively.
 > Reassess continuously.
 > Stay one step ahead.**
+
+---
+
+## References
+
+References will be added and verified during the evidence-review stage of the manuscript.
