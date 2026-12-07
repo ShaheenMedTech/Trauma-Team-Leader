@@ -1,5 +1,7 @@
 # Chapter 16 — Pelvic Trauma, Genitourinary Injury and Perineal Assessment
 
+---
+
 ## Clinical Scenario
 
 A 29-year-old man is brought to the resuscitation room following a high-speed motorcycle collision.
@@ -29,6 +31,8 @@ The immediate priorities are therefore to assess the patient's physiology, minim
 
 The leader must also avoid allowing examination or investigation to delay definitive treatment if the patient remains unstable.
 
+---
+
 ## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
@@ -43,6 +47,8 @@ By the end of this chapter, the reader should be able to:
 8. Integrate pelvic findings with the overall haemodynamic picture.
 9. Recognise when definitive haemorrhage control should take priority over further investigation.
 10. Coordinate multidisciplinary management of major pelvic trauma.
+
+---
 
 ## Key Concepts
 
@@ -98,9 +104,13 @@ The leader should therefore avoid anchoring on the pelvis as the only possible e
 
 Persistent haemodynamic instability should trigger continued reassessment for all major sources of blood loss.
 
-## Recognising Significant Pelvic Injury
+---
 
-### Clinical Features
+## Practical Approach
+
+### Recognising Significant Pelvic Injury
+
+#### Clinical Features
 
 Possible features include:
 
@@ -116,7 +126,7 @@ Possible features include:
 
 No single finding reliably excludes significant pelvic trauma.
 
-### Do Not Repeatedly "Spring" the Pelvis
+#### Do Not Repeatedly "Spring" the Pelvis
 
 Repeated manual compression or manipulation of the pelvis is generally unhelpful and may potentially disrupt clot formation or worsen bleeding.
 
@@ -124,7 +134,7 @@ The leader should avoid repeated attempts to determine pelvic stability through 
 
 If a significant pelvic injury is suspected clinically, the team should proceed according to the local trauma protocol and use appropriate stabilisation rather than repeatedly manipulating the pelvis.
 
-### Pelvic Binder Considerations
+#### Pelvic Binder Considerations
 
 A pelvic binder may be used when an unstable pelvic injury is suspected, according to local trauma protocols.
 
@@ -141,7 +151,7 @@ Incorrect positioning may reduce effectiveness.
 
 The team should also remain alert to complications associated with prolonged or inappropriate application.
 
-### Reassessment After Stabilisation
+#### Reassessment After Stabilisation
 
 After pelvic stabilisation, the leader should reassess:
 
@@ -160,9 +170,9 @@ The important question is:
 
 Failure to improve should prompt continued investigation of other bleeding sources and consideration of definitive haemorrhage control.
 
-## Pelvic Haemorrhage
+### Pelvic Haemorrhage
 
-### Why Pelvic Bleeding Is Difficult
+#### Why Pelvic Bleeding Is Difficult
 
 Pelvic haemorrhage can be difficult to recognise because:
 
@@ -174,7 +184,7 @@ Pelvic haemorrhage can be difficult to recognise because:
 
 The leader should therefore use physiology and trajectory rather than relying solely on the initial examination.
 
-### Clinical Indicators
+#### Clinical Indicators
 
 Features that may increase concern include:
 
@@ -188,7 +198,7 @@ Features that may increase concern include:
 
 The absence of hypotension does not necessarily exclude significant bleeding, particularly early after injury or when compensatory mechanisms remain effective.
 
-### Major Haemorrhage Activation
+#### Major Haemorrhage Activation
 
 When major bleeding is suspected, the team should activate the appropriate major haemorrhage pathway according to local protocol.
 
@@ -209,9 +219,9 @@ A useful statement is:
 
 > **"This patient has suspected major pelvic haemorrhage with ongoing physiological instability. We need definitive haemorrhage control while resuscitation continues."**
 
-## Definitive Haemorrhage Control
+### Definitive Haemorrhage Control
 
-### Resuscitation Is Not Definitive Treatment
+#### Resuscitation Is Not Definitive Treatment
 
 Blood products and temporary stabilisation may support the patient, but they do not themselves control the source of haemorrhage.
 
@@ -232,7 +242,7 @@ The exact pathway depends on:
 - imaging findings where appropriate;
 - and institutional trauma protocols.
 
-### Unstable Patients
+#### Unstable Patients
 
 A persistently unstable patient should not be sent for investigations simply because imaging is diagnostically attractive.
 
@@ -242,7 +252,7 @@ The leader must ask:
 
 If the patient requires immediate definitive haemorrhage control, diagnostic processes should not create avoidable delay.
 
-### Stable or Responding Patients
+#### Stable or Responding Patients
 
 A patient who demonstrates a sustained physiological response may be appropriate for further assessment and imaging.
 
@@ -250,9 +260,9 @@ However, stability should be reassessed continuously.
 
 A patient who deteriorates during investigation should return immediately to active resuscitation and reassessment.
 
-## Perineal Assessment
+### Perineal Assessment
 
-### Why Examine the Perineum?
+#### Why Examine the Perineum?
 
 The perineum can contain important clues to pelvic and genitourinary injury.
 
@@ -268,7 +278,7 @@ Assessment may identify:
 
 The examination should be performed sensitively but systematically.
 
-### Perineal Bruising
+#### Perineal Bruising
 
 Perineal bruising may indicate significant pelvic or soft-tissue trauma.
 
@@ -276,7 +286,7 @@ It should increase the team's suspicion for associated genitourinary injury.
 
 However, absence of bruising does not exclude urethral or bladder injury.
 
-### Open Pelvic Injury
+#### Open Pelvic Injury
 
 An open wound communicating with the pelvic region represents a particularly serious injury pattern.
 
@@ -291,9 +301,9 @@ The team should assess:
 
 Management should involve early specialist input and appropriate infection and haemorrhage-control strategies.
 
-## Genitourinary Injury
+### Genitourinary Injury
 
-### Why It Matters
+#### Why It Matters
 
 Pelvic fractures may be associated with injuries to:
 
@@ -306,7 +316,7 @@ Pelvic fractures may be associated with injuries to:
 
 The presence of one injury should increase vigilance for associated injuries.
 
-### Urethral Injury
+#### Urethral Injury
 
 Possible features include:
 
@@ -319,7 +329,7 @@ Possible features include:
 
 The absence of these findings does not reliably exclude urethral injury.
 
-### Catheterisation Considerations
+#### Catheterisation Considerations
 
 The team should consider the possibility of urethral injury before attempting urinary catheterisation in a patient with concerning clinical features.
 
@@ -329,13 +339,13 @@ The key principle is:
 
 > **Do not allow the need for urinary drainage to result in avoidable worsening of a suspected urethral injury.**
 
-### Blood at the Meatus
+#### Blood at the Meatus
 
 Blood at the urethral meatus following pelvic trauma is an important warning sign.
 
 The finding should prompt careful consideration of urethral injury and appropriate further evaluation before routine urethral catheterisation.
 
-### Bladder Injury
+#### Bladder Injury
 
 Bladder injury may occur with pelvic trauma.
 
@@ -350,9 +360,9 @@ Possible clues include:
 
 The severity and pattern of injury determine the appropriate investigation and management pathway.
 
-## Renal and Ureteric Injury
+### Renal and Ureteric Injury
 
-### Consider the Upper Urinary Tract
+#### Consider the Upper Urinary Tract
 
 High-energy trauma can also injure the kidneys or ureters.
 
@@ -367,7 +377,7 @@ Features that may increase suspicion include:
 
 The absence of visible haematuria does not necessarily exclude significant renal injury.
 
-### Integrate With the Whole Patient
+#### Integrate With the Whole Patient
 
 Renal injury should be considered alongside:
 
@@ -379,7 +389,7 @@ Renal injury should be considered alongside:
 
 The team should avoid allowing an isolated urinary finding to distract from more immediately life-threatening pathology.
 
-## Neurological and Limb Assessment
+### Neurological and Limb Assessment
 
 Pelvic trauma may coexist with:
 
@@ -399,7 +409,7 @@ Any new neurological deficit should be communicated clearly and documented.
 
 A deteriorating neurological state should trigger immediate reassessment rather than being attributed automatically to the pelvic injury.
 
-## Distal Vascular Assessment
+### Distal Vascular Assessment
 
 The leader should ensure that distal circulation is assessed in injured limbs.
 
@@ -420,7 +430,7 @@ Changes should be reassessed after:
 - reduction;
 - or other interventions.
 
-## Associated Abdominal Injury
+### Associated Abdominal Injury
 
 Pelvic trauma and abdominal trauma frequently coexist.
 
@@ -437,9 +447,9 @@ A pelvic binder or pelvic diagnosis should never create diagnostic anchoring.
 
 If the patient's physiology is not explained adequately, the team must continue searching for another source.
 
-## Imaging Strategy
+### Imaging Strategy
 
-### Imaging Should Answer a Clinical Question
+#### Imaging Should Answer a Clinical Question
 
 The choice of imaging depends on:
 
@@ -461,13 +471,13 @@ Examples include:
 - Is there genitourinary injury?
 - Does the patient require operative or interventional treatment?
 
-### Imaging in the Unstable Patient
+#### Imaging in the Unstable Patient
 
 An unstable patient should not be transported away from the resuscitation environment simply to obtain additional information unless the investigation is necessary, appropriate, and immediately actionable within the local trauma pathway.
 
 If the clinical picture indicates the need for definitive intervention, the team should avoid unnecessary diagnostic delay.
 
-### Imaging in the Stable Patient
+#### Imaging in the Stable Patient
 
 A patient who is haemodynamically stable or demonstrates a sustained response to resuscitation may proceed to appropriate imaging.
 
@@ -478,7 +488,71 @@ The results should then be integrated with:
 - laboratory findings;
 - and the suspected injury pattern.
 
-## The Trauma Team Leader's Role
+### Practical Trauma Team Checklist
+
+#### Suspected Major Pelvic Injury
+
+- Consider the mechanism.
+- Assess haemodynamic status.
+- Look for associated external and perineal injury.
+- Avoid repeated pelvic manipulation.
+- Apply pelvic stabilisation when indicated by the clinical situation and local protocol.
+- Activate major haemorrhage management when appropriate.
+- Reassess after intervention.
+- Search for other sources of bleeding.
+- Consider definitive haemorrhage control early.
+
+#### Suspected Genitourinary Injury
+
+- Examine the perineum.
+- Look for blood at the urethral meatus.
+- Assess for genital or perineal injury.
+- Consider urinary retention or difficulty voiding.
+- Look for haematuria.
+- Consider urethral injury before catheterisation when concerning findings are present.
+- Involve the appropriate specialist pathway.
+- Do not allow urinary management to distract from haemorrhage control.
+
+### Decision Framework
+
+When confronted with major pelvic trauma, the leader should repeatedly ask:
+
+#### 1. Is the patient physiologically stable?
+
+If no, prioritise resuscitation and definitive haemorrhage control.
+
+#### 2. Is major pelvic haemorrhage likely?
+
+If yes, stabilise appropriately and activate the relevant haemorrhage pathway.
+
+#### 3. Is there another source of shock?
+
+Continue assessment for chest, abdominal, external, long-bone, and other sources of haemorrhage.
+
+#### 4. Is there evidence of genitourinary injury?
+
+If yes, adapt the examination and urinary management accordingly.
+
+#### 5. Is the patient stable enough for imaging?
+
+If no, do not allow imaging to create avoidable delay.
+
+#### 6. What is the definitive treatment pathway?
+
+The leader should identify early whether the patient requires:
+
+- theatre;
+- interventional radiology;
+- specialist urological management;
+- orthopaedic intervention;
+- critical care;
+- or transfer.
+
+---
+
+## Role of the Trauma Team Leader
+
+### The Trauma Team Leader's Role
 
 The leader should maintain control of the overall process.
 
@@ -496,9 +570,13 @@ Key responsibilities include:
 
 The leader should ensure that the team does not confuse completion of an examination with completion of management.
 
-## Communication
+---
 
-### Closed-Loop Communication
+## Team Communication
+
+### Communication
+
+#### Closed-Loop Communication
 
 Important findings should be communicated clearly.
 
@@ -519,9 +597,13 @@ The receiving specialist should understand:
 - response to treatment;
 - and the next required step.
 
-## Common Leadership Errors
+---
 
-### Repeated Pelvic Manipulation
+## Common Pitfalls
+
+### Common Leadership Errors
+
+#### Repeated Pelvic Manipulation
 
 Repeatedly testing pelvic movement can cause unnecessary movement and does not provide a reliable basis for ongoing management.
 
@@ -529,7 +611,7 @@ Repeatedly testing pelvic movement can cause unnecessary movement and does not p
 
 Recognise the mechanism and clinical pattern, stabilise appropriately, and proceed with definitive assessment.
 
-### Anchoring on the Pelvis
+#### Anchoring on the Pelvis
 
 A pelvic fracture may be obvious but may not be the only cause of shock.
 
@@ -537,7 +619,7 @@ A pelvic fracture may be obvious but may not be the only cause of shock.
 
 Continue searching systematically for thoracic, abdominal, external, and other sources of haemorrhage.
 
-### Ignoring Genitourinary Clues
+#### Ignoring Genitourinary Clues
 
 Blood at the urethral meatus, perineal bruising, or urinary difficulty may be dismissed as minor associated findings.
 
@@ -545,13 +627,13 @@ Blood at the urethral meatus, perineal bruising, or urinary difficulty may be di
 
 Treat these findings as potential indicators of significant associated injury.
 
-### Routine Catheterisation Without Considering Urethral Injury
+#### Routine Catheterisation Without Considering Urethral Injury
 
 Urinary catheterisation is often routine during major trauma resuscitation.
 
 However, concerning urethral findings should trigger appropriate evaluation before routine urethral catheterisation.
 
-### Sending an Unstable Patient for Non-Essential Imaging
+#### Sending an Unstable Patient for Non-Essential Imaging
 
 Diagnostic certainty is valuable, but it should not come at the cost of delaying definitive haemorrhage control.
 
@@ -559,7 +641,7 @@ Diagnostic certainty is valuable, but it should not come at the cost of delaying
 
 Ask whether the patient is stable enough for the investigation and whether the result will change immediate management.
 
-### Failure to Reassess
+#### Failure to Reassess
 
 The patient's response after pelvic stabilisation or haemorrhage resuscitation provides important information.
 
@@ -569,67 +651,11 @@ Use:
 
 **Intervention → Response → Reassessment → Escalation**
 
-## Practical Trauma Team Checklist
+---
 
-### Suspected Major Pelvic Injury
+## Case-Based Discussion
 
-- Consider the mechanism.
-- Assess haemodynamic status.
-- Look for associated external and perineal injury.
-- Avoid repeated pelvic manipulation.
-- Apply pelvic stabilisation when indicated by the clinical situation and local protocol.
-- Activate major haemorrhage management when appropriate.
-- Reassess after intervention.
-- Search for other sources of bleeding.
-- Consider definitive haemorrhage control early.
-
-### Suspected Genitourinary Injury
-
-- Examine the perineum.
-- Look for blood at the urethral meatus.
-- Assess for genital or perineal injury.
-- Consider urinary retention or difficulty voiding.
-- Look for haematuria.
-- Consider urethral injury before catheterisation when concerning findings are present.
-- Involve the appropriate specialist pathway.
-- Do not allow urinary management to distract from haemorrhage control.
-
-## Decision Framework
-
-When confronted with major pelvic trauma, the leader should repeatedly ask:
-
-### 1. Is the patient physiologically stable?
-
-If no, prioritise resuscitation and definitive haemorrhage control.
-
-### 2. Is major pelvic haemorrhage likely?
-
-If yes, stabilise appropriately and activate the relevant haemorrhage pathway.
-
-### 3. Is there another source of shock?
-
-Continue assessment for chest, abdominal, external, long-bone, and other sources of haemorrhage.
-
-### 4. Is there evidence of genitourinary injury?
-
-If yes, adapt the examination and urinary management accordingly.
-
-### 5. Is the patient stable enough for imaging?
-
-If no, do not allow imaging to create avoidable delay.
-
-### 6. What is the definitive treatment pathway?
-
-The leader should identify early whether the patient requires:
-
-- theatre;
-- interventional radiology;
-- specialist urological management;
-- orthopaedic intervention;
-- critical care;
-- or transfer.
-
-## Clinical Scenario — Revisited
+### Clinical Scenario — Revisited
 
 The 29-year-old patient remains hypotensive despite initial blood product resuscitation.
 
@@ -654,15 +680,19 @@ The important lesson is that the pelvic examination has not become an endpoint.
 
 It has changed the team's understanding of the injury pattern and influenced the immediate management pathway.
 
-## Clinical Pearl
+---
+
+## Key Takeaways
+
+### Clinical Pearl
 
 > **Pelvic trauma is not simply an orthopaedic problem. In the unstable trauma patient, it may represent a major haemorrhage problem with associated genitourinary and multisystem injury.**
 
-## Leadership Pearl
+### Leadership Pearl
 
 > **Do not repeatedly manipulate the pelvis, do not anchor on the pelvic fracture as the only source of shock, and do not allow diagnostic investigation to delay definitive haemorrhage control.**
 
-## Final Take-Home Principles
+### Final Take-Home Principles
 
 1. Significant pelvic injury may cause life-threatening internal haemorrhage without obvious external bleeding.
 2. Mechanism, physiology, examination, and trajectory must be interpreted together.
@@ -675,7 +705,7 @@ It has changed the team's understanding of the injury pattern and influenced the
 9. Imaging should answer a clinical question and should not unnecessarily delay definitive treatment.
 10. The Trauma Team Leader must continuously link temporary resuscitation with the pathway to definitive haemorrhage control.
 
-## Summary
+### Summary
 
 Pelvic trauma requires the Trauma Team Leader to think beyond the obvious fracture.
 
@@ -690,6 +720,8 @@ Above all, the team must maintain focus on physiology and definitive treatment.
 The key sequence is:
 
 **Recognise → Stabilise → Resuscitate → Reassess → Identify associated injury → Control haemorrhage definitively**
+
+---
 
 ## References
 

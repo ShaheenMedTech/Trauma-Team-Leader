@@ -1,5 +1,7 @@
 # Chapter 15 — Exposure, Environment and Temperature Control
 
+---
+
 ## Clinical Scenario
 
 A 42-year-old man is brought to the resuscitation room following a high-speed road traffic collision.
@@ -24,6 +26,8 @@ The key question is therefore:
 
 > **How can the team obtain the information it needs from exposure without allowing exposure itself to worsen the patient's physiology?**
 
+---
+
 ## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
@@ -40,6 +44,8 @@ By the end of this chapter, the reader should be able to:
 10. Integrate temperature management with the wider trauma resuscitation.
 11. Reassess temperature and physiological response after intervention.
 12. Coordinate the team so that exposure and warming occur simultaneously.
+
+---
 
 ## Key Concepts
 
@@ -96,378 +102,7 @@ If the patient develops airway obstruction, respiratory failure or major haemorr
 
 The leader should maintain the primary survey framework while coordinating exposure and environmental control.
 
-## The Exposure Assessment
-
-### Remove Clothing When Necessary
-
-Clothing should be removed when it prevents adequate assessment or treatment.
-
-Cutting clothing may be faster and safer than attempting to remove it conventionally.
-
-The team should avoid unnecessary manipulation of injured limbs.
-
-Clothing should not be removed simply because complete undressing is possible. It should be removed when doing so improves assessment, treatment or access.
-
-### Look for Hidden Injury
-
-Exposure should allow assessment for:
-
-- penetrating wounds;
-- bleeding;
-- deformity;
-- soft-tissue injury;
-- swelling;
-- bruising;
-- burns;
-- wounds concealed beneath clothing;
-- and injuries to areas not visible during the initial assessment.
-
-The absence of an obvious injury on initial inspection does not exclude significant trauma.
-
-The leader should deliberately consider whether the mechanism makes a hidden injury likely.
-
-### Examine the Entire Patient
-
-The leader should maintain awareness of areas that are easily missed.
-
-These include:
-
-- the back;
-- axillae;
-- perineum;
-- buttocks;
-- posterior limbs;
-- and areas concealed by clothing or equipment.
-
-The extent of examination should be guided by the mechanism and clinical condition.
-
-### Preserve Dignity and Privacy
-
-Exposure should remain clinically justified.
-
-The patient should be protected from unnecessary embarrassment, particularly when multiple staff members are present.
-
-The leader can achieve this without compromising assessment by ensuring that areas not being examined are covered.
-
-Professional handling of exposure is part of good trauma-team practice.
-
-## Posterior Assessment
-
-### The Back Must Not Be Forgotten
-
-Important injuries may be present on the posterior surface.
-
-When a posterior examination is required, it should be coordinated with spinal precautions and the wider resuscitation.
-
-The leader should avoid unnecessary repeated movement.
-
-A posterior assessment may identify wounds, bleeding, deformity, bruising, burns or other injuries that are not visible from the front.
-
-### Log-Rolling Requires Coordination
-
-If a log-roll is required, responsibilities should be assigned before movement.
-
-The team should understand:
-
-- who controls the head and spine;
-- who coordinates the movement;
-- who examines the back;
-- who manages lines and tubes;
-- and who returns the patient safely to the original position.
-
-The leader should confirm readiness before the movement begins.
-
-The movement should be purposeful and coordinated rather than repeated simply because the team has not decided who is responsible for examining the posterior surface.
-
-### The Timing of Posterior Examination Matters
-
-A posterior examination should occur when clinically indicated and when it can be performed safely.
-
-The leader should consider whether the patient is sufficiently stable for the planned movement.
-
-If immediate life-saving treatment is required, posterior examination should not create avoidable delay.
-
-## Environmental Heat Loss
-
-### The Resuscitation Environment Matters
-
-Heat loss can be increased by:
-
-- cold ambient temperature;
-- wet clothing;
-- prolonged exposure;
-- uncovered skin;
-- cold intravenous fluids;
-- cold irrigation fluids;
-- and prolonged procedures.
-
-These factors may appear individually minor but become clinically important when combined.
-
-### Wet Clothing Should Be Removed
-
-Wet clothing increases heat loss.
-
-When clinically appropriate, wet clothing should be removed and replaced with measures that reduce further heat loss.
-
-The team should balance removal of wet clothing against the need to maintain access, privacy and safe handling of injured areas.
-
-### Minimise Unnecessary Exposure
-
-The team should avoid leaving the patient uncovered after an area has been assessed.
-
-The leader can reinforce this by assigning responsibility for ongoing warming and covering.
-
-The patient should remain covered between assessments whenever this is compatible with ongoing treatment.
-
-### The Room Itself Can Contribute to Heat Loss
-
-A cold resuscitation environment can undermine otherwise appropriate warming measures.
-
-The team should consider the ambient environment early, particularly during prolonged procedures or when large areas of the patient's body remain exposed.
-
-## Prevention of Hypothermia
-
-### Start Early
-
-Warming should not wait until significant hypothermia has developed.
-
-Patients at risk should be protected from heat loss from the beginning of resuscitation.
-
-This is particularly important when the patient is already cold, wet, shocked, bleeding, or expected to undergo prolonged treatment.
-
-### Use Active and Passive Measures
-
-Depending on the clinical environment and available resources, measures may include:
-
-- warm blankets;
-- forced-air warming;
-- warmed intravenous fluids;
-- warmed blood products where available;
-- increasing ambient temperature;
-- removal of wet clothing;
-- and minimising unnecessary exposure.
-
-The exact approach should follow local protocols and available equipment.
-
-### Warm Fluids and Blood Products Appropriately
-
-Large-volume administration of cold fluids can contribute to heat loss.
-
-Where warming systems are available and indicated, intravenous fluids and blood products should be managed according to local major-trauma and warming protocols.
-
-Temperature management should therefore be considered when planning resuscitation rather than after large volumes have already been administered.
-
-### Warming Is a Team Responsibility
-
-Temperature control should not be delegated to nobody.
-
-The leader should assign ownership for:
-
-- temperature measurement;
-- warming equipment;
-- fluid and blood warming;
-- covering the patient;
-- and reassessment.
-
-## Recognising Hypothermia
-
-### Do Not Rely Only on Appearance
-
-A patient may become hypothermic during prolonged trauma care without dramatic initial clinical findings.
-
-Temperature measurement is therefore important when the risk is significant.
-
-Clinical appearance should be interpreted alongside objective temperature measurement and the wider physiological picture.
-
-### Falling Temperature Is a Trend
-
-A single measurement provides less information than the direction of change.
-
-The leader should consider:
-
-> **What was the temperature, what is it now, and why is it changing?**
-
-A falling temperature in a patient with ongoing haemorrhage should increase concern about worsening physiology.
-
-### Consider the Context
-
-Temperature should be interpreted in relation to:
-
-- duration of exposure;
-- pre-hospital conditions;
-- haemorrhage;
-- shock;
-- fluid administration;
-- operative or procedural time;
-- burns;
-- and the patient's ability to generate or retain heat.
-
-## Hypothermia and Haemorrhage
-
-### The Problems Can Reinforce Each Other
-
-Major trauma may produce haemorrhage, impaired perfusion, and heat loss simultaneously.
-
-As physiological instability develops, hypothermia may become part of a broader deterioration.
-
-The leader should therefore manage temperature alongside haemorrhage control rather than treating them as separate problems.
-
-### Prevention Is Easier Than Rescue
-
-Once significant hypothermia has developed, correction may be difficult during ongoing resuscitation.
-
-Early prevention is therefore preferable.
-
-The team should anticipate heat loss before it becomes clinically significant.
-
-### Rewarming Does Not Replace Haemorrhage Control
-
-Warming is supportive treatment.
-
-It does not stop traumatic bleeding.
-
-A patient with ongoing haemorrhage requires simultaneous attention to haemorrhage control, resuscitation, temperature and definitive care.
-
-The leader should avoid allowing temperature management to become a distraction from the source of physiological deterioration.
-
-## Temperature Monitoring
-
-### Establish a Baseline
-
-When clinically relevant, obtain an early temperature measurement.
-
-Document the value and interpret it alongside the rest of the patient's physiology.
-
-The measurement should be obtained using an appropriate method for the clinical situation and local equipment.
-
-### Reassess After Major Changes
-
-Temperature should be reassessed when:
-
-- resuscitation is prolonged;
-- major haemorrhage continues;
-- large volumes of fluid or blood are administered;
-- the patient has been exposed for a prolonged period;
-- warming interventions are started;
-- or the clinical condition deteriorates.
-
-### Monitor the Response to Warming
-
-The presence of warming equipment does not prove that warming is effective.
-
-The leader should ask whether:
-
-- the warming method is functioning;
-- the patient remains exposed;
-- additional heat loss is occurring;
-- and the temperature trend is improving.
-
-Failure to improve should trigger reassessment rather than simply adding more equipment.
-
-## Special Situations
-
-### Prolonged Pre-Hospital Exposure
-
-Patients exposed to cold environments before arrival may already have significant heat loss.
-
-The resuscitation team should assume that additional exposure can worsen the problem.
-
-The pre-hospital history should therefore include environmental conditions and duration of exposure when relevant.
-
-### Wet or Contaminated Patients
-
-Wet clothing should be removed when feasible, while maintaining appropriate infection-control and environmental precautions.
-
-The team should continue to protect the patient from heat loss during decontamination or cleaning.
-
-### Major Burns
-
-Burn patients require particular attention to heat loss because large areas of skin may be exposed.
-
-Assessment and treatment should therefore be coordinated with aggressive prevention of unnecessary heat loss.
-
-### Paediatric and Vulnerable Patients
-
-Children and other vulnerable patients may lose heat rapidly.
-
-The threshold for active warming should therefore be appropriately low.
-
-### Prolonged Procedures
-
-Patients undergoing prolonged imaging, operative preparation, procedures or transfer may remain exposed for extended periods.
-
-The leader should anticipate this and ensure that temperature protection continues beyond the initial assessment.
-
-## Reassessment
-
-### Reassess After Exposure
-
-Exposure is not complete when the patient has been undressed.
-
-The leader should confirm:
-
-- what injuries were found;
-- what remains unassessed;
-- whether the patient is covered;
-- whether temperature has been measured;
-- and whether warming measures are effective.
-
-### Reassess the Whole Patient
-
-Temperature deterioration should trigger consideration of the entire clinical picture.
-
-The leader should ask whether the patient is:
-
-- bleeding;
-- inadequately perfused;
-- exposed to a cold environment;
-- receiving unwarmed fluids;
-- undergoing prolonged procedures;
-- or developing another cause of physiological deterioration.
-
-### Reassessment Must Be Continuous
-
-The exposure assessment should not be regarded as a single event.
-
-As treatment progresses, clothing, dressings, equipment and procedures may conceal or reveal new areas.
-
-The leader should therefore maintain awareness of what has been examined and what remains potentially hidden.
-
-## The Trauma Team Leader's Role
-
-### Assign Clear Ownership
-
-The leader should ensure that someone is explicitly responsible for temperature control.
-
-This prevents warming from becoming an assumed task that nobody performs.
-
-### Maintain the Shared Mental Model
-
-The team should understand why the patient is being exposed and why warming is occurring simultaneously.
-
-A clear instruction might be:
-
-> **“Expose for assessment, but keep the patient covered everywhere we are not actively examining.”**
-
-### Coordinate Competing Priorities
-
-Exposure competes with other demands for staff attention.
-
-The leader should ensure that:
-
-- airway and breathing remain protected;
-- haemorrhage control continues;
-- lines and monitoring remain secure;
-- the patient is not left unnecessarily uncovered;
-- and warming continues during other procedures.
-
-### Anticipate the Next Problem
-
-The leader should consider the likely duration of resuscitation.
-
-If the patient is bleeding, requires surgery, needs prolonged imaging, or is likely to remain exposed, warming measures should be initiated early.
-
-The leader should also consider whether transfer to another area may expose the patient to further heat loss.
+---
 
 ## Practical Approach
 
@@ -516,75 +151,346 @@ After exposure and warming:
 
 This cycle should continue throughout prolonged trauma resuscitation.
 
-## Common Leadership Errors
+### The Exposure Assessment
 
-### Leaving the Patient Uncovered
+#### Remove Clothing When Necessary
 
-Unnecessary exposure can increase heat loss.
+Clothing should be removed when it prevents adequate assessment or treatment.
 
-**Better approach:**
+Cutting clothing may be faster and safer than attempting to remove it conventionally.
 
-Expose only what needs to be assessed and cover the patient promptly.
+The team should avoid unnecessary manipulation of injured limbs.
 
-### Forgetting Temperature Measurement
+Clothing should not be removed simply because complete undressing is possible. It should be removed when doing so improves assessment, treatment or access.
 
-Temperature may be overlooked when attention is focused on airway, breathing and circulation.
+#### Look for Hidden Injury
 
-**Better approach:**
+Exposure should allow assessment for:
 
-Include temperature in the physiological assessment when clinically relevant.
+- penetrating wounds;
+- bleeding;
+- deformity;
+- soft-tissue injury;
+- swelling;
+- bruising;
+- burns;
+- wounds concealed beneath clothing;
+- and injuries to areas not visible during the initial assessment.
 
-### Treating Warming as a Later Intervention
+The absence of an obvious injury on initial inspection does not exclude significant trauma.
 
-Waiting until significant hypothermia develops may make correction more difficult.
+The leader should deliberately consider whether the mechanism makes a hidden injury likely.
 
-**Better approach:**
+#### Examine the Entire Patient
 
-Prevent heat loss from the beginning.
+The leader should maintain awareness of areas that are easily missed.
 
-### Failing to Assign Responsibility
+These include:
 
-If nobody owns temperature management, important measures may be missed.
+- the back;
+- axillae;
+- perineum;
+- buttocks;
+- posterior limbs;
+- and areas concealed by clothing or equipment.
 
-**Better approach:**
+The extent of examination should be guided by the mechanism and clinical condition.
 
-Assign a specific team member to monitor temperature and warming.
+#### Preserve Dignity and Privacy
 
-### Performing Unnecessary Movement
+Exposure should remain clinically justified.
 
-Repeated movement increases risk and consumes team attention.
+The patient should be protected from unnecessary embarrassment, particularly when multiple staff members are present.
 
-**Better approach:**
+The leader can achieve this without compromising assessment by ensuring that areas not being examined are covered.
 
-Coordinate posterior assessment and movement only when clinically indicated.
+Professional handling of exposure is part of good trauma-team practice.
 
-### Focusing on Exposure Without Considering the Environment
+### Posterior Assessment
 
-The patient may be appropriately exposed but inadequately protected from heat loss.
+#### The Back Must Not Be Forgotten
 
-**Better approach:**
+Important injuries may be present on the posterior surface.
 
-Treat exposure and environmental control as one combined task.
+When a posterior examination is required, it should be coordinated with spinal precautions and the wider resuscitation.
 
-### Assuming Warming Has Worked
+The leader should avoid unnecessary repeated movement.
 
-Starting a warming intervention does not prove that heat loss has stopped.
+A posterior assessment may identify wounds, bleeding, deformity, bruising, burns or other injuries that are not visible from the front.
 
-**Better approach:**
+#### Log-Rolling Requires Coordination
 
-Monitor the patient's temperature trend and inspect whether additional sources of heat loss remain.
+If a log-roll is required, responsibilities should be assigned before movement.
 
-### Allowing Temperature Management to Distract From Haemorrhage Control
+The team should understand:
 
-Temperature control is important but does not replace treatment of life-threatening bleeding.
+- who controls the head and spine;
+- who coordinates the movement;
+- who examines the back;
+- who manages lines and tubes;
+- and who returns the patient safely to the original position.
 
-**Better approach:**
+The leader should confirm readiness before the movement begins.
 
-Manage exposure, warming and haemorrhage simultaneously according to priority.
+The movement should be purposeful and coordinated rather than repeated simply because the team has not decided who is responsible for examining the posterior surface.
 
-## Practical Checklist for the Trauma Team Leader
+#### The Timing of Posterior Examination Matters
 
-### Exposure
+A posterior examination should occur when clinically indicated and when it can be performed safely.
+
+The leader should consider whether the patient is sufficiently stable for the planned movement.
+
+If immediate life-saving treatment is required, posterior examination should not create avoidable delay.
+
+### Environmental Heat Loss
+
+#### The Resuscitation Environment Matters
+
+Heat loss can be increased by:
+
+- cold ambient temperature;
+- wet clothing;
+- prolonged exposure;
+- uncovered skin;
+- cold intravenous fluids;
+- cold irrigation fluids;
+- and prolonged procedures.
+
+These factors may appear individually minor but become clinically important when combined.
+
+#### Wet Clothing Should Be Removed
+
+Wet clothing increases heat loss.
+
+When clinically appropriate, wet clothing should be removed and replaced with measures that reduce further heat loss.
+
+The team should balance removal of wet clothing against the need to maintain access, privacy and safe handling of injured areas.
+
+#### Minimise Unnecessary Exposure
+
+The team should avoid leaving the patient uncovered after an area has been assessed.
+
+The leader can reinforce this by assigning responsibility for ongoing warming and covering.
+
+The patient should remain covered between assessments whenever this is compatible with ongoing treatment.
+
+#### The Room Itself Can Contribute to Heat Loss
+
+A cold resuscitation environment can undermine otherwise appropriate warming measures.
+
+The team should consider the ambient environment early, particularly during prolonged procedures or when large areas of the patient's body remain exposed.
+
+### Prevention of Hypothermia
+
+#### Start Early
+
+Warming should not wait until significant hypothermia has developed.
+
+Patients at risk should be protected from heat loss from the beginning of resuscitation.
+
+This is particularly important when the patient is already cold, wet, shocked, bleeding, or expected to undergo prolonged treatment.
+
+#### Use Active and Passive Measures
+
+Depending on the clinical environment and available resources, measures may include:
+
+- warm blankets;
+- forced-air warming;
+- warmed intravenous fluids;
+- warmed blood products where available;
+- increasing ambient temperature;
+- removal of wet clothing;
+- and minimising unnecessary exposure.
+
+The exact approach should follow local protocols and available equipment.
+
+#### Warm Fluids and Blood Products Appropriately
+
+Large-volume administration of cold fluids can contribute to heat loss.
+
+Where warming systems are available and indicated, intravenous fluids and blood products should be managed according to local major-trauma and warming protocols.
+
+Temperature management should therefore be considered when planning resuscitation rather than after large volumes have already been administered.
+
+#### Warming Is a Team Responsibility
+
+Temperature control should not be delegated to nobody.
+
+The leader should assign ownership for:
+
+- temperature measurement;
+- warming equipment;
+- fluid and blood warming;
+- covering the patient;
+- and reassessment.
+
+### Recognising Hypothermia
+
+#### Do Not Rely Only on Appearance
+
+A patient may become hypothermic during prolonged trauma care without dramatic initial clinical findings.
+
+Temperature measurement is therefore important when the risk is significant.
+
+Clinical appearance should be interpreted alongside objective temperature measurement and the wider physiological picture.
+
+#### Falling Temperature Is a Trend
+
+A single measurement provides less information than the direction of change.
+
+The leader should consider:
+
+> **What was the temperature, what is it now, and why is it changing?**
+
+A falling temperature in a patient with ongoing haemorrhage should increase concern about worsening physiology.
+
+#### Consider the Context
+
+Temperature should be interpreted in relation to:
+
+- duration of exposure;
+- pre-hospital conditions;
+- haemorrhage;
+- shock;
+- fluid administration;
+- operative or procedural time;
+- burns;
+- and the patient's ability to generate or retain heat.
+
+### Hypothermia and Haemorrhage
+
+#### The Problems Can Reinforce Each Other
+
+Major trauma may produce haemorrhage, impaired perfusion, and heat loss simultaneously.
+
+As physiological instability develops, hypothermia may become part of a broader deterioration.
+
+The leader should therefore manage temperature alongside haemorrhage control rather than treating them as separate problems.
+
+#### Prevention Is Easier Than Rescue
+
+Once significant hypothermia has developed, correction may be difficult during ongoing resuscitation.
+
+Early prevention is therefore preferable.
+
+The team should anticipate heat loss before it becomes clinically significant.
+
+#### Rewarming Does Not Replace Haemorrhage Control
+
+Warming is supportive treatment.
+
+It does not stop traumatic bleeding.
+
+A patient with ongoing haemorrhage requires simultaneous attention to haemorrhage control, resuscitation, temperature and definitive care.
+
+The leader should avoid allowing temperature management to become a distraction from the source of physiological deterioration.
+
+### Temperature Monitoring
+
+#### Establish a Baseline
+
+When clinically relevant, obtain an early temperature measurement.
+
+Document the value and interpret it alongside the rest of the patient's physiology.
+
+The measurement should be obtained using an appropriate method for the clinical situation and local equipment.
+
+#### Reassess After Major Changes
+
+Temperature should be reassessed when:
+
+- resuscitation is prolonged;
+- major haemorrhage continues;
+- large volumes of fluid or blood are administered;
+- the patient has been exposed for a prolonged period;
+- warming interventions are started;
+- or the clinical condition deteriorates.
+
+#### Monitor the Response to Warming
+
+The presence of warming equipment does not prove that warming is effective.
+
+The leader should ask whether:
+
+- the warming method is functioning;
+- the patient remains exposed;
+- additional heat loss is occurring;
+- and the temperature trend is improving.
+
+Failure to improve should trigger reassessment rather than simply adding more equipment.
+
+### Special Situations
+
+#### Prolonged Pre-Hospital Exposure
+
+Patients exposed to cold environments before arrival may already have significant heat loss.
+
+The resuscitation team should assume that additional exposure can worsen the problem.
+
+The pre-hospital history should therefore include environmental conditions and duration of exposure when relevant.
+
+#### Wet or Contaminated Patients
+
+Wet clothing should be removed when feasible, while maintaining appropriate infection-control and environmental precautions.
+
+The team should continue to protect the patient from heat loss during decontamination or cleaning.
+
+#### Major Burns
+
+Burn patients require particular attention to heat loss because large areas of skin may be exposed.
+
+Assessment and treatment should therefore be coordinated with aggressive prevention of unnecessary heat loss.
+
+#### Paediatric and Vulnerable Patients
+
+Children and other vulnerable patients may lose heat rapidly.
+
+The threshold for active warming should therefore be appropriately low.
+
+#### Prolonged Procedures
+
+Patients undergoing prolonged imaging, operative preparation, procedures or transfer may remain exposed for extended periods.
+
+The leader should anticipate this and ensure that temperature protection continues beyond the initial assessment.
+
+### Reassessment
+
+#### Reassess After Exposure
+
+Exposure is not complete when the patient has been undressed.
+
+The leader should confirm:
+
+- what injuries were found;
+- what remains unassessed;
+- whether the patient is covered;
+- whether temperature has been measured;
+- and whether warming measures are effective.
+
+#### Reassess the Whole Patient
+
+Temperature deterioration should trigger consideration of the entire clinical picture.
+
+The leader should ask whether the patient is:
+
+- bleeding;
+- inadequately perfused;
+- exposed to a cold environment;
+- receiving unwarmed fluids;
+- undergoing prolonged procedures;
+- or developing another cause of physiological deterioration.
+
+#### Reassessment Must Be Continuous
+
+The exposure assessment should not be regarded as a single event.
+
+As treatment progresses, clothing, dressings, equipment and procedures may conceal or reveal new areas.
+
+The leader should therefore maintain awareness of what has been examined and what remains potentially hidden.
+
+### Practical Checklist for the Trauma Team Leader
+
+#### Exposure
 
 - [ ] Patient adequately exposed for assessment
 - [ ] Clothing removed where necessary
@@ -594,7 +500,7 @@ Manage exposure, warming and haemorrhage simultaneously according to priority.
 - [ ] Patient covered after examination
 - [ ] Privacy maintained where possible
 
-### Environment
+#### Environment
 
 - [ ] Wet clothing removed where appropriate
 - [ ] Ambient temperature considered
@@ -602,7 +508,7 @@ Manage exposure, warming and haemorrhage simultaneously according to priority.
 - [ ] Warming equipment available
 - [ ] Prolonged exposure anticipated
 
-### Temperature
+#### Temperature
 
 - [ ] Temperature measured when indicated
 - [ ] Baseline documented
@@ -611,7 +517,7 @@ Manage exposure, warming and haemorrhage simultaneously according to priority.
 - [ ] Response to warming reassessed
 - [ ] Additional heat loss considered
 
-### Leadership
+#### Leadership
 
 - [ ] Clear owner for temperature management
 - [ ] Team understands exposure plan
@@ -620,15 +526,141 @@ Manage exposure, warming and haemorrhage simultaneously according to priority.
 - [ ] Reassessment point established
 - [ ] Haemorrhage control remains a priority
 
-## Clinical Pearl
+---
+
+## Role of the Trauma Team Leader
+
+### The Trauma Team Leader's Role
+
+#### Assign Clear Ownership
+
+The leader should ensure that someone is explicitly responsible for temperature control.
+
+This prevents warming from becoming an assumed task that nobody performs.
+
+#### Maintain the Shared Mental Model
+
+The team should understand why the patient is being exposed and why warming is occurring simultaneously.
+
+A clear instruction might be:
+
+> **“Expose for assessment, but keep the patient covered everywhere we are not actively examining.”**
+
+#### Coordinate Competing Priorities
+
+Exposure competes with other demands for staff attention.
+
+The leader should ensure that:
+
+- airway and breathing remain protected;
+- haemorrhage control continues;
+- lines and monitoring remain secure;
+- the patient is not left unnecessarily uncovered;
+- and warming continues during other procedures.
+
+#### Anticipate the Next Problem
+
+The leader should consider the likely duration of resuscitation.
+
+If the patient is bleeding, requires surgery, needs prolonged imaging, or is likely to remain exposed, warming measures should be initiated early.
+
+The leader should also consider whether transfer to another area may expose the patient to further heat loss.
+
+---
+
+## Team Communication
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Common Pitfalls
+
+### Common Leadership Errors
+
+#### Leaving the Patient Uncovered
+
+Unnecessary exposure can increase heat loss.
+
+**Better approach:**
+
+Expose only what needs to be assessed and cover the patient promptly.
+
+#### Forgetting Temperature Measurement
+
+Temperature may be overlooked when attention is focused on airway, breathing and circulation.
+
+**Better approach:**
+
+Include temperature in the physiological assessment when clinically relevant.
+
+#### Treating Warming as a Later Intervention
+
+Waiting until significant hypothermia develops may make correction more difficult.
+
+**Better approach:**
+
+Prevent heat loss from the beginning.
+
+#### Failing to Assign Responsibility
+
+If nobody owns temperature management, important measures may be missed.
+
+**Better approach:**
+
+Assign a specific team member to monitor temperature and warming.
+
+#### Performing Unnecessary Movement
+
+Repeated movement increases risk and consumes team attention.
+
+**Better approach:**
+
+Coordinate posterior assessment and movement only when clinically indicated.
+
+#### Focusing on Exposure Without Considering the Environment
+
+The patient may be appropriately exposed but inadequately protected from heat loss.
+
+**Better approach:**
+
+Treat exposure and environmental control as one combined task.
+
+#### Assuming Warming Has Worked
+
+Starting a warming intervention does not prove that heat loss has stopped.
+
+**Better approach:**
+
+Monitor the patient's temperature trend and inspect whether additional sources of heat loss remain.
+
+#### Allowing Temperature Management to Distract From Haemorrhage Control
+
+Temperature control is important but does not replace treatment of life-threatening bleeding.
+
+**Better approach:**
+
+Manage exposure, warming and haemorrhage simultaneously according to priority.
+
+---
+
+## Case-Based Discussion
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Key Takeaways
+
+### Clinical Pearl
 
 > **Exposure should reveal what matters without creating another physiological problem.**
 
-## Leadership Pearl
+### Leadership Pearl
 
 > **The best Trauma Team Leader exposes the patient enough to find the injuries, while protecting the patient from the consequences of being exposed.**
 
-## Final Takeaway
+### Final Takeaway
 
 Exposure completes the physical assessment of the trauma patient, but it must be performed deliberately.
 
@@ -646,7 +678,7 @@ It is to:
 
 > **Expose → Identify → Protect → Warm → Reassess**
 
-## Summary
+### Summary
 
 The key principles of exposure and temperature control in trauma are:
 
@@ -668,6 +700,8 @@ The key principles of exposure and temperature control in trauma are:
 - and anticipate deterioration before significant hypothermia develops.
 
 > **Exposure is part of assessment, but temperature control is part of resuscitation.**
+
+---
 
 ## References
 

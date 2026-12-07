@@ -1,5 +1,7 @@
 # Chapter 8 — Who Is the Trauma Team Leader?
 
+---
+
 ## Clinical Scenario
 
 A 32-year-old man is brought to the resuscitation room after a high-speed road traffic collision.
@@ -26,7 +28,7 @@ The Trauma Team Leader exists to prevent this.
 
 ---
 
-# Learning Objectives
+## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
 
@@ -44,7 +46,9 @@ By the end of this chapter, the reader should be able to:
 
 ---
 
-# 1. What Is the Trauma Team Leader?
+## Key Concepts
+
+### What Is the Trauma Team Leader?
 
 The Trauma Team Leader is the clinician responsible for coordinating the overall assessment, resuscitation and immediate decision-making of the major trauma patient.
 
@@ -76,9 +80,7 @@ A useful principle is:
 >
 > The leader needs to make sure that everything important gets done — in the right order, by the right person, at the right time.
 
----
-
-# 2. Leadership Is Not the Same as Seniority
+### Leadership Is Not the Same as Seniority
 
 The most senior clinician in the room is not automatically the most effective Trauma Team Leader.
 
@@ -113,9 +115,7 @@ The better question is:
 
 > "Who is best placed to coordinate this resuscitation safely and effectively?"
 
----
-
-# 3. The Leader Owns the Process
+### The Leader Owns the Process
 
 The Trauma Team Leader does not personally own every task.
 
@@ -140,9 +140,7 @@ A leader who attempts to perform every procedure will eventually lose the overvi
 
 A leader who delegates appropriately can maintain control while the team performs multiple interventions in parallel.
 
----
-
-# 4. The Leader's Core Mental Position
+### The Leader's Core Mental Position
 
 The Trauma Team Leader should maintain a position that allows observation and communication with the team whenever possible.
 
@@ -173,9 +171,7 @@ While one clinician is inserting an arterial line, the leader should be thinking
 
 This is the **big-picture view**.
 
----
-
-# 5. The Leader Must Know the Patient's Story
+### The Leader Must Know the Patient's Story
 
 Leadership begins before the patient reaches the resuscitation room.
 
@@ -183,7 +179,7 @@ The leader should obtain the available pre-hospital information.
 
 Important questions include:
 
-### Mechanism
+#### Mechanism
 
 - What happened?
 - How severe was the mechanism?
@@ -193,7 +189,7 @@ Important questions include:
 - Was there penetrating trauma?
 - Was there prolonged entrapment?
 
-### Physiology
+#### Physiology
 
 - What were the initial vital signs?
 - Was there hypotension?
@@ -201,7 +197,7 @@ Important questions include:
 - Was there respiratory compromise?
 - Was there deterioration during transport?
 
-### Injuries
+#### Injuries
 
 - What injuries have already been identified?
 - Was there external haemorrhage?
@@ -209,7 +205,7 @@ Important questions include:
 - Was there pelvic instability suspected?
 - Was there neurological deficit?
 
-### Interventions
+#### Interventions
 
 - What airway interventions were performed?
 - What vascular access was obtained?
@@ -217,7 +213,7 @@ Important questions include:
 - Was haemorrhage control attempted?
 - What analgesia or other medication was administered?
 
-### Response
+#### Response
 
 Most importantly:
 
@@ -225,80 +221,36 @@ Most importantly:
 
 The response to intervention may be more informative than a single isolated vital sign.
 
----
+### Leadership Is a Clinical Intervention
 
-# 6. The Leader's First Task: Establish Control
+Leadership should not be considered an administrative activity that occurs alongside clinical care.
 
-When the patient arrives, the leader should establish control of the resuscitation without creating unnecessary noise.
+Effective leadership directly affects clinical performance.
 
-This does not require shouting.
+Clear leadership can:
 
-It requires clarity.
+- Reduce duplication.
+- Reduce delays.
+- Improve communication.
+- Improve prioritisation.
+- Detect deterioration earlier.
+- Facilitate escalation.
+- Reduce cognitive overload.
+- Improve team coordination.
 
-A simple opening can establish the structure:
-
-> "I am leading the trauma resuscitation."
-
-Then:
-
-> "Let's confirm roles."
-
-And:
-
-> "We will work through the primary survey. Call out findings and interventions."
-
-The leader should ensure that important information is communicated openly.
-
-The team should know:
-
-- Who is leading.
-- Who is managing the airway.
-- Who is managing circulation.
-- Who is performing procedures.
-- Who is recording events.
-- Who is coordinating blood products.
-- Who is communicating with radiology, theatre or other services.
-
-Ambiguity at the beginning of a resuscitation creates avoidable problems later.
+The leader therefore contributes to patient care even when not personally performing a procedure.
 
 ---
 
-# 7. The Leader Does Not Need to Be the Loudest Person
+## Practical Approach
 
-Volume is not leadership.
-
-A leader who continuously gives rapid-fire instructions may actually reduce team performance.
-
-Effective leadership is often characterised by:
-
-- Short commands.
-- Clear priorities.
-- Closed-loop communication.
-- Appropriate pauses.
-- Reassessment.
-- Explicit decisions.
-
-For example:
-
-Poor communication:
-
-> "Get access, get blood, check the chest, somebody call surgery, we need imaging, what is the pressure?"
-
-Better communication:
-
-> "Immediate priority is haemorrhage control. Two large-bore IVs. Activate the major haemorrhage protocol. Surgical review now. Keep reporting the blood pressure."
-
-The second approach reduces ambiguity.
-
----
-
-# 8. Leadership During the Primary Survey
+### Leadership During the Primary Survey
 
 The Trauma Team Leader should coordinate the primary survey rather than personally perform every component.
 
 A structured approach provides the framework.
 
-## Catastrophic Haemorrhage
+#### Catastrophic Haemorrhage
 
 The leader asks:
 
@@ -313,7 +265,7 @@ The leader should simultaneously consider definitive haemorrhage control.
 
 ---
 
-## Airway
+#### Airway
 
 The leader should ensure that airway assessment is occurring and that deterioration is anticipated.
 
@@ -333,7 +285,7 @@ Instead, the leader should maintain oversight of the patient's physiology and th
 
 ---
 
-## Breathing
+#### Breathing
 
 The leader should ensure that life-threatening thoracic injuries are actively considered.
 
@@ -350,7 +302,7 @@ If an intervention is required, the leader should ensure that it happens promptl
 
 ---
 
-## Circulation
+#### Circulation
 
 The leader integrates:
 
@@ -377,7 +329,7 @@ And:
 
 ---
 
-## Disability
+#### Disability
 
 The leader ensures assessment of:
 
@@ -392,7 +344,7 @@ The leader must avoid allowing neurological assessment to distract the team from
 
 ---
 
-## Exposure and Environmental Control
+#### Exposure and Environmental Control
 
 The patient must be adequately exposed to identify injuries.
 
@@ -402,9 +354,7 @@ At the same time:
 
 The leader ensures that the patient is examined systematically while maintaining appropriate warming measures.
 
----
-
-# 9. The Leader Must Continuously Reassess
+### The Leader Must Continuously Reassess
 
 Trauma resuscitation is dynamic.
 
@@ -442,9 +392,7 @@ And then:
 
 > "What is the next most important action?"
 
----
-
-# 10. The Leader Must Think in Parallel
+### The Leader Must Think in Parallel
 
 Major trauma is rarely a sequence of completely isolated tasks.
 
@@ -466,19 +414,17 @@ The leader coordinates these parallel processes.
 
 The leader therefore needs to distinguish between:
 
-### Tasks being performed
+#### Tasks being performed
 
 and
 
-### Decisions that need to be made.
+#### Decisions that need to be made.
 
 A task can be delegated.
 
 A major decision must remain under clear leadership.
 
----
-
-# 11. Delegation
+### Delegation
 
 Delegation is one of the most important skills of the Trauma Team Leader.
 
@@ -502,9 +448,7 @@ This is more effective than:
 
 > "Someone get access."
 
----
-
-# 12. Delegate According to Competence
+### Delegate According to Competence
 
 The leader should consider:
 
@@ -523,9 +467,7 @@ A complex procedure may require a more experienced operator.
 
 The leader should know the capabilities of the team.
 
----
-
-# 13. Avoid Micromanagement
+### Avoid Micromanagement
 
 Micromanagement occurs when the leader becomes excessively involved in low-level tasks.
 
@@ -547,89 +489,7 @@ Micromanagement has several consequences:
 
 The leader should intervene when necessary, but should otherwise allow competent team members to perform their roles.
 
----
-
-# 14. The Leader Must Challenge the Team
-
-Leadership is not simply giving instructions.
-
-It also involves asking questions.
-
-Useful questions include:
-
-> "What are we missing?"
-
-> "What is the biggest immediate threat?"
-
-> "Is the patient responding?"
-
-> "What is the next step if this intervention fails?"
-
-> "Does anyone have a different concern?"
-
-> "What is the destination?"
-
-These questions encourage the team to contribute information.
-
-A strong leader creates an environment in which a team member can say:
-
-> "I am concerned."
-
-without fear of being dismissed.
-
----
-
-# 15. Psychological Safety
-
-Trauma teams operate under significant time pressure.
-
-Hierarchical behaviour can discourage junior staff from speaking up.
-
-The leader should actively encourage important concerns to be voiced.
-
-For example:
-
-> "If anyone sees something I have missed, say it immediately."
-
-This simple statement establishes permission to challenge.
-
-If a nurse notices worsening blood loss, the team should hear it.
-
-If an anaesthetist identifies a deteriorating airway, the leader should know.
-
-If a junior doctor notices a new neurological deficit, it should be communicated.
-
-The leader does not need to be the person who notices every problem.
-
-The leader needs to ensure that problems are noticed and acted upon.
-
----
-
-# 16. Decision Ownership
-
-The leader does not have to personally make every decision.
-
-However, the team should know who owns the major decisions.
-
-Examples include:
-
-- Whether the patient requires immediate airway intervention.
-- Whether major haemorrhage activation should continue.
-- Whether the patient requires urgent operative intervention.
-- Whether CT is safe.
-- Whether the patient should proceed directly to theatre.
-- Whether interventional radiology is required.
-- Whether transfer to another facility is necessary.
-
-When responsibility is unclear, decisions may be delayed.
-
-Therefore:
-
-> Decision-making responsibility should be explicit.
-
----
-
-# 17. The Leader Should Anticipate the Next Problem
+### The Leader Should Anticipate the Next Problem
 
 Reactive leadership is often insufficient in major trauma.
 
@@ -661,33 +521,31 @@ If the patient is deteriorating:
 
 This is anticipation.
 
----
-
-# 18. Maintaining the Big Picture
+### Maintaining the Big Picture
 
 A useful mental model is:
 
-### Patient
+#### Patient
 
 What is happening physiologically?
 
-### Problems
+#### Problems
 
 What are the immediate threats?
 
-### Interventions
+#### Interventions
 
 What are we doing?
 
-### Response
+#### Response
 
 Is it working?
 
-### Resources
+#### Resources
 
 What do we need?
 
-### Destination
+#### Destination
 
 Where does the patient need to go?
 
@@ -695,9 +553,7 @@ The leader should repeatedly cycle through these questions.
 
 This prevents fixation on a single problem.
 
----
-
-# 19. Avoiding Fixation
+### Avoiding Fixation
 
 A trauma team may become fixated on a dramatic finding.
 
@@ -717,9 +573,7 @@ A dramatic injury is not necessarily the most immediately dangerous injury.
 
 The leader must prioritise physiology and life-threatening pathology.
 
----
-
-# 20. Managing Competing Priorities
+### Managing Competing Priorities
 
 Trauma often produces multiple simultaneous problems.
 
@@ -745,9 +599,153 @@ The primary survey provides structure.
 
 Clinical judgement determines priority.
 
+### The Leader and the Monitor
+
+The monitor provides information.
+
+It does not lead the resuscitation.
+
+The leader should interpret trends rather than isolated numbers.
+
+For example:
+
+A blood pressure of 90 mmHg may mean something very different depending on:
+
+- Previous blood pressure.
+- Heart rate.
+- Mental status.
+- Peripheral perfusion.
+- Blood loss.
+- Response to treatment.
+
+The leader should ask:
+
+> "What is the trend?"
+
+not simply:
+
+> "What is the number?"
+
+### A Practical Mental Model for the Trauma Team Leader
+
+During the resuscitation, repeatedly ask:
+
+#### 1. What is killing the patient?
+
+Identify the most immediate threat.
+
+#### 2. What are we doing about it?
+
+Ensure an intervention is underway.
+
+#### 3. Is it working?
+
+Assess the response.
+
+#### 4. What are we missing?
+
+Challenge the current diagnosis.
+
+#### 5. What happens next?
+
+Anticipate deterioration or definitive treatment.
+
+#### 6. Where is the patient going?
+
+Plan the destination.
+
+This creates a continuous leadership loop:
+
+**Identify → Prioritise → Delegate → Intervene → Reassess → Reprioritise → Escalate → Disposition**
+
 ---
 
-# 21. When the Leader Should Intervene Personally
+## Role of the Trauma Team Leader
+
+### The Leader's First Task: Establish Control
+
+When the patient arrives, the leader should establish control of the resuscitation without creating unnecessary noise.
+
+This does not require shouting.
+
+It requires clarity.
+
+A simple opening can establish the structure:
+
+> "I am leading the trauma resuscitation."
+
+Then:
+
+> "Let's confirm roles."
+
+And:
+
+> "We will work through the primary survey. Call out findings and interventions."
+
+The leader should ensure that important information is communicated openly.
+
+The team should know:
+
+- Who is leading.
+- Who is managing the airway.
+- Who is managing circulation.
+- Who is performing procedures.
+- Who is recording events.
+- Who is coordinating blood products.
+- Who is communicating with radiology, theatre or other services.
+
+Ambiguity at the beginning of a resuscitation creates avoidable problems later.
+
+### The Leader Does Not Need to Be the Loudest Person
+
+Volume is not leadership.
+
+A leader who continuously gives rapid-fire instructions may actually reduce team performance.
+
+Effective leadership is often characterised by:
+
+- Short commands.
+- Clear priorities.
+- Closed-loop communication.
+- Appropriate pauses.
+- Reassessment.
+- Explicit decisions.
+
+For example:
+
+Poor communication:
+
+> "Get access, get blood, check the chest, somebody call surgery, we need imaging, what is the pressure?"
+
+Better communication:
+
+> "Immediate priority is haemorrhage control. Two large-bore IVs. Activate the major haemorrhage protocol. Surgical review now. Keep reporting the blood pressure."
+
+The second approach reduces ambiguity.
+
+### Decision Ownership
+
+The leader does not have to personally make every decision.
+
+However, the team should know who owns the major decisions.
+
+Examples include:
+
+- Whether the patient requires immediate airway intervention.
+- Whether major haemorrhage activation should continue.
+- Whether the patient requires urgent operative intervention.
+- Whether CT is safe.
+- Whether the patient should proceed directly to theatre.
+- Whether interventional radiology is required.
+- Whether transfer to another facility is necessary.
+
+When responsibility is unclear, decisions may be delayed.
+
+Therefore:
+
+> Decision-making responsibility should be explicit.
+
+### When the Leader Should Intervene Personally
 
 The leader may need to become directly involved when:
 
@@ -763,9 +761,7 @@ However, whenever possible, the leader should preserve the overall view of the r
 
 A leader who becomes completely occupied with one procedure may cease to function as the leader.
 
----
-
-# 22. When Leadership Should Be Shared
+### When Leadership Should Be Shared
 
 Some trauma cases require several specialties.
 
@@ -788,9 +784,7 @@ For example:
 
 This maintains a clear leadership structure while using specialist knowledge.
 
----
-
-# 23. When Leadership Should Be Transferred
+### When Leadership Should Be Transferred
 
 Leadership may need to change when:
 
@@ -812,9 +806,131 @@ A better handover is:
 
 The team should know who is now leading.
 
+### The Leader Must Know When the Plan Is Failing
+
+A major leadership skill is recognising when the current strategy is not working.
+
+Warning signs include:
+
+- Persistent hypotension.
+- Increasing tachycardia.
+- Worsening mental status.
+- Increasing vasopressor or transfusion requirements.
+- Persistent hypoxia.
+- Increasing respiratory distress.
+- Ongoing external bleeding.
+- Recurrent deterioration after temporary improvement.
+
+When the patient does not respond as expected, the leader should reconsider the diagnosis and strategy.
+
+The question is:
+
+> "What are we missing?"
+
+### The Leader Must Think Beyond the Resuscitation Room
+
+The trauma resuscitation does not exist in isolation.
+
+The leader should anticipate the patient's next destination early.
+
+Potential destinations include:
+
+- CT.
+- Operating theatre.
+- Interventional radiology.
+- Intensive care.
+- Specialist trauma centre.
+- Transfer to another hospital.
+
+The decision should be based on:
+
+- Physiology.
+- Injury pattern.
+- Response to resuscitation.
+- Available resources.
+- Need for definitive intervention.
+
+A patient who clearly requires operative haemorrhage control should not undergo unnecessary delays simply because the resuscitation room remains busy.
+
+### The Leader's Role in Creating Order
+
+The resuscitation room can appear chaotic.
+
+Noise, movement, alarms, procedures and multiple conversations are expected.
+
+The Trauma Team Leader creates structure within that environment.
+
+The leader converts:
+
+**Chaos → Priorities**
+
+**Priorities → Tasks**
+
+**Tasks → Actions**
+
+**Actions → Reassessment**
+
+**Reassessment → Decisions**
+
+This is the essence of trauma leadership.
+
 ---
 
-# 24. Communication With the Team
+## Team Communication
+
+### The Leader Must Challenge the Team
+
+Leadership is not simply giving instructions.
+
+It also involves asking questions.
+
+Useful questions include:
+
+> "What are we missing?"
+
+> "What is the biggest immediate threat?"
+
+> "Is the patient responding?"
+
+> "What is the next step if this intervention fails?"
+
+> "Does anyone have a different concern?"
+
+> "What is the destination?"
+
+These questions encourage the team to contribute information.
+
+A strong leader creates an environment in which a team member can say:
+
+> "I am concerned."
+
+without fear of being dismissed.
+
+### Psychological Safety
+
+Trauma teams operate under significant time pressure.
+
+Hierarchical behaviour can discourage junior staff from speaking up.
+
+The leader should actively encourage important concerns to be voiced.
+
+For example:
+
+> "If anyone sees something I have missed, say it immediately."
+
+This simple statement establishes permission to challenge.
+
+If a nurse notices worsening blood loss, the team should hear it.
+
+If an anaesthetist identifies a deteriorating airway, the leader should know.
+
+If a junior doctor notices a new neurological deficit, it should be communicated.
+
+The leader does not need to be the person who notices every problem.
+
+The leader needs to ensure that problems are noticed and acted upon.
+
+### Communication With the Team
 
 The leader should use clear, structured communication.
 
@@ -834,9 +950,7 @@ The team should understand:
 - What is happening now.
 - What will happen next.
 
----
-
-# 25. Closed-Loop Communication
+### Closed-Loop Communication
 
 Important instructions should be acknowledged.
 
@@ -872,116 +986,39 @@ Closed-loop communication is particularly important for:
 
 ---
 
-# 26. The Leader and the Monitor
+## Common Pitfalls
 
-The monitor provides information.
+### Common Leadership Errors
 
-It does not lead the resuscitation.
-
-The leader should interpret trends rather than isolated numbers.
-
-For example:
-
-A blood pressure of 90 mmHg may mean something very different depending on:
-
-- Previous blood pressure.
-- Heart rate.
-- Mental status.
-- Peripheral perfusion.
-- Blood loss.
-- Response to treatment.
-
-The leader should ask:
-
-> "What is the trend?"
-
-not simply:
-
-> "What is the number?"
-
----
-
-# 27. The Leader Must Know When the Plan Is Failing
-
-A major leadership skill is recognising when the current strategy is not working.
-
-Warning signs include:
-
-- Persistent hypotension.
-- Increasing tachycardia.
-- Worsening mental status.
-- Increasing vasopressor or transfusion requirements.
-- Persistent hypoxia.
-- Increasing respiratory distress.
-- Ongoing external bleeding.
-- Recurrent deterioration after temporary improvement.
-
-When the patient does not respond as expected, the leader should reconsider the diagnosis and strategy.
-
-The question is:
-
-> "What are we missing?"
-
----
-
-# 28. The Leader Must Think Beyond the Resuscitation Room
-
-The trauma resuscitation does not exist in isolation.
-
-The leader should anticipate the patient's next destination early.
-
-Potential destinations include:
-
-- CT.
-- Operating theatre.
-- Interventional radiology.
-- Intensive care.
-- Specialist trauma centre.
-- Transfer to another hospital.
-
-The decision should be based on:
-
-- Physiology.
-- Injury pattern.
-- Response to resuscitation.
-- Available resources.
-- Need for definitive intervention.
-
-A patient who clearly requires operative haemorrhage control should not undergo unnecessary delays simply because the resuscitation room remains busy.
-
----
-
-# 29. Common Leadership Errors
-
-## 29.1 Doing Everything Personally
+#### Doing Everything Personally
 
 The leader becomes a proceduralist rather than a coordinator.
 
-### Consequence
+##### Consequence
 
 Loss of situational awareness.
 
-### Better approach
+##### Better approach
 
 Delegate appropriately.
 
 ---
 
-## 29.2 Giving Too Many Instructions
+#### Giving Too Many Instructions
 
 Constant commands create communication noise.
 
-### Better approach
+##### Better approach
 
 Prioritise and communicate only what the team needs.
 
 ---
 
-## 29.3 Failing to Reassess
+#### Failing to Reassess
 
 An intervention is performed and the team moves on.
 
-### Better approach
+##### Better approach
 
 Always ask:
 
@@ -989,67 +1026,67 @@ Always ask:
 
 ---
 
-## 29.4 Fixating on One Injury
+#### Fixating on One Injury
 
 A dramatic injury dominates attention.
 
-### Better approach
+##### Better approach
 
 Return repeatedly to the primary survey and physiology.
 
 ---
 
-## 29.5 Ignoring Team Input
+#### Ignoring Team Input
 
 Junior team members may notice important abnormalities.
 
-### Better approach
+##### Better approach
 
 Create psychological safety and invite concerns.
 
 ---
 
-## 29.6 Delayed Escalation
+#### Delayed Escalation
 
 The team continues the same strategy despite deterioration.
 
-### Better approach
+##### Better approach
 
 Recognise when definitive intervention is required.
 
 ---
 
-## 29.7 Unclear Leadership
+#### Unclear Leadership
 
 Multiple clinicians give competing instructions.
 
-### Better approach
+##### Better approach
 
 Identify one overall leader.
 
 ---
 
-## 29.8 Failure to Communicate the Plan
+#### Failure to Communicate the Plan
 
 Team members work without knowing the overall strategy.
 
-### Better approach
+##### Better approach
 
 State the working diagnosis, priorities and next steps.
 
 ---
 
-## 29.9 Failure to Anticipate
+#### Failure to Anticipate
 
 The team reacts to problems only after they occur.
 
-### Better approach
+##### Better approach
 
 Think one or two steps ahead.
 
 ---
 
-# 30. Case-Based Discussion
+## Case-Based Discussion
 
 A 24-year-old patient arrives following a high-speed motorcycle collision.
 
@@ -1139,86 +1176,7 @@ It becomes:
 
 ---
 
-# 31. A Practical Mental Model for the Trauma Team Leader
-
-During the resuscitation, repeatedly ask:
-
-### 1. What is killing the patient?
-
-Identify the most immediate threat.
-
-### 2. What are we doing about it?
-
-Ensure an intervention is underway.
-
-### 3. Is it working?
-
-Assess the response.
-
-### 4. What are we missing?
-
-Challenge the current diagnosis.
-
-### 5. What happens next?
-
-Anticipate deterioration or definitive treatment.
-
-### 6. Where is the patient going?
-
-Plan the destination.
-
-This creates a continuous leadership loop:
-
-**Identify → Prioritise → Delegate → Intervene → Reassess → Reprioritise → Escalate → Disposition**
-
----
-
-# 32. The Leader's Role in Creating Order
-
-The resuscitation room can appear chaotic.
-
-Noise, movement, alarms, procedures and multiple conversations are expected.
-
-The Trauma Team Leader creates structure within that environment.
-
-The leader converts:
-
-**Chaos → Priorities**
-
-**Priorities → Tasks**
-
-**Tasks → Actions**
-
-**Actions → Reassessment**
-
-**Reassessment → Decisions**
-
-This is the essence of trauma leadership.
-
----
-
-# 33. Leadership Is a Clinical Intervention
-
-Leadership should not be considered an administrative activity that occurs alongside clinical care.
-
-Effective leadership directly affects clinical performance.
-
-Clear leadership can:
-
-- Reduce duplication.
-- Reduce delays.
-- Improve communication.
-- Improve prioritisation.
-- Detect deterioration earlier.
-- Facilitate escalation.
-- Reduce cognitive overload.
-- Improve team coordination.
-
-The leader therefore contributes to patient care even when not personally performing a procedure.
-
----
-
-# 34. Key Takeaways
+## Key Takeaways
 
 - The Trauma Team Leader coordinates the overall resuscitation.
 - Leadership is not synonymous with seniority.
@@ -1238,9 +1196,27 @@ The leader therefore contributes to patient care even when not personally perfor
 - Transfer leadership explicitly when appropriate.
 - Effective leadership is itself a clinical intervention.
 
+### Chapter Summary
+
+The Trauma Team Leader is the clinician who maintains control of the **whole resuscitation**.
+
+The leader does not need to perform every procedure.
+
+The leader must ensure that the right problems are identified, the right priorities are established, the right tasks are delegated, and the patient's response is continuously reassessed.
+
+The defining question for the Trauma Team Leader is therefore not:
+
+> "What should I do?"
+
+It is:
+
+> **"What does this patient need next, who should do it, and how will I know whether it worked?"**
+
+That question should remain at the centre of every major trauma resuscitation.
+
 ---
 
-# References
+## References
 
 1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
 
@@ -1267,23 +1243,3 @@ The leader therefore contributes to patient care even when not personally perfor
 12. Manser T. Teamwork and patient safety in dynamic domains of healthcare: a review of the literature. *Acta Anaesthesiol Scand*. 2009;53(2):143–151. doi:10.1111/j.1399-6576.2008.01717.x
 
 13. Flin R, O'Connor P, Crichton M. *Safety at the Sharp End: A Guide to Non-Technical Skills*. Aldershot: Ashgate; 2008. ISBN 978-0-7546-4600-6.
-
----
-
-# Chapter Summary
-
-The Trauma Team Leader is the clinician who maintains control of the **whole resuscitation**.
-
-The leader does not need to perform every procedure.
-
-The leader must ensure that the right problems are identified, the right priorities are established, the right tasks are delegated, and the patient's response is continuously reassessed.
-
-The defining question for the Trauma Team Leader is therefore not:
-
-> "What should I do?"
-
-It is:
-
-> **"What does this patient need next, who should do it, and how will I know whether it worked?"**
-
-That question should remain at the centre of every major trauma resuscitation.

@@ -1,5 +1,7 @@
 # Chapter 1 — The Major Trauma Patient
 
+---
+
 ## Clinical Scenario
 
 A 34-year-old man is brought to the emergency department following a high-speed road traffic collision.
@@ -18,6 +20,8 @@ Major trauma is therefore not simply an injury problem.
 
 It is a time-critical clinical and organisational problem in which assessment, resuscitation, decision-making, communication, and definitive treatment must occur in parallel.
 
+---
+
 ## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
@@ -32,7 +36,11 @@ By the end of this chapter, the reader should be able to:
 8. Recognise common cognitive and organisational traps in major trauma.
 9. Understand why clinical assessment must remain dynamic as new information becomes available.
 
-## 1. What Is Major Trauma?
+---
+
+## Key Concepts
+
+### What Is Major Trauma?
 
 Major trauma refers to significant injury that carries a substantial risk of death or serious morbidity and may involve multiple body regions, major physiological disturbance, or injuries requiring urgent specialist intervention.
 
@@ -58,7 +66,7 @@ It is:
 
 > **"How significant is the threat to this patient, and what does the patient need now?"**
 
-## 2. Why Major Trauma Is Different
+### Why Major Trauma Is Different
 
 Major trauma differs from many other emergency presentations because several clinically important problems may occur simultaneously.
 
@@ -84,7 +92,7 @@ The clinician must therefore avoid treating each abnormality as an isolated prob
 
 Major trauma requires a system capable of recognising competing threats and prioritising them according to immediate risk.
 
-## 3. Trauma Is Time-Critical
+### Trauma Is Time-Critical
 
 The consequences of major trauma may evolve rapidly.
 
@@ -107,7 +115,7 @@ The principle is:
 
 > **Treat immediate threats while continuing to assess for the next threat.**
 
-## 4. Physiological Deterioration
+### Physiological Deterioration
 
 A trauma patient may initially appear relatively stable and subsequently deteriorate.
 
@@ -134,7 +142,7 @@ The trauma team should continually ask:
 
 The direction of change may be more informative than an isolated value.
 
-## 5. Threats to Life and Limb
+### Threats to Life and Limb
 
 The initial assessment of the major trauma patient is centred on identifying conditions that can rapidly cause death or irreversible disability.
 
@@ -156,7 +164,7 @@ The purpose of the initial approach is not to establish every diagnosis immediat
 
 It is to identify and treat the conditions for which delay is dangerous.
 
-## 6. Parallel Processing
+### Parallel Processing
 
 Major trauma rarely follows a sequence in which one clinician completes the entire assessment before another begins treatment.
 
@@ -179,7 +187,7 @@ The objective is not simply to have more people present.
 
 The objective is to increase the team's capacity to recognise threats and act on them without losing situational awareness.
 
-## 7. Structured Assessment
+### Structured Assessment
 
 A structured approach provides a common framework for identifying immediately life-threatening problems.
 
@@ -193,7 +201,7 @@ At this stage, the essential principle is:
 
 > **A structured approach does not replace clinical judgement; it supports it.**
 
-## 8. The Patient's Trajectory
+### The Patient's Trajectory
 
 Trauma care should be understood as a dynamic process rather than a single assessment.
 
@@ -220,7 +228,7 @@ The team must therefore repeatedly integrate:
 
 This is the beginning of anticipatory trauma leadership.
 
-## 9. Initial Priorities
+### Initial Priorities
 
 Although every patient is different, the trauma team should rapidly establish several fundamental priorities:
 
@@ -237,7 +245,31 @@ These priorities should be adapted to the patient's condition.
 
 They should not become a rigid checklist that prevents the team from responding to an unexpected life threat.
 
-## 10. The Role of the Trauma Team Leader
+### A Dynamic Model of Trauma Care
+
+A useful conceptual model is:
+
+> **Recognise → Prioritise → Intervene → Reassess → Anticipate → Escalate**
+
+The sequence is continuous.
+
+After an intervention, the team should not simply move to the next item on a list.
+
+It should ask whether the intervention achieved its intended effect and whether the patient's priorities have changed.
+
+This creates a cycle of active reassessment rather than passive observation.
+
+---
+
+## Practical Approach
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Role of the Trauma Team Leader
+
+### The Role of the Trauma Team Leader
 
 The trauma team leader is responsible for integrating the assessment and coordinating the response.
 
@@ -261,7 +293,17 @@ A central leadership principle is:
 
 The detailed responsibilities of the trauma team leader are developed throughout the leadership chapters.
 
-## 11. Common Cognitive Traps
+---
+
+## Team Communication
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Common Pitfalls
+
+### Common Cognitive Traps
 
 Major trauma creates conditions in which cognitive errors become more likely.
 
@@ -281,21 +323,25 @@ Uncertainty is inherent in major trauma.
 
 The solution is to maintain structured reassessment, clear communication, and a willingness to revise the working assessment.
 
-## 12. A Dynamic Model of Trauma Care
+---
 
-A useful conceptual model is:
+## Case-Based Discussion
 
-> **Recognise → Prioritise → Intervene → Reassess → Anticipate → Escalate**
+*[Author note: this section is to be written.]*
 
-The sequence is continuous.
+---
 
-After an intervention, the team should not simply move to the next item on a list.
+## Key Takeaways
 
-It should ask whether the intervention achieved its intended effect and whether the patient's priorities have changed.
+Major trauma requires more than recognition of individual injuries.
 
-This creates a cycle of active reassessment rather than passive observation.
+It requires a structured system capable of identifying immediate threats, initiating time-critical treatment, reassessing response, anticipating deterioration, and coordinating definitive care.
 
-## Key Principles
+For the trauma team leader, the central task is to maintain the overall picture while ensuring that the team acts on the most important threats first.
+
+> **Recognise the threat. Prioritise the immediate danger. Act early. Reassess continuously. Anticipate what comes next.**
+
+### Key Principles
 
 - Major trauma is a time-critical clinical problem.
 - Mechanism alone does not determine severity.
@@ -308,15 +354,7 @@ This creates a cycle of active reassessment rather than passive observation.
 - Effective trauma leadership depends on anticipation as well as reaction.
 - The patient's trajectory should continually influence priorities.
 
-## Key Takeaways
-
-Major trauma requires more than recognition of individual injuries.
-
-It requires a structured system capable of identifying immediate threats, initiating time-critical treatment, reassessing response, anticipating deterioration, and coordinating definitive care.
-
-For the trauma team leader, the central task is to maintain the overall picture while ensuring that the team acts on the most important threats first.
-
-> **Recognise the threat. Prioritise the immediate danger. Act early. Reassess continuously. Anticipate what comes next.**
+---
 
 ## References
 

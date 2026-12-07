@@ -1,497 +1,158 @@
 # Trauma Team Leader — Content Mapping
 
+_Updated 2026-12-07 to match the 30 chapters in `manuscript/`._
+
 ## Purpose
 
-This document maps every existing manuscript file to the approved
-30-chapter final architecture.
+This document maps every chapter in `manuscript/` to the earlier drafts it was
+built from, and lists the earlier drafts whose content is not yet in the
+manuscript.
 
-No substantive content is deleted.
+Earlier drafts are kept in two archive folders:
 
-Content may be:
-- preserved
-- moved
-- merged
-- de-duplicated
-- converted into subsections
-- renumbered only after the mapping is approved
+- `archive/manuscript-pre-rebuild/` — the drafts from before the 30 August 2026
+  rebuild, using the old numbering (old 01–30).
+- `archive/manuscript-before-final-24-30-rebuild/` — an intermediate copy of
+  Chapters 24–30 taken during the rebuild. It is word-for-word identical to the
+  current Chapters 24–29 and to Chapter 30 (saved there as
+  `29-uncertain-and-evolving-situations.md`).
 
----
+"Carried over" below is the share of the chapter's substantive lines (lines
+over 60 characters) that appear word for word in the archived drafts. 100%
+means the chapter text comes from the archive unchanged or trimmed; it does
+not mean the chapter has been de-duplicated.
 
-# PART I — TRAUMA FOUNDATIONS
-
-## Chapter 1 — The Major Trauma Patient
-
-Primary source:
-- manuscript/01-the-major-trauma-patient.md
-
-Supporting content:
-- foundational material from manuscript/02-first-minutes-of-trauma-resuscitation.md
+No substantive content is deleted. Archived drafts stay in place until each
+has a recorded decision.
 
 ---
 
-## Chapter 2 — The First Minutes of Trauma Resuscitation
+## Chapter-by-Chapter Map
 
-Primary source:
-- manuscript/02-first-minutes-of-trauma-resuscitation.md
+| Ch | Manuscript file | Words | Built from (archive/manuscript-pre-rebuild/) | Carried over |
+|---|---|---|---|---|
+| 1 | 01-the-major-trauma-patient.md | 1,689 | New text. Replaces old 01 (13,394 words), which is not carried over | 0% |
+| 2 | 02-first-minutes-of-trauma-resuscitation.md | 1,753 | old 02 (2,819 words), cut short: ends mid-chapter, the rest is only in the archive | 100% |
+| 3 | 03-primary-survey-cABCDE.md | 2,794 | old 03 | 100% |
+| 4 | 04-secondary-survey-and-definitive-assessment.md | 2,523 | old 04 (2,893 words), cut short: ends mid-chapter, the rest is only in the archive | 100% |
+| 5 | 05-the-trauma-team-and-team-activation.md | 4,927 | old 06-the-trauma-team-and-team-activation (the August consolidation of old 05-the-trauma-team and old 06-trauma-team-activation) | 100% |
+| 6 | 06-roles-and-responsibilities.md | 4,999 | old 07-roles-and-responsibilities | 100% |
+| 7 | 07-team-briefing-before-patient-arrival.md | 5,608 | old 08-team-briefing-before-patient-arrival | 100% |
+| 8 | 08-the-trauma-team-leader.md | 4,623 | old 10-who-is-the-trauma-team-leader | 100% |
+| 9 | 09-responsibilities-of-the-trauma-team-leader.md | 5,731 | old 11-responsibilities-of-the-trauma-team-leader | 100% |
+| 10 | 10-leading-the-primary-survey.md | 2,707 | old 13-leading-the-primary-survey. Ends mid-chapter; the archived draft ends at the same point | 100% |
+| 11 | 11-airway-management-in-major-trauma.md | 2,778 | old 06-airway-management | 100% |
+| 12 | 12-breathing-and-chest-trauma.md | 2,598 | old 07-breathing-and-chest-trauma | 100% |
+| 13 | 13-circulation-and-haemorrhage.md | 3,217 | old 05-circulation-and-haemorrhage | 100% |
+| 14 | 14-disability-neurological-assessment-and-head-injury.md | 4,958 | old 08-disability-and-head-injury | 99% |
+| 15 | 15-exposure-environment-and-temperature-control.md | 3,213 | New chapter, no archived source | 0% |
+| 16 | 16-pelvic-and-genitourinary-trauma.md | 3,193 | old 09-pelvic-and-genitourinary-trauma | 99% |
+| 17 | 17-extremity-trauma-and-limb-threats.md | 4,215 | old 10-extremity-trauma-and-vascular-injury | 100% |
+| 18 | 18-burns-and-thermal-trauma.md | 3,711 | old 11-burns-and-thermal-trauma | 100% |
+| 19 | 19-paediatric-trauma.md | 3,750 | old 12-paediatric-trauma | 100% |
+| 20 | 20-pregnancy-and-trauma.md | 5,136 | old 13-pregnancy-and-trauma | 100% |
+| 21 | 21-prioritisation-and-delegation.md | 7,146 | old 15-prioritisation-and-delegation | 100% |
+| 22 | 22-communication-and-closed-loop-communication.md | 5,910 | old 16-communication-and-closed-loop-communication only (old 09 was not merged in) | 100% |
+| 23 | 23-situational-awareness.md | 6,145 | old 17-situational-awareness | 100% |
+| 24 | 24-anticipating-the-next-problem.md | 5,404 | old 18-anticipating-the-next-problem | 100% |
+| 25 | 25-managing-the-team-during-crisis.md | 6,789 | old 19-managing-the-team-during-crisis | 99% |
+| 26 | 26-debriefing-and-team-reflection.md | 3,099 | old 20-debriefing-and-team-reflection. Ends mid-chapter; the archived draft ends at the same point | 100% |
+| 27 | 27-team-performance-and-human-factors.md | 9,284 | old 21-team-performance-and-human-factors | 98% |
+| 28 | 28-error-management-safety-and-clinical-governance.md | 10,931 | old 22-error-management-and-safety, followed by old 23-clinical-governance-and-accountability | 90% |
+| 29 | 29-handover-transfer-complex-trauma-and-resource-constraints.md | 22,060 | old 24 (handover and transfer), then old 25 (complex and multi-system trauma), then old 28 (resource-limited environments), joined in sequence | 97% |
+| 30 | 30-uncertain-and-evolving-situations.md | 6,005 | old 30-leading-the-trauma-team-in-uncertain-and-evolving-situations | 98% |
 
-Supporting content:
-- manuscript/03-primary-survey-cABCDE.md
-- manuscript/05-circulation-and-haemorrhage.md
-
-Focus:
-- first minutes
-- immediate threats
-- initial team response
-- early haemorrhage control
-- parallel resuscitation
-
----
-
-## Chapter 3 — Primary Survey: <C>ABCDE
-
-Primary source:
-- manuscript/03-primary-survey-cABCDE.md
-
-Leadership integration:
-- manuscript/13-leading-the-primary-survey.md
-
-Clinical supporting material:
-- manuscript/06-airway-management.md
-- manuscript/07-breathing-and-chest-trauma.md
-- manuscript/08-disability-and-head-injury.md
-- manuscript/05-circulation-and-haemorrhage.md
-
----
-
-## Chapter 4 — Secondary Survey and Definitive Assessment
-
-Primary source:
-- manuscript/04-secondary-survey-and-definitive-assessment.md
-
-Supporting clinical material:
-- manuscript/09-pelvic-and-genitourinary-trauma.md
-- manuscript/10-extremity-trauma-and-vascular-injury.md
-- relevant sections of manuscript/08-disability-and-head-injury.md
-- relevant sections of manuscript/07-breathing-and-chest-trauma.md
-
-Leadership integration:
-- reassessment
-- diagnostic questions
-- definitive destination
-- dynamic secondary survey
+Manuscript total: about 162,000 words.
 
 ---
 
-## Chapter 5 — Circulation and Haemorrhage
+## Chapter 29 Internal Sections
 
-Primary source:
-- manuscript/05-circulation-and-haemorrhage.md
+Chapter 29 is three former chapters in one file:
 
-Supporting material:
-- haemorrhage-control sections from manuscript/02-first-minutes-of-trauma-resuscitation.md
-- relevant sections from manuscript/25-leading-the-trauma-team-in-complex-and-multi-system-trauma.md
-
----
-
-# PART II — BUILDING AND LEADING THE TRAUMA TEAM
-
-## Chapter 6 — The Trauma Team and Team Activation
-
-Primary sources:
-- manuscript/05-the-trauma-team.md
-- manuscript/06-trauma-team-activation.md
-
-Supporting:
-- relevant pre-arrival material from manuscript/08-team-briefing-before-patient-arrival.md
+| Section | Approx. lines | Former chapter |
+|---|---|---|
+| 29A Handover and Transfer | 1–2410 | old 24 |
+| 29B Leading Complex and Multi-System Trauma | 2410–4345 | old 25 |
+| 29C Leading in Resource-Limited and Constrained Environments | 4345–end | old 28 |
 
 ---
 
-## Chapter 7 — Roles and Responsibilities
+## Archived Drafts Not in the Manuscript
 
-Primary source:
-- manuscript/07-roles-and-responsibilities.md
+None of the text of these drafts appears in the current manuscript:
 
-Supporting:
-- relevant sections from manuscript/11-responsibilities-of-the-trauma-team-leader.md
+| Archived draft | Words | Planned destination (August plan) |
+|---|---|---|
+| 09-communication-during-resuscitation.md | 5,080 | Merge into Communication (now Ch 22) |
+| 12-the-leaders-mental-model.md | 6,596 | Own chapter, "The Leader's Mental Model" |
+| 14-decision-making-under-pressure.md | 8,665 | Own chapter, "Decision-Making Under Pressure" |
+| 26-leading-the-trauma-team-in-rare-and-high-risk-scenarios.md | 6,804 | Own chapter, "Rare and High-Risk Scenarios" |
+| 27-leading-the-trauma-team-in-special-populations.md | 7,056 | Own chapter, "Special Populations" |
+| 29-leading-the-trauma-team-in-mass-casualty-and-disaster-incidents.md | 6,873 | Own chapter, "Mass-Casualty and Disaster Incidents" |
 
----
+Largely not carried over:
 
-## Chapter 8 — Team Briefing Before Patient Arrival
+| Archived draft | Words | Note |
+|---|---|---|
+| 01-the-major-trauma-patient.md | 13,394 | Replaced by a new, shorter Chapter 1. Its sections (1.1–1.8, case discussion) should be checked for material worth keeping |
+| 05-the-trauma-team.md | 685 | Short draft; about 15% of its lines are in Chapter 5 |
+| 02-first-minutes-of-trauma-resuscitation.md | 2,819 | Chapter 2 stops about two thirds of the way through this draft; restore the remainder |
+| 04-secondary-survey-and-definitive-assessment.md | 2,893 | Chapter 4 stops about 90% of the way through this draft; restore the remainder |
 
-Primary source:
-- manuscript/08-team-briefing-before-patient-arrival.md
+Some ideas from the missing drafts are partly covered elsewhere, but not
+their text:
 
-Supporting:
-- pre-alert and preparation material from manuscript/06-trauma-team-activation.md
-- relevant anticipation material from manuscript/18-anticipating-the-next-problem.md
-
----
-
-## Chapter 9 — Who Is the Trauma Team Leader?
-
-Primary source:
-- manuscript/10-who-is-the-trauma-team-leader.md
-
-Supporting:
-- leadership identity material from manuscript/11-responsibilities-of-the-trauma-team-leader.md
-
----
-
-## Chapter 10 — Responsibilities of the Trauma Team Leader
-
-Primary source:
-- manuscript/11-responsibilities-of-the-trauma-team-leader.md
-
-Supporting:
-- manuscript/10-who-is-the-trauma-team-leader.md
-- relevant material from manuscript/13-leading-the-primary-survey.md
-
----
-
-## Chapter 11 — The Leader's Mental Model
-
-Primary source:
-- manuscript/12-the-leaders-mental-model.md
-
-Supporting:
-- manuscript/17-situational-awareness.md
-- manuscript/18-anticipating-the-next-problem.md
-- relevant material from manuscript/30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
+- Mental model: Ch 8 §31 (practical mental model), Ch 23 (situational
+  awareness), Ch 29B §2 and §50 (complex trauma mental model, Now / Next /
+  Later).
+- Decision-making: Ch 27 §27.34–27.35 (uncertainty, OODA), Ch 29B §41,
+  Ch 30 §30.38–30.41.
+- Rare and high-risk: burns including chemical and electrical injury
+  (Ch 18), human factors in traumatic cardiac arrest (Ch 27 §27.51), maternal
+  cardiac arrest (Ch 20); no dedicated section on junctional haemorrhage or the
+  "do not chase the rarity" leadership framing.
+- Special populations: clinical paediatrics (Ch 19) and pregnancy (Ch 20);
+  no coverage of older and frail patients, anticoagulation, obesity or
+  disability as leadership topics.
+- Mass casualty: only activation for multiple casualties (Ch 5 §23).
 
 ---
 
-## Chapter 12 — Leading the Primary Survey
-
-Primary source:
-- manuscript/13-leading-the-primary-survey.md
-
-Supporting:
-- manuscript/03-primary-survey-cABCDE.md
-- leadership communication sections from manuscript/09-communication-during-resuscitation.md
-- relevant closed-loop material from manuscript/16-communication-and-closed-loop-communication.md
-
----
-
-# PART III — LEADERSHIP DURING RESUSCITATION
-
-## Chapter 13 — Decision-Making Under Pressure
-
-Primary source:
-- manuscript/14-decision-making-under-pressure.md
-
-Supporting:
-- manuscript/30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
----
-
-## Chapter 14 — Prioritisation and Delegation
-
-Primary source:
-- manuscript/15-prioritisation-and-delegation.md
-
-Supporting:
-- manuscript/07-roles-and-responsibilities.md
-- manuscript/11-responsibilities-of-the-trauma-team-leader.md
-
----
-
-## Chapter 15 — Communication and Closed-Loop Communication
-
-Primary sources:
-- manuscript/09-communication-during-resuscitation.md
-- manuscript/16-communication-and-closed-loop-communication.md
-
-These should be merged carefully to eliminate duplication.
-
----
-
-## Chapter 16 — Situational Awareness
-
-Primary source:
-- manuscript/17-situational-awareness.md
-
-Supporting:
-- manuscript/12-the-leaders-mental-model.md
-- manuscript/18-anticipating-the-next-problem.md
-- manuscript/30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
----
-
-## Chapter 17 — Anticipating the Next Problem
-
-Primary source:
-- manuscript/18-anticipating-the-next-problem.md
-
-Supporting:
-- manuscript/17-situational-awareness.md
-- manuscript/30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
----
-
-## Chapter 18 — Managing the Team During Crisis
-
-Primary source:
-- manuscript/19-managing-the-team-during-crisis.md
-
-Supporting:
-- manuscript/21-team-performance-and-human-factors.md
-
----
-
-## Chapter 19 — Team Performance and Human Factors
-
-Primary source:
-- manuscript/21-team-performance-and-human-factors.md
-
-Supporting:
-- relevant communication and crisis-management material from:
-  - manuscript/16-communication-and-closed-loop-communication.md
-  - manuscript/19-managing-the-team-during-crisis.md
-
----
-
-## Chapter 20 — Debriefing and Team Reflection
-
-Primary source:
-- manuscript/20-debriefing-and-team-reflection.md
-
-Supporting:
-- relevant human-factors material from manuscript/21-team-performance-and-human-factors.md
-- relevant safety material from manuscript/22-error-management-and-safety.md
-
----
-
-# PART IV — SAFETY, GOVERNANCE AND TRANSITIONS
-
-## Chapter 21 — Error Management and Safety
-
-Primary source:
-- manuscript/22-error-management-and-safety.md
-
-Supporting:
-- manuscript/21-team-performance-and-human-factors.md
-- relevant uncertainty material from manuscript/30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
----
-
-## Chapter 22 — Clinical Governance and Accountability
-
-Primary source:
-- manuscript/23-clinical-governance-and-accountability.md
-
-Supporting:
-- manuscript/22-error-management-and-safety.md
-- relevant debriefing material from manuscript/20-debriefing-and-team-reflection.md
-
----
-
-## Chapter 23 — Handover and Transfer
-
-Primary source:
-- manuscript/24-leading-the-trauma-team-through-handover-and-transfer.md
-
-Supporting:
-- manuscript/16-communication-and-closed-loop-communication.md
-- relevant destination/transition material from manuscript/30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
----
-
-## Chapter 24 — Leading Complex and Multi-System Trauma
-
-Primary source:
-- manuscript/25-leading-the-trauma-team-in-complex-and-multi-system-trauma.md
-
-Supporting:
-- relevant material from:
-  - manuscript/14-decision-making-under-pressure.md
-  - manuscript/15-prioritisation-and-delegation.md
-  - manuscript/17-situational-awareness.md
-  - manuscript/18-anticipating-the-next-problem.md
-  - manuscript/30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
-Clinical integration:
-- airway
-- chest
-- haemorrhage
-- brain
-- abdomen
-- pelvis
-- extremity trauma
-
----
-
-# PART V — ADVANCED TRAUMA LEADERSHIP
-
-## Chapter 25 — Rare and High-Risk Scenarios
-
-Primary source:
-- manuscript/26-leading-the-trauma-team-in-rare-and-high-risk-scenarios.md
-
-Clinical supporting material:
-- manuscript/11-burns-and-thermal-trauma.md
-- relevant high-risk material from manuscript/06-airway-management.md
-- relevant vascular trauma material from manuscript/10-extremity-trauma-and-vascular-injury.md
-
----
-
-## Chapter 26 — Special Populations
-
-Primary source:
-- manuscript/27-leading-the-trauma-team-in-special-populations.md
-
-Clinical reference material:
-- manuscript/12-paediatric-trauma.md
-- manuscript/13-pregnancy-and-trauma.md
-
-Supporting:
-- relevant burns material from manuscript/11-burns-and-thermal-trauma.md
-
----
-
-## Chapter 27 — Resource-Limited and Constrained Environments
-
-Primary source:
-- manuscript/28-leading-the-trauma-team-in-resource-limited-and-constrained-environments.md
-
-Supporting:
-- relevant leadership material from manuscript/30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-- relevant crisis material from manuscript/19-managing-the-team-during-crisis.md
-
----
-
-## Chapter 28 — Mass-Casualty and Disaster Incidents
-
-Primary source:
-- manuscript/29-leading-the-trauma-team-in-mass-casualty-and-disaster-incidents.md
-
-Supporting:
-- relevant activation material from manuscript/06-trauma-team-activation.md
-- relevant resource-management material from manuscript/28-leading-the-trauma-team-in-resource-limited-and-constrained-environments.md
-
----
-
-## Chapter 29 — Uncertain and Evolving Situations
-
-Primary source:
-- manuscript/30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
-Supporting:
-- manuscript/14-decision-making-under-pressure.md
-- manuscript/17-situational-awareness.md
-- manuscript/18-anticipating-the-next-problem.md
-- manuscript/25-leading-the-trauma-team-in-complex-and-multi-system-trauma.md
-
----
-
-## Chapter 30 — The Trauma Team Leader — Integrated Leadership Framework
-
-This chapter is a NEW SYNTHESIS chapter.
-
-It should NOT simply duplicate Chapter 29.
-
-Purpose:
-- integrate the complete leadership model
-- provide the final mental model
-- connect clinical assessment with leadership
-- connect prioritisation with delegation
-- connect communication with situational awareness
-- connect anticipation with reassessment
-- connect safety with governance
-- connect resuscitation with definitive destination
-- provide practical algorithms and checklists
-- provide final leadership principles
-
-Primary source pool:
-- all leadership chapters, especially Chapters 9–29
-- manuscript/12-the-leaders-mental-model.md
-- manuscript/14-decision-making-under-pressure.md
-- manuscript/17-situational-awareness.md
-- manuscript/18-anticipating-the-next-problem.md
-- manuscript/19-managing-the-team-during-crisis.md
-- manuscript/21-team-performance-and-human-factors.md
-- manuscript/30-leading-the-trauma-team-in-uncertain-and-evolving-situations.md
-
----
-
-# CLINICAL REFERENCE INTEGRATION
-
-The following existing clinical manuscripts remain intact during mapping:
-
-- manuscript/06-airway-management.md
-- manuscript/07-breathing-and-chest-trauma.md
-- manuscript/08-disability-and-head-injury.md
-- manuscript/09-pelvic-and-genitourinary-trauma.md
-- manuscript/10-extremity-trauma-and-vascular-injury.md
-- manuscript/11-burns-and-thermal-trauma.md
-- manuscript/12-paediatric-trauma.md
-- manuscript/13-pregnancy-and-trauma.md
-
-These are NOT deleted.
-
-They will be integrated into the appropriate final chapters,
-with their substantive clinical content preserved.
-
----
-
-# DUPLICATION CONTROL
-
-Known high-overlap areas requiring deliberate editorial consolidation:
-
-1. Trauma Team
-2. Trauma Team Activation
-3. Roles and Responsibilities
-4. Who Is the Trauma Team Leader?
-5. Responsibilities of the Trauma Team Leader
-6. Leader's Mental Model
-7. Communication During Resuscitation
-8. Communication and Closed-Loop Communication
-9. Situational Awareness
-10. Anticipating the Next Problem
-11. Decision-Making Under Pressure
-12. Complex and Multi-System Trauma
-13. Uncertain and Evolving Situations
-
-No automatic text concatenation should be performed.
-
-Each overlap must be reviewed conceptually before merging.
-
----
-
-# RENAMING RULE
-
-Do NOT rename existing files yet.
-
-Do NOT change Chapter numbers inside the manuscript yet.
-
-First:
-1. approve this content map
-2. identify duplication
-3. identify missing content
-4. identify misplaced content
-5. define the final chapter boundaries
-6. then perform controlled merges
-7. then renumber
-8. then rename files
-9. then rebuild the book
+# Duplication Control
+
+The rebuild placed and renumbered the chapters but did not de-duplicate them.
+See DUPLICATION-MAP.md for the concept-by-concept canonical locations and
+CONSOLIDATION-PLAN.md for the remaining work.
+
+No automatic text concatenation should be performed. Chapters 28 and 29 were
+formed by joining whole former chapters and now need the conceptual review
+this rule asks for.
 
 ---
 
 # CURRENT STATUS
 
 Architecture:
-APPROVED
+30 CHAPTERS IN PLACE (Part grouping proposed, not yet in the files)
 
 Content:
-PRESERVED
+PRESERVED IN MANUSCRIPT OR ARCHIVE
 
-Renumbering:
-NOT STARTED
+Renumbering of files and chapter headings:
+DONE (30 August 2026)
+
+Renumbering of section numbers inside chapters:
+INCOMPLETE (Chapters 23, 25 and 29 still carry old section numbers)
 
 Merging:
+DONE BY JOINING for Chapters 5, 28 and 29; editorial merge NOT STARTED
+
+De-duplication:
 NOT STARTED
 
 Deletion:
-NONE
+NONE (unused drafts are in `archive/`)
 
 Next milestone:
-CONTENT MAP REVIEW
+DECIDE THE FATE OF THE SIX ARCHIVED CHAPTERS, THEN DE-DUPLICATE

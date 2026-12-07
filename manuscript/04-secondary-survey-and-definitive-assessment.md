@@ -1,5 +1,7 @@
 # Chapter 4 — Secondary Survey and Definitive Assessment
 
+---
+
 ## Clinical Scenario
 
 A 36-year-old patient has completed the primary survey following a high-speed road traffic collision.
@@ -14,6 +16,8 @@ The secondary survey should therefore not be regarded as a routine checklist per
 
 It is a structured search for additional injuries performed within the limits imposed by the patient's physiology and the need for definitive treatment.
 
+---
+
 ## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
@@ -26,6 +30,8 @@ By the end of this chapter, the reader should be able to:
 6. Avoid allowing secondary assessment or investigation to delay definitive treatment.
 7. Reassess the patient when new information or physiological deterioration occurs.
 8. Determine when the patient should proceed to CT, theatre, interventional radiology, critical care, or transfer.
+
+---
 
 ## Key Concepts
 
@@ -111,10 +117,7 @@ The investigation should support that pathway rather than delay it.
 
 If the patient requires immediate definitive intervention, the team should not allow completion of a diagnostic sequence to become a substitute for treatment.
 
-## Clinical Pearl
-
-> **The secondary survey expands the search for injury; it does not replace repeated assessment of the patient's immediate threats or delay definitive treatment.**
-
+---
 
 ## Practical Approach
 
@@ -254,8 +257,6 @@ The leader should continually compare the examination with the mechanism and phy
 Investigations should be selected according to the clinical question they are intended to answer.
 
 Before requesting an investigation, the leader should consider:
-
-
 
 The investigation should then be interpreted in the context of the patient's physiology, examination, mechanism, and response to treatment.
 
@@ -533,6 +534,40 @@ The team should communicate:
 - and the anticipated next steps.
 
 Transfer should not create a period in which responsibility becomes unclear.
+
+---
+
+## Role of the Trauma Team Leader
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Team Communication
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Common Pitfalls
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Case-Based Discussion
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Key Takeaways
+
+### Clinical Pearl
+
+> **The secondary survey expands the search for injury; it does not replace repeated assessment of the patient's immediate threats or delay definitive treatment.**
+
+---
 
 ## References
 

@@ -1,5 +1,7 @@
 # Chapter 13 — Circulation and Haemorrhage
 
+---
+
 ## Clinical Scenario
 
 A 29-year-old man is brought to the resuscitation room following a high-speed road traffic collision.
@@ -32,6 +34,8 @@ This is the central challenge of trauma circulation:
 
 **Resuscitation must occur at the same time as recognition of the source and progression towards definitive haemorrhage control.**
 
+---
+
 ## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
@@ -46,6 +50,8 @@ By the end of this chapter, the reader should be able to:
 8. Assess response to resuscitation and recognise failure to respond.
 9. Anticipate the need for definitive haemorrhage control.
 10. Coordinate progression towards surgery, interventional radiology, critical care, or transfer.
+
+---
 
 ## Key Concepts
 
@@ -178,6 +184,8 @@ This may require:
 - or other definitive haemorrhage-control techniques.
 
 NICE recommends rapid progression towards haemorrhage control and a restrictive approach to volume resuscitation until definitive control has been achieved in patients with active bleeding.
+
+---
 
 ## Practical Approach
 
@@ -499,66 +507,7 @@ The exact implementation should follow the local trauma and major haemorrhage pr
 
 The leader's responsibility is to ensure that the strategy is coherent and that individual interventions are not performed in isolation.
 
-## Leadership During Major Haemorrhage
-
-### Give the Team a Clear Situation Report
-
-During major haemorrhage, the leader should periodically summarise the situation.
-
-For example:
-
-> **"This patient has ongoing haemodynamic instability with suspected pelvic and abdominal haemorrhage. Major haemorrhage protocol is active, blood is being administered, and we are preparing for definitive haemorrhage control."**
-
-This allows the team to maintain a shared mental model.
-
-### Allocate Specific Responsibilities
-
-Important tasks should have identifiable owners.
-
-For example:
-
-- one clinician manages vascular access;
-- one clinician coordinates blood products;
-- one clinician monitors and reports physiology;
-- one clinician performs the focused assessment;
-- one clinician communicates with surgery or interventional radiology;
-- and one clinician documents the resuscitation.
-
-The leader should know the status of each critical task without personally performing all of them.
-
-### Escalate Early
-
-A patient who is deteriorating despite resuscitation may require resources that take time to mobilise.
-
-The leader should therefore activate:
-
-- surgical support;
-- anaesthesia;
-- interventional radiology;
-- operating theatre;
-- critical care;
-- blood bank;
-- and transfer pathways
-
-before physiological collapse makes mobilisation more difficult.
-
-Anticipation is a core component of haemorrhage leadership.
-
-### Know When to Stop Diagnosing
-
-A common failure mode is continuing diagnostic assessment while the patient is becoming progressively unstable.
-
-The leader should recognise when the clinical question has effectively become:
-
-> **"How do we control the bleeding now?"**
-
-rather than:
-
-> **"What is the exact diagnosis?"**
-
-Diagnostic precision remains important, but it must be balanced against the time sensitivity of uncontrolled haemorrhage.
-
-## Reassessment Framework
+### Reassessment Framework
 
 The following mental model can be used throughout haemorrhage resuscitation:
 
@@ -585,9 +534,82 @@ The leader should repeatedly ask:
 6. What resource will be needed next?
 7. What is the definitive destination?
 
-## Common Leadership Errors
+---
 
-### Waiting for Profound Hypotension
+## Role of the Trauma Team Leader
+
+### Leadership During Major Haemorrhage
+
+#### Give the Team a Clear Situation Report
+
+During major haemorrhage, the leader should periodically summarise the situation.
+
+For example:
+
+> **"This patient has ongoing haemodynamic instability with suspected pelvic and abdominal haemorrhage. Major haemorrhage protocol is active, blood is being administered, and we are preparing for definitive haemorrhage control."**
+
+This allows the team to maintain a shared mental model.
+
+#### Allocate Specific Responsibilities
+
+Important tasks should have identifiable owners.
+
+For example:
+
+- one clinician manages vascular access;
+- one clinician coordinates blood products;
+- one clinician monitors and reports physiology;
+- one clinician performs the focused assessment;
+- one clinician communicates with surgery or interventional radiology;
+- and one clinician documents the resuscitation.
+
+The leader should know the status of each critical task without personally performing all of them.
+
+#### Escalate Early
+
+A patient who is deteriorating despite resuscitation may require resources that take time to mobilise.
+
+The leader should therefore activate:
+
+- surgical support;
+- anaesthesia;
+- interventional radiology;
+- operating theatre;
+- critical care;
+- blood bank;
+- and transfer pathways
+
+before physiological collapse makes mobilisation more difficult.
+
+Anticipation is a core component of haemorrhage leadership.
+
+#### Know When to Stop Diagnosing
+
+A common failure mode is continuing diagnostic assessment while the patient is becoming progressively unstable.
+
+The leader should recognise when the clinical question has effectively become:
+
+> **"How do we control the bleeding now?"**
+
+rather than:
+
+> **"What is the exact diagnosis?"**
+
+Diagnostic precision remains important, but it must be balanced against the time sensitivity of uncontrolled haemorrhage.
+
+---
+
+## Team Communication
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Common Pitfalls
+
+### Common Leadership Errors
+
+#### Waiting for Profound Hypotension
 
 A patient can lose a substantial volume of blood before severe hypotension develops.
 
@@ -595,7 +617,7 @@ A patient can lose a substantial volume of blood before severe hypotension devel
 
 Interpret the complete physiological picture and trajectory.
 
-### Treating Blood Pressure Rather Than Haemorrhage
+#### Treating Blood Pressure Rather Than Haemorrhage
 
 Temporary restoration of blood pressure does not prove that bleeding has stopped.
 
@@ -603,7 +625,7 @@ Temporary restoration of blood pressure does not prove that bleeding has stopped
 
 Treat circulation while pursuing definitive haemorrhage control.
 
-### Repeating the Same Intervention Without Reassessment
+#### Repeating the Same Intervention Without Reassessment
 
 Failure to improve should trigger reconsideration.
 
@@ -611,7 +633,7 @@ Failure to improve should trigger reconsideration.
 
 Ask why the expected response has not occurred.
 
-### Delaying Major Haemorrhage Activation
+#### Delaying Major Haemorrhage Activation
 
 Waiting until catastrophic deterioration may make coordination more difficult.
 
@@ -619,7 +641,7 @@ Waiting until catastrophic deterioration may make coordination more difficult.
 
 Use the patient's physiology and response to resuscitation to activate the local pathway early when indicated.
 
-### Excessive Crystalloid Administration
+#### Excessive Crystalloid Administration
 
 Large volumes of crystalloid can contribute to dilution and physiological deterioration.
 
@@ -627,7 +649,7 @@ Large volumes of crystalloid can contribute to dilution and physiological deteri
 
 Follow the local haemorrhage protocol and move rapidly towards blood-component resuscitation and definitive haemorrhage control.
 
-### Treating Pelvic Stabilisation as Definitive Treatment
+#### Treating Pelvic Stabilisation as Definitive Treatment
 
 A pelvic binder can support early management but does not provide definitive control of all pelvic haemorrhage.
 
@@ -635,7 +657,7 @@ A pelvic binder can support early management but does not provide definitive con
 
 Use stabilisation while simultaneously planning definitive haemorrhage control.
 
-### Sending an Unstable Patient for Unnecessary Imaging
+#### Sending an Unstable Patient for Unnecessary Imaging
 
 Imaging can become a source of preventable delay.
 
@@ -643,7 +665,7 @@ Imaging can become a source of preventable delay.
 
 Ask whether the investigation will change immediate management.
 
-### Failing to Anticipate the Next Step
+#### Failing to Anticipate the Next Step
 
 A deteriorating patient may require theatre, interventional radiology, critical care, or transfer.
 
@@ -651,7 +673,17 @@ A deteriorating patient may require theatre, interventional radiology, critical 
 
 Mobilise the next level of care before the patient reaches physiological collapse.
 
-## Clinical Pearl
+---
+
+## Case-Based Discussion
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Key Takeaways
+
+### Clinical Pearl
 
 > **In traumatic haemorrhage, resuscitation buys time; definitive haemorrhage control saves the patient.**
 
@@ -666,6 +698,8 @@ The Trauma Team Leader should therefore continuously connect three questions:
 The strongest haemorrhage response is not the one that gives the most interventions.
 
 It is the one that recognises ongoing bleeding early, coordinates resuscitation effectively, prevents physiological deterioration, and moves the patient to definitive haemorrhage control without avoidable delay.
+
+---
 
 ## References
 

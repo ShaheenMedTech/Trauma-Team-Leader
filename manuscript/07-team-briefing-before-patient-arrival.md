@@ -7,7 +7,7 @@
 
 ---
 
-# 1. Clinical Scenario
+## Clinical Scenario
 
 A major trauma patient is being transported to the emergency department.
 
@@ -48,7 +48,7 @@ This is exactly the situation that a structured pre-arrival briefing is designed
 
 ---
 
-# 2. Learning Objectives
+## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
 
@@ -65,7 +65,9 @@ By the end of this chapter, the reader should be able to:
 
 ---
 
-# 3. Why the Pre-arrival Briefing Matters
+## Key Concepts
+
+### Why the Pre-arrival Briefing Matters
 
 The period immediately before patient arrival is one of the most valuable opportunities for the Trauma Team Leader to influence the quality of the resuscitation.
 
@@ -92,89 +94,7 @@ It allows the team to establish:
 
 A good briefing therefore creates a shared mental model before the first critical decision is required.
 
----
-
-# 4. The Trauma Team Leader's Objective
-
-The purpose of the briefing is not to give a long lecture.
-
-It is to prepare the team for the first minutes of resuscitation.
-
-The Trauma Team Leader should aim to establish five things:
-
-### 1. Situation
-
-What is happening?
-
-### 2. Threats
-
-What are we most worried about?
-
-### 3. Roles
-
-Who is responsible for each task?
-
-### 4. Plan
-
-What are we going to do initially?
-
-### 5. Contingencies
-
-What will we do if the patient is worse than expected?
-
-A useful mental model is:
-
-> **Situation → Threats → Roles → Plan → Contingencies**
-
----
-
-# 5. Information Available Before Arrival
-
-The quality of the briefing depends on the quality of the information received.
-
-The Trauma Team Leader should rapidly identify:
-
-## Mechanism
-
-- Road traffic collision
-- Motorcycle collision
-- Pedestrian injury
-- Fall from height
-- Crush injury
-- Penetrating trauma
-- Blast injury
-- Industrial injury
-- Sporting injury
-- Assault
-
-## Patient Factors
-
-- Age
-- Sex
-- Pregnancy status when relevant
-- Major comorbidities if known
-- Anticoagulant or antiplatelet therapy if known
-
-## Physiological Status
-
-Ask for the latest:
-
-- Heart rate
-- Blood pressure
-- Respiratory rate
-- Oxygen saturation
-- Glasgow Coma Scale
-- Temperature when relevant
-
-More importantly, ask:
-
-> **Are the observations improving, stable or deteriorating?**
-
-A single blood pressure reading is less informative than the trajectory.
-
----
-
-# 6. Mechanism Is a Predictor, Not a Diagnosis
+### Mechanism Is a Predictor, Not a Diagnosis
 
 The mechanism should influence preparation but should not determine the diagnosis.
 
@@ -199,9 +119,107 @@ Instead:
 
 > "The mechanism makes significant thoracic injury possible. We will assess and treat immediately according to our primary survey."
 
+### Sequence Matters
+
+The Trauma Team Leader should establish the likely sequence of priorities.
+
+A typical sequence may be:
+
+1. Receive handover.
+2. Confirm immediate threats.
+3. Perform the primary survey.
+4. Treat life-threatening problems immediately.
+5. Establish haemorrhage control and resuscitation.
+6. Reassess response.
+7. Decide whether further imaging is appropriate.
+8. Determine definitive destination.
+9. Continue reassessment.
+
+The exact sequence must remain dynamic.
+
+The patient may force the team to change the plan.
+
+### The Importance of Time
+
+The leader should identify time-critical interventions.
+
+Examples include:
+
+- Control of catastrophic external haemorrhage
+- Treatment of life-threatening airway obstruction
+- Treatment of tension pneumothorax
+- Control of major haemorrhage
+- Prevention of severe hypoxia
+- Prevention of severe hypothermia
+
+The team should understand that not every intervention can wait for a complete diagnosis.
+
+### Human Factors During Preparation
+
+The pre-arrival period can still contain human-factor hazards.
+
+Common problems include:
+
+- Assumptions
+- Poor role clarity
+- Information overload
+- Noise
+- Multiple simultaneous conversations
+- Confirmation bias
+- Failure to escalate
+- Equipment unfamiliarity
+
+The leader should simplify communication.
+
 ---
 
-# 7. Establish the Team Structure
+## Practical Approach
+
+### Information Available Before Arrival
+
+The quality of the briefing depends on the quality of the information received.
+
+The Trauma Team Leader should rapidly identify:
+
+#### Mechanism
+
+- Road traffic collision
+- Motorcycle collision
+- Pedestrian injury
+- Fall from height
+- Crush injury
+- Penetrating trauma
+- Blast injury
+- Industrial injury
+- Sporting injury
+- Assault
+
+#### Patient Factors
+
+- Age
+- Sex
+- Pregnancy status when relevant
+- Major comorbidities if known
+- Anticoagulant or antiplatelet therapy if known
+
+#### Physiological Status
+
+Ask for the latest:
+
+- Heart rate
+- Blood pressure
+- Respiratory rate
+- Oxygen saturation
+- Glasgow Coma Scale
+- Temperature when relevant
+
+More importantly, ask:
+
+> **Are the observations improving, stable or deteriorating?**
+
+A single blood pressure reading is less informative than the trajectory.
+
+### Establish the Team Structure
 
 Before arrival, every important role should have an identifiable person.
 
@@ -229,29 +247,7 @@ The principle does not:
 
 > **Every critical task should have a clearly identified owner.**
 
----
-
-# 8. Identify the Trauma Team Leader
-
-The team should know who is leading before the patient arrives.
-
-The leader should be explicitly identified.
-
-For example:
-
-> "I will be the Trauma Team Leader for this resuscitation."
-
-This simple statement prevents ambiguity.
-
-If another clinician is leading:
-
-> "Dr Smith will lead the resuscitation. I will manage the airway."
-
-Leadership should be visible and unambiguous.
-
----
-
-# 9. Role Allocation
+### Role Allocation
 
 Role allocation should occur before the patient arrives whenever possible.
 
@@ -271,9 +267,7 @@ A simple briefing may include:
 
 The team should not need to determine these roles while simultaneously treating a critically injured patient.
 
----
-
-# 10. The Airway Plan
+### The Airway Plan
 
 The airway clinician should know what information is available and what problems are anticipated.
 
@@ -306,9 +300,7 @@ If the answer is yes, the team should identify:
 
 The exact airway technique depends on the clinical situation, expertise and local protocol.
 
----
-
-# 11. Cervical Spine Considerations
+### Cervical Spine Considerations
 
 The team should not automatically assume that every trauma patient requires the same immobilisation strategy.
 
@@ -324,9 +316,7 @@ If cervical spine injury is suspected, the team should establish:
 
 The goal is coordinated spinal protection without allowing immobilisation concerns to distract from life-threatening problems.
 
----
-
-# 12. Breathing Plan
+### Breathing Plan
 
 The team should anticipate possible thoracic life threats.
 
@@ -346,9 +336,7 @@ The leader should establish:
 
 The team should know where the relevant equipment is located.
 
----
-
-# 13. Circulation and Haemorrhage Plan
+### Circulation and Haemorrhage Plan
 
 Major trauma should be approached with early recognition of haemorrhage.
 
@@ -376,9 +364,7 @@ The briefing should establish:
 - Tranexamic acid according to applicable protocol and timing
 - Massive haemorrhage pathway activation if indicated
 
----
-
-# 14. Blood Product Preparation
+### Blood Product Preparation
 
 If major haemorrhage is suspected, preparation should begin before the patient arrives.
 
@@ -402,9 +388,7 @@ and:
 
 The precise transfusion strategy should follow the institution's major haemorrhage protocol and current evidence.
 
----
-
-# 15. External Haemorrhage Preparation
+### External Haemorrhage Preparation
 
 External haemorrhage should be anticipated whenever the mechanism suggests it.
 
@@ -421,9 +405,7 @@ The principle is:
 
 > **Prepare the equipment before it is needed.**
 
----
-
-# 16. Disability and Neurological Plan
+### Disability and Neurological Plan
 
 If traumatic brain injury is suspected, the briefing should identify:
 
@@ -448,9 +430,7 @@ The team should remember that neurological deterioration may reflect:
 
 The primary survey remains the priority.
 
----
-
-# 17. Exposure and Environmental Control
+### Exposure and Environmental Control
 
 The patient may need complete exposure to identify injuries.
 
@@ -469,9 +449,7 @@ The team should remember:
 
 Hypothermia is particularly concerning in patients with major haemorrhage.
 
----
-
-# 18. Anticipate the Need for Imaging
+### Anticipate the Need for Imaging
 
 Imaging should be guided by the patient's physiology and clinical findings.
 
@@ -489,9 +467,7 @@ The correct question is:
 
 > **What information do we need, and is the patient physiologically stable enough to obtain it?**
 
----
-
-# 19. CT Planning
+### CT Planning
 
 If CT is likely to be required, preparation should consider:
 
@@ -508,9 +484,7 @@ If CT is likely to be required, preparation should consider:
 
 A patient who requires immediate life-saving intervention should not be delayed unnecessarily for imaging.
 
----
-
-# 20. Operating Theatre and Interventional Radiology
+### Operating Theatre and Interventional Radiology
 
 For patients with suspected major haemorrhage, the team should anticipate definitive haemorrhage control.
 
@@ -527,9 +501,7 @@ The Trauma Team Leader should ask:
 
 This question should be considered before the patient arrives.
 
----
-
-# 21. Medication Preparation
+### Medication Preparation
 
 Depending on the case, relevant medications may include:
 
@@ -547,13 +519,11 @@ The exact medications and doses depend on the patient, clinical circumstances, l
 
 The briefing should focus on preparation rather than premature treatment decisions.
 
----
-
-# 22. Equipment Check
+### Equipment Check
 
 A rapid equipment check should be performed before arrival.
 
-## Airway
+#### Airway
 
 - Suction
 - Oxygen
@@ -564,14 +534,14 @@ A rapid equipment check should be performed before arrival.
 - Difficult-airway equipment
 - Capnography
 
-## Breathing
+#### Breathing
 
 - Chest decompression equipment
 - Chest drain equipment
 - Occlusive dressings
 - Ventilation equipment
 
-## Circulation
+#### Circulation
 
 - Intravenous cannulas
 - Intraosseous access equipment
@@ -581,7 +551,7 @@ A rapid equipment check should be performed before arrival.
 - Blood warmer
 - Haemorrhage control equipment
 
-## Monitoring
+#### Monitoring
 
 - ECG
 - Blood pressure
@@ -589,9 +559,7 @@ A rapid equipment check should be performed before arrival.
 - Temperature
 - Capnography where appropriate
 
----
-
-# 23. Establish the Resuscitation Room Environment
+### Establish the Resuscitation Room Environment
 
 The room should be prepared for the anticipated level of care.
 
@@ -612,9 +580,7 @@ A useful principle is:
 
 > **If an item is likely to be needed in the first five minutes, it should be immediately accessible.**
 
----
-
-# 24. The Scribe
+### The Scribe
 
 The scribe has a critical role.
 
@@ -636,9 +602,558 @@ The scribe should not be expected to remember events retrospectively.
 
 The record should be contemporaneous whenever possible.
 
+### Anticipate Deterioration
+
+A strong briefing includes contingency planning.
+
+The leader should ask:
+
+> "What are we most worried about?"
+
+and:
+
+> "What will we do if the patient arrives worse than expected?"
+
+Examples:
+
+#### If the patient becomes profoundly hypotensive
+
+Consider:
+
+- Immediate haemorrhage control
+- Blood products
+- Major haemorrhage protocol
+- Identification of bleeding source
+- Surgical or interventional haemorrhage control
+
+#### If the patient becomes hypoxic
+
+Consider:
+
+- Airway obstruction
+- Pneumothorax
+- Haemothorax
+- Pulmonary injury
+- Equipment failure
+
+#### If the patient deteriorates neurologically
+
+Consider:
+
+- Hypoxia
+- Hypotension
+- Intracranial injury
+- Seizure
+- Hypoglycaemia
+- Other reversible causes
+
+### Anticipating Special Circumstances
+
+The briefing should change according to the patient.
+
+#### Paediatric trauma
+
+Consider:
+
+- Weight
+- Equipment sizes
+- Drug dosing
+- Vascular access
+- Temperature control
+- Specialist paediatric support
+
+#### Pregnancy
+
+Consider:
+
+- Gestational age
+- Maternal resuscitation priorities
+- Obstetric involvement
+- Fetal assessment when appropriate
+- Positioning considerations
+- Rh status and haemorrhage management according to local protocols
+
+#### Burns
+
+Consider:
+
+- Airway oedema
+- Inhalational injury
+- Burn size
+- Temperature control
+- Fluid strategy
+- Specialist burns referral
+
+#### Penetrating trauma
+
+Consider:
+
+- Immediate haemorrhage control
+- Chest injury
+- Abdominal injury
+- Vascular injury
+- Need for urgent operative management
+
+### Contingency Planning
+
+A useful structure is:
+
+#### Plan A
+
+What we expect to do.
+
+#### Plan B
+
+What we will do if Plan A fails.
+
+#### Escalation
+
+Who will be called if additional expertise is required?
+
+#### Destination
+
+Where will definitive care occur?
+
+This structure can be applied to:
+
+- Airway
+- Haemorrhage
+- Imaging
+- Operative management
+- Transfer
+
+### Example: Difficult Airway
+
+#### Plan A
+
+Prepare for standard advanced airway management.
+
+#### Plan B
+
+Use an alternative airway strategy according to the difficult-airway plan.
+
+#### Escalation
+
+Call an experienced airway clinician early.
+
+#### Rescue
+
+Follow the applicable difficult-airway algorithm if oxygenation or ventilation cannot be maintained.
+
+The team should know the plan before the first attempt.
+
+### Example: Major Haemorrhage
+
+#### Plan A
+
+Immediate haemorrhage control and blood-product resuscitation.
+
+#### Plan B
+
+Escalate to definitive operative or interventional haemorrhage control.
+
+#### Escalation
+
+Activate relevant surgical, anaesthetic, interventional and transfusion support.
+
+#### Destination
+
+Proceed directly toward definitive haemorrhage control when clinically indicated.
+
+### Preparation of the Resuscitation Room
+
+The physical environment influences performance.
+
+The leader should ensure:
+
+- Clear access to the patient
+- Equipment arranged logically
+- Monitoring visible
+- Suction functioning
+- Oxygen available
+- Procedures can be performed without obstruction
+- Blood products can reach the bedside rapidly
+- Appropriate imaging equipment is accessible
+
+A cluttered room can become a clinical hazard.
+
+### Pre-arrival Checklist
+
+A concise checklist may include:
+
+#### Patient
+
+- Mechanism known?
+- Age known?
+- Major injuries suspected?
+- Physiological status?
+- Trend?
+
+#### Leadership
+
+- Team Leader identified?
+- Airway clinician identified?
+- Primary survey clinician identified?
+- Nursing roles assigned?
+- Scribe assigned?
+
+#### Airway
+
+- Suction?
+- Oxygen?
+- Airway equipment?
+- Difficult-airway equipment?
+- Capnography?
+
+#### Breathing
+
+- Chest decompression equipment?
+- Chest drain equipment?
+- Ventilation equipment?
+
+#### Circulation
+
+- IV/IO equipment?
+- Blood sampling?
+- Haemorrhage-control equipment?
+- Blood products?
+- Major haemorrhage pathway?
+
+#### Monitoring
+
+- ECG?
+- Blood pressure?
+- SpO₂?
+- Temperature?
+- Capnography?
+
+#### Imaging
+
+- Ultrasound?
+- X-ray?
+- CT pathway?
+
+#### Destination
+
+- Theatre?
+- Interventional radiology?
+- ICU?
+- Transfer?
+
+#### Contingency
+
+- What are we most worried about?
+- What if the patient deteriorates?
+
+### A Practical Pre-arrival Briefing Template
+
+The Trauma Team Leader can use the following structure:
+
+#### Situation
+
+> "We are receiving a [age]-year-old [sex] following [mechanism]."
+
+#### Current physiology
+
+> "Current observations are [key findings], with a trend of [improving/stable/deteriorating]."
+
+#### Major concerns
+
+> "Our main concerns are [airway/respiratory/haemorrhage/neurological/other]."
+
+#### Roles
+
+> "I will lead. Airway is [name]. Primary survey is [name]. Nursing roles are [names]. Scribe is [name]."
+
+#### Preparation
+
+> "Please prepare [critical equipment/blood/imaging]."
+
+#### Initial plan
+
+> "We will perform a structured primary survey and treat life-threatening problems immediately."
+
+#### Contingency
+
+> "If the patient remains unstable, we will [escalation plan]."
+
+#### Destination
+
+> "If definitive intervention is required, our anticipated destination is [theatre/IR/other]."
+
+#### Safety check
+
+> "Does anyone have any concerns before the patient arrives?"
+
+### When the Briefing Should Change
+
+The briefing is not a one-time event.
+
+If new information arrives, the leader should update the team.
+
+For example:
+
+Initial information:
+
+> "Hypotensive after road traffic collision."
+
+New information:
+
+> "Pre-hospital team reports ongoing external arterial bleeding from the lower limb."
+
+The leader should immediately update the plan:
+
+> "New information: significant external limb haemorrhage. Please have tourniquet and haemostatic dressing ready. We will prioritise haemorrhage control immediately on arrival."
+
+### Re-briefing After Arrival
+
+After the initial primary survey, the leader may need to briefly re-orientate the team.
+
+For example:
+
+> "We have controlled the external haemorrhage. The patient remains hypotensive. Chest examination is concerning for a left-sided injury. We need immediate chest intervention and continued blood-product resuscitation."
+
+This maintains the shared mental model.
+
+### The First Minute After Arrival
+
+The pre-arrival briefing should prepare the team for the transition from planning to action.
+
+On arrival:
+
+1. Receive structured handover.
+2. Confirm patient identity where possible.
+3. Connect monitoring.
+4. Begin the primary survey.
+5. Treat life-threatening findings immediately.
+6. Communicate significant findings aloud.
+7. Reassess after interventions.
+8. Update the plan.
+
+The briefing ends when the patient arrives.
+
+Leadership does not.
+
+### Trauma Team Leader Pre-arrival Checklist
+
+#### BEFORE THE PATIENT ARRIVES
+
+##### Patient
+
+- [ ] Mechanism known
+- [ ] Age/sex known
+- [ ] Major injuries suspected
+- [ ] Latest observations obtained
+- [ ] Physiological trend understood
+
+##### Leadership
+
+- [ ] Trauma Team Leader identified
+- [ ] Airway clinician identified
+- [ ] Primary survey clinician identified
+- [ ] Nursing roles allocated
+- [ ] Scribe identified
+- [ ] Specialist teams alerted if required
+
+##### Airway
+
+- [ ] Oxygen
+- [ ] Suction
+- [ ] Airway equipment
+- [ ] Difficult-airway equipment
+- [ ] Capnography
+
+##### Breathing
+
+- [ ] Chest decompression equipment
+- [ ] Chest drain equipment
+- [ ] Ventilation equipment
+
+##### Circulation
+
+- [ ] IV equipment
+- [ ] IO equipment
+- [ ] Blood sampling
+- [ ] Haemorrhage-control equipment
+- [ ] Blood products if indicated
+- [ ] Major haemorrhage protocol considered
+
+##### Monitoring
+
+- [ ] ECG
+- [ ] Blood pressure
+- [ ] SpO₂
+- [ ] Temperature
+- [ ] Capnography where appropriate
+
+##### Imaging
+
+- [ ] Ultrasound
+- [ ] X-ray if required
+- [ ] CT pathway considered
+
+##### Environment
+
+- [ ] Resuscitation room prepared
+- [ ] Adequate lighting
+- [ ] Warming equipment
+- [ ] Clear access to patient
+
+##### Plan
+
+- [ ] Initial priorities identified
+- [ ] Major threats anticipated
+- [ ] Contingency plan discussed
+- [ ] Definitive destination considered
+- [ ] Team invited to raise concerns
+
 ---
 
-# 25. Communication With the Pre-hospital Team
+## Role of the Trauma Team Leader
+
+### The Trauma Team Leader's Objective
+
+The purpose of the briefing is not to give a long lecture.
+
+It is to prepare the team for the first minutes of resuscitation.
+
+The Trauma Team Leader should aim to establish five things:
+
+#### 1. Situation
+
+What is happening?
+
+#### 2. Threats
+
+What are we most worried about?
+
+#### 3. Roles
+
+Who is responsible for each task?
+
+#### 4. Plan
+
+What are we going to do initially?
+
+#### 5. Contingencies
+
+What will we do if the patient is worse than expected?
+
+A useful mental model is:
+
+> **Situation → Threats → Roles → Plan → Contingencies**
+
+### Identify the Trauma Team Leader
+
+The team should know who is leading before the patient arrives.
+
+The leader should be explicitly identified.
+
+For example:
+
+> "I will be the Trauma Team Leader for this resuscitation."
+
+This simple statement prevents ambiguity.
+
+If another clinician is leading:
+
+> "Dr Smith will lead the resuscitation. I will manage the airway."
+
+Leadership should be visible and unambiguous.
+
+### The Trauma Team Leader Should Think Ahead
+
+The leader should be approximately one step ahead of the team.
+
+While the team is preparing the patient for arrival, the leader should already be considering:
+
+> "What will we do if the first intervention does not work?"
+
+For example:
+
+- What if the airway cannot be secured?
+- What if the patient remains hypotensive?
+- What if there is no peripheral IV access?
+- What if ultrasound is positive?
+- What if the patient deteriorates during CT?
+- What if the operating theatre is unavailable?
+
+This is anticipatory leadership.
+
+### The Leader Should Not Perform Every Task
+
+One of the most important principles of trauma leadership is delegation.
+
+The leader should not:
+
+- Prepare every piece of equipment
+- Perform every procedure
+- Write every instruction
+- Obtain every piece of information
+
+Instead:
+
+> **The leader coordinates the system.**
+
+The leader should preserve cognitive capacity for:
+
+- Prioritisation
+- Reassessment
+- Decision-making
+- Anticipation
+- Communication
+
+### Cognitive Bandwidth
+
+The leader's attention is a limited resource.
+
+If the leader becomes deeply involved in a technical procedure, situational awareness may deteriorate.
+
+This does not mean that the leader can never perform a procedure.
+
+It means that the leader should recognise when doing so compromises leadership.
+
+A useful question is:
+
+> "Can someone else safely perform this task?"
+
+If yes, delegate.
+
+### Briefing the Team About Leadership Behaviour
+
+The leader can establish expectations before arrival:
+
+> "I will coordinate the resuscitation. Please tell me immediately about significant changes."
+
+> "I may ask for confirmation of important instructions."
+
+> "If you think we are missing something, speak up."
+
+These statements establish a team culture of active communication.
+
+### The Trauma Team Leader's Cognitive Model
+
+Before arrival, the leader should be thinking in three parallel domains:
+
+#### What do I know?
+
+Facts from the pre-hospital team.
+
+#### What do I expect?
+
+Likely injuries based on mechanism and physiology.
+
+#### What must I not miss?
+
+Life-threatening diagnoses that require immediate assessment and treatment.
+
+This prevents the leader from confusing expectation with diagnosis.
+
+---
+
+## Team Communication
+
+### Communication With the Pre-hospital Team
 
 The Trauma Team Leader should identify who will receive the handover.
 
@@ -663,56 +1178,7 @@ The leader should ensure that the handover includes:
 
 The exact handover framework may vary by system.
 
----
-
-# 26. Anticipate Deterioration
-
-A strong briefing includes contingency planning.
-
-The leader should ask:
-
-> "What are we most worried about?"
-
-and:
-
-> "What will we do if the patient arrives worse than expected?"
-
-Examples:
-
-### If the patient becomes profoundly hypotensive
-
-Consider:
-
-- Immediate haemorrhage control
-- Blood products
-- Major haemorrhage protocol
-- Identification of bleeding source
-- Surgical or interventional haemorrhage control
-
-### If the patient becomes hypoxic
-
-Consider:
-
-- Airway obstruction
-- Pneumothorax
-- Haemothorax
-- Pulmonary injury
-- Equipment failure
-
-### If the patient deteriorates neurologically
-
-Consider:
-
-- Hypoxia
-- Hypotension
-- Intracranial injury
-- Seizure
-- Hypoglycaemia
-- Other reversible causes
-
----
-
-# 27. The Shared Mental Model
+### The Shared Mental Model
 
 One of the most important outcomes of the briefing is the creation of a shared mental model.
 
@@ -740,31 +1206,7 @@ All may be reasonable.
 
 But the team must agree on the sequence.
 
----
-
-# 28. Sequence Matters
-
-The Trauma Team Leader should establish the likely sequence of priorities.
-
-A typical sequence may be:
-
-1. Receive handover.
-2. Confirm immediate threats.
-3. Perform the primary survey.
-4. Treat life-threatening problems immediately.
-5. Establish haemorrhage control and resuscitation.
-6. Reassess response.
-7. Decide whether further imaging is appropriate.
-8. Determine definitive destination.
-9. Continue reassessment.
-
-The exact sequence must remain dynamic.
-
-The patient may force the team to change the plan.
-
----
-
-# 29. The Briefing Should Not Become a Rigid Script
+### The Briefing Should Not Become a Rigid Script
 
 A briefing is a framework, not a ritual.
 
@@ -776,9 +1218,7 @@ Priorities are:
 
 A short briefing that establishes the essential plan is better than a detailed briefing that delays preparation.
 
----
-
-# 30. The 60-Second Briefing
+### The 60-Second Briefing
 
 For many trauma activations, a concise briefing may be enough.
 
@@ -796,17 +1236,13 @@ Example:
 
 This briefing is short, structured and actionable.
 
----
-
-# 31. The 30-Second Version
+### The 30-Second Version
 
 When time is extremely limited:
 
 > "High-speed MVC, hypotensive, reduced GCS, suspected major haemorrhage. I am leading. Airway: Dr Ahmed. Primary survey: Dr Sara. Nursing team: access, bloods and haemorrhage preparation. Have airway, chest and haemorrhage equipment ready. We will treat immediate threats on arrival and reassess continuously. Any immediate concerns?"
 
----
-
-# 32. Closed-Loop Communication Before Arrival
+### Closed-Loop Communication Before Arrival
 
 Important instructions should be acknowledged.
 
@@ -826,9 +1262,7 @@ Leader:
 
 This confirms that the instruction was heard and completed.
 
----
-
-# 33. Speaking Up
+### Speaking Up
 
 Every member of the trauma team should be able to raise a concern.
 
@@ -848,9 +1282,7 @@ This is particularly important when:
 
 The leader should create an environment in which speaking up is expected rather than discouraged.
 
----
-
-# 34. Psychological Safety
+### Psychological Safety
 
 A high-performing trauma team should allow members to communicate concerns without fear of humiliation or retaliation.
 
@@ -862,9 +1294,7 @@ This is not a sign of weak leadership.
 
 It is a component of safe leadership.
 
----
-
-# 35. Briefing the Team About Expected Problems
+### Briefing the Team About Expected Problems
 
 The leader should identify the most likely threats without anchoring the team to a single diagnosis.
 
@@ -876,7 +1306,99 @@ This creates vigilance without premature closure.
 
 ---
 
-# 36. Avoiding Anchoring
+## Common Pitfalls
+
+### Pitfall 1 — No identified leader
+
+Everyone assumes someone else is leading.
+
+#### Correction
+
+Explicitly identify the leader.
+
+---
+
+### Pitfall 2 — Roles are unclear
+
+Multiple clinicians attempt the same task while another critical task is neglected.
+
+#### Correction
+
+Assign clear roles before arrival.
+
+---
+
+### Pitfall 3 — Overly long briefing
+
+The team spends several minutes discussing unlikely possibilities.
+
+#### Correction
+
+Focus on information that changes immediate preparation or management.
+
+---
+
+### Pitfall 4 — Anchoring on the pre-hospital diagnosis
+
+The team assumes the suspected injury is the confirmed diagnosis.
+
+#### Correction
+
+Use pre-arrival information to anticipate threats, not to replace assessment.
+
+---
+
+### Pitfall 5 — No contingency plan
+
+The team knows what to do if everything goes normally but not if the patient deteriorates.
+
+#### Correction
+
+Ask:
+
+> "What will we do if the patient is worse than expected?"
+
+---
+
+### Pitfall 6 — Equipment is assumed to be available
+
+A critical device is discovered to be missing or non-functional.
+
+#### Correction
+
+Check essential equipment before arrival.
+
+---
+
+### Pitfall 7 — Poor communication
+
+Several clinicians talk simultaneously during handover.
+
+#### Correction
+
+Nominate one person to receive the handover while the team listens.
+
+---
+
+### Pitfall 8 — Leader becomes task-focused
+
+The leader becomes occupied with a procedure and loses situational awareness.
+
+#### Correction
+
+Delegate whenever appropriate.
+
+---
+
+### Pitfall 9 — Failure to speak up
+
+Team members notice a problem but remain silent.
+
+#### Correction
+
+Explicitly invite concerns.
+
+### Avoiding Anchoring
 
 Pre-arrival information is often incomplete.
 
@@ -894,503 +1416,9 @@ This maintains diagnostic breadth.
 
 ---
 
-# 37. Anticipating Special Circumstances
+## Case-Based Discussion
 
-The briefing should change according to the patient.
-
-## Paediatric trauma
-
-Consider:
-
-- Weight
-- Equipment sizes
-- Drug dosing
-- Vascular access
-- Temperature control
-- Specialist paediatric support
-
-## Pregnancy
-
-Consider:
-
-- Gestational age
-- Maternal resuscitation priorities
-- Obstetric involvement
-- Fetal assessment when appropriate
-- Positioning considerations
-- Rh status and haemorrhage management according to local protocols
-
-## Burns
-
-Consider:
-
-- Airway oedema
-- Inhalational injury
-- Burn size
-- Temperature control
-- Fluid strategy
-- Specialist burns referral
-
-## Penetrating trauma
-
-Consider:
-
-- Immediate haemorrhage control
-- Chest injury
-- Abdominal injury
-- Vascular injury
-- Need for urgent operative management
-
----
-
-# 38. The Trauma Team Leader Should Think Ahead
-
-The leader should be approximately one step ahead of the team.
-
-While the team is preparing the patient for arrival, the leader should already be considering:
-
-> "What will we do if the first intervention does not work?"
-
-For example:
-
-- What if the airway cannot be secured?
-- What if the patient remains hypotensive?
-- What if there is no peripheral IV access?
-- What if ultrasound is positive?
-- What if the patient deteriorates during CT?
-- What if the operating theatre is unavailable?
-
-This is anticipatory leadership.
-
----
-
-# 39. Contingency Planning
-
-A useful structure is:
-
-### Plan A
-
-What we expect to do.
-
-### Plan B
-
-What we will do if Plan A fails.
-
-### Escalation
-
-Who will be called if additional expertise is required?
-
-### Destination
-
-Where will definitive care occur?
-
-This structure can be applied to:
-
-- Airway
-- Haemorrhage
-- Imaging
-- Operative management
-- Transfer
-
----
-
-# 40. Example: Difficult Airway
-
-### Plan A
-
-Prepare for standard advanced airway management.
-
-### Plan B
-
-Use an alternative airway strategy according to the difficult-airway plan.
-
-### Escalation
-
-Call an experienced airway clinician early.
-
-### Rescue
-
-Follow the applicable difficult-airway algorithm if oxygenation or ventilation cannot be maintained.
-
-The team should know the plan before the first attempt.
-
----
-
-# 41. Example: Major Haemorrhage
-
-### Plan A
-
-Immediate haemorrhage control and blood-product resuscitation.
-
-### Plan B
-
-Escalate to definitive operative or interventional haemorrhage control.
-
-### Escalation
-
-Activate relevant surgical, anaesthetic, interventional and transfusion support.
-
-### Destination
-
-Proceed directly toward definitive haemorrhage control when clinically indicated.
-
----
-
-# 42. The Importance of Time
-
-The leader should identify time-critical interventions.
-
-Examples include:
-
-- Control of catastrophic external haemorrhage
-- Treatment of life-threatening airway obstruction
-- Treatment of tension pneumothorax
-- Control of major haemorrhage
-- Prevention of severe hypoxia
-- Prevention of severe hypothermia
-
-The team should understand that not every intervention can wait for a complete diagnosis.
-
----
-
-# 43. Preparation of the Resuscitation Room
-
-The physical environment influences performance.
-
-The leader should ensure:
-
-- Clear access to the patient
-- Equipment arranged logically
-- Monitoring visible
-- Suction functioning
-- Oxygen available
-- Procedures can be performed without obstruction
-- Blood products can reach the bedside rapidly
-- Appropriate imaging equipment is accessible
-
-A cluttered room can become a clinical hazard.
-
----
-
-# 44. Human Factors During Preparation
-
-The pre-arrival period can still contain human-factor hazards.
-
-Common problems include:
-
-- Assumptions
-- Poor role clarity
-- Information overload
-- Noise
-- Multiple simultaneous conversations
-- Confirmation bias
-- Failure to escalate
-- Equipment unfamiliarity
-
-The leader should simplify communication.
-
----
-
-# 45. The Leader Should Not Perform Every Task
-
-One of the most important principles of trauma leadership is delegation.
-
-The leader should not:
-
-- Prepare every piece of equipment
-- Perform every procedure
-- Write every instruction
-- Obtain every piece of information
-
-Instead:
-
-> **The leader coordinates the system.**
-
-The leader should preserve cognitive capacity for:
-
-- Prioritisation
-- Reassessment
-- Decision-making
-- Anticipation
-- Communication
-
----
-
-# 46. Cognitive Bandwidth
-
-The leader's attention is a limited resource.
-
-If the leader becomes deeply involved in a technical procedure, situational awareness may deteriorate.
-
-This does not mean that the leader can never perform a procedure.
-
-It means that the leader should recognise when doing so compromises leadership.
-
-A useful question is:
-
-> "Can someone else safely perform this task?"
-
-If yes, delegate.
-
----
-
-# 47. Briefing the Team About Leadership Behaviour
-
-The leader can establish expectations before arrival:
-
-> "I will coordinate the resuscitation. Please tell me immediately about significant changes."
-
-> "I may ask for confirmation of important instructions."
-
-> "If you think we are missing something, speak up."
-
-These statements establish a team culture of active communication.
-
----
-
-# 48. Pre-arrival Checklist
-
-A concise checklist may include:
-
-### Patient
-
-- Mechanism known?
-- Age known?
-- Major injuries suspected?
-- Physiological status?
-- Trend?
-
-### Leadership
-
-- Team Leader identified?
-- Airway clinician identified?
-- Primary survey clinician identified?
-- Nursing roles assigned?
-- Scribe assigned?
-
-### Airway
-
-- Suction?
-- Oxygen?
-- Airway equipment?
-- Difficult-airway equipment?
-- Capnography?
-
-### Breathing
-
-- Chest decompression equipment?
-- Chest drain equipment?
-- Ventilation equipment?
-
-### Circulation
-
-- IV/IO equipment?
-- Blood sampling?
-- Haemorrhage-control equipment?
-- Blood products?
-- Major haemorrhage pathway?
-
-### Monitoring
-
-- ECG?
-- Blood pressure?
-- SpO₂?
-- Temperature?
-- Capnography?
-
-### Imaging
-
-- Ultrasound?
-- X-ray?
-- CT pathway?
-
-### Destination
-
-- Theatre?
-- Interventional radiology?
-- ICU?
-- Transfer?
-
-### Contingency
-
-- What are we most worried about?
-- What if the patient deteriorates?
-
----
-
-# 49. A Practical Pre-arrival Briefing Template
-
-The Trauma Team Leader can use the following structure:
-
-## Situation
-
-> "We are receiving a [age]-year-old [sex] following [mechanism]."
-
-## Current physiology
-
-> "Current observations are [key findings], with a trend of [improving/stable/deteriorating]."
-
-## Major concerns
-
-> "Our main concerns are [airway/respiratory/haemorrhage/neurological/other]."
-
-## Roles
-
-> "I will lead. Airway is [name]. Primary survey is [name]. Nursing roles are [names]. Scribe is [name]."
-
-## Preparation
-
-> "Please prepare [critical equipment/blood/imaging]."
-
-## Initial plan
-
-> "We will perform a structured primary survey and treat life-threatening problems immediately."
-
-## Contingency
-
-> "If the patient remains unstable, we will [escalation plan]."
-
-## Destination
-
-> "If definitive intervention is required, our anticipated destination is [theatre/IR/other]."
-
-## Safety check
-
-> "Does anyone have any concerns before the patient arrives?"
-
----
-
-# 50. When the Briefing Should Change
-
-The briefing is not a one-time event.
-
-If new information arrives, the leader should update the team.
-
-For example:
-
-Initial information:
-
-> "Hypotensive after road traffic collision."
-
-New information:
-
-> "Pre-hospital team reports ongoing external arterial bleeding from the lower limb."
-
-The leader should immediately update the plan:
-
-> "New information: significant external limb haemorrhage. Please have tourniquet and haemostatic dressing ready. We will prioritise haemorrhage control immediately on arrival."
-
----
-
-# 51. Re-briefing After Arrival
-
-After the initial primary survey, the leader may need to briefly re-orientate the team.
-
-For example:
-
-> "We have controlled the external haemorrhage. The patient remains hypotensive. Chest examination is concerning for a left-sided injury. We need immediate chest intervention and continued blood-product resuscitation."
-
-This maintains the shared mental model.
-
----
-
-# 52. Common Pitfalls
-
-## Pitfall 1 — No identified leader
-
-Everyone assumes someone else is leading.
-
-### Correction
-
-Explicitly identify the leader.
-
----
-
-## Pitfall 2 — Roles are unclear
-
-Multiple clinicians attempt the same task while another critical task is neglected.
-
-### Correction
-
-Assign clear roles before arrival.
-
----
-
-## Pitfall 3 — Overly long briefing
-
-The team spends several minutes discussing unlikely possibilities.
-
-### Correction
-
-Focus on information that changes immediate preparation or management.
-
----
-
-## Pitfall 4 — Anchoring on the pre-hospital diagnosis
-
-The team assumes the suspected injury is the confirmed diagnosis.
-
-### Correction
-
-Use pre-arrival information to anticipate threats, not to replace assessment.
-
----
-
-## Pitfall 5 — No contingency plan
-
-The team knows what to do if everything goes normally but not if the patient deteriorates.
-
-### Correction
-
-Ask:
-
-> "What will we do if the patient is worse than expected?"
-
----
-
-## Pitfall 6 — Equipment is assumed to be available
-
-A critical device is discovered to be missing or non-functional.
-
-### Correction
-
-Check essential equipment before arrival.
-
----
-
-## Pitfall 7 — Poor communication
-
-Several clinicians talk simultaneously during handover.
-
-### Correction
-
-Nominate one person to receive the handover while the team listens.
-
----
-
-## Pitfall 8 — Leader becomes task-focused
-
-The leader becomes occupied with a procedure and loses situational awareness.
-
-### Correction
-
-Delegate whenever appropriate.
-
----
-
-## Pitfall 9 — Failure to speak up
-
-Team members notice a problem but remain silent.
-
-### Correction
-
-Explicitly invite concerns.
-
----
-
-# 53. Case-Based Discussion
-
-## Case
+### Case
 
 A 42-year-old patient is five minutes away after a motorcycle collision.
 
@@ -1408,11 +1436,11 @@ The patient has received initial haemorrhage-control measures.
 
 ---
 
-## Question 1
+### Question 1
 
 What should the Trauma Team Leader do first?
 
-### Answer
+#### Answer
 
 Establish the team structure and identify the immediate priorities.
 
@@ -1426,11 +1454,11 @@ The briefing should recognise:
 
 ---
 
-## Question 2
+### Question 2
 
 What equipment should be prepared?
 
-### Answer
+#### Answer
 
 At minimum:
 
@@ -1449,11 +1477,11 @@ At minimum:
 
 ---
 
-## Question 3
+### Question 3
 
 Should CT be the immediate destination?
 
-### Answer
+#### Answer
 
 Not automatically.
 
@@ -1463,9 +1491,7 @@ The team should first identify and treat immediate life threats and determine wh
 
 If definitive haemorrhage control is required, the appropriate destination may be the operating theatre, interventional radiology or another definitive treatment pathway depending on the source of bleeding and local resources.
 
----
-
-# 54. Case-Based Leadership Analysis
+### Case-Based Leadership Analysis
 
 The important issue is not simply what injuries the patient has.
 
@@ -1487,58 +1513,7 @@ The leader should continuously update the team's mental model.
 
 ---
 
-# 55. The First Minute After Arrival
-
-The pre-arrival briefing should prepare the team for the transition from planning to action.
-
-On arrival:
-
-1. Receive structured handover.
-2. Confirm patient identity where possible.
-3. Connect monitoring.
-4. Begin the primary survey.
-5. Treat life-threatening findings immediately.
-6. Communicate significant findings aloud.
-7. Reassess after interventions.
-8. Update the plan.
-
-The briefing ends when the patient arrives.
-
-Leadership does not.
-
----
-
-# 56. The Trauma Team Leader's Cognitive Model
-
-Before arrival, the leader should be thinking in three parallel domains:
-
-### What do I know?
-
-Facts from the pre-hospital team.
-
-### What do I expect?
-
-Likely injuries based on mechanism and physiology.
-
-### What must I not miss?
-
-Life-threatening diagnoses that require immediate assessment and treatment.
-
-This prevents the leader from confusing expectation with diagnosis.
-
----
-
-# 57. The Golden Rule of the Pre-arrival Briefing
-
-The purpose of the briefing is not to predict the exact injuries.
-
-It is to make the team ready for the important possibilities.
-
-> **Prepare for what you expect, but remain ready for what you did not expect.**
-
----
-
-# 58. Key Takeaways
+## Key Takeaways
 
 1. Trauma resuscitation begins before the patient arrives.
 2. The Trauma Team Leader should conduct a concise pre-arrival briefing.
@@ -1557,84 +1532,25 @@ It is to make the team ready for the important possibilities.
 15. The briefing should be concise, structured and clinically useful.
 16. The plan must remain dynamic once the patient arrives.
 
----
+### The Golden Rule of the Pre-arrival Briefing
 
-# 59. Trauma Team Leader Pre-arrival Checklist
+The purpose of the briefing is not to predict the exact injuries.
 
-## BEFORE THE PATIENT ARRIVES
+It is to make the team ready for the important possibilities.
 
-### Patient
+> **Prepare for what you expect, but remain ready for what you did not expect.**
 
-- [ ] Mechanism known
-- [ ] Age/sex known
-- [ ] Major injuries suspected
-- [ ] Latest observations obtained
-- [ ] Physiological trend understood
+### Final Principle
 
-### Leadership
+> **Before the patient arrives, the Trauma Team Leader should already know the team, the threats, the plan and the next decision.**
 
-- [ ] Trauma Team Leader identified
-- [ ] Airway clinician identified
-- [ ] Primary survey clinician identified
-- [ ] Nursing roles allocated
-- [ ] Scribe identified
-- [ ] Specialist teams alerted if required
+The best trauma teams do not wait for chaos to reveal their structure.
 
-### Airway
-
-- [ ] Oxygen
-- [ ] Suction
-- [ ] Airway equipment
-- [ ] Difficult-airway equipment
-- [ ] Capnography
-
-### Breathing
-
-- [ ] Chest decompression equipment
-- [ ] Chest drain equipment
-- [ ] Ventilation equipment
-
-### Circulation
-
-- [ ] IV equipment
-- [ ] IO equipment
-- [ ] Blood sampling
-- [ ] Haemorrhage-control equipment
-- [ ] Blood products if indicated
-- [ ] Major haemorrhage protocol considered
-
-### Monitoring
-
-- [ ] ECG
-- [ ] Blood pressure
-- [ ] SpO₂
-- [ ] Temperature
-- [ ] Capnography where appropriate
-
-### Imaging
-
-- [ ] Ultrasound
-- [ ] X-ray if required
-- [ ] CT pathway considered
-
-### Environment
-
-- [ ] Resuscitation room prepared
-- [ ] Adequate lighting
-- [ ] Warming equipment
-- [ ] Clear access to patient
-
-### Plan
-
-- [ ] Initial priorities identified
-- [ ] Major threats anticipated
-- [ ] Contingency plan discussed
-- [ ] Definitive destination considered
-- [ ] Team invited to raise concerns
+They create structure before the chaos begins.
 
 ---
 
-# 60. References
+## References
 
 The recommendations in this chapter should be interpreted alongside current local trauma protocols and contemporary major-trauma guidance. Local protocols should always take precedence where they differ from general guidance.
 
@@ -1657,13 +1573,3 @@ The recommendations in this chapter should be interpreted alongside current loca
 9. Edmondson A. Psychological safety and learning behavior in work teams. *Adm Sci Q*. 1999;44(2):350–383. doi:10.2307/2666999
 
 10. Agency for Healthcare Research and Quality. *TeamSTEPPS 3.0: Team Strategies and Tools to Enhance Performance and Patient Safety*. Rockville, MD: AHRQ; 2023. Available from: https://www.ahrq.gov/teamstepps-program/
-
----
-
-# Final Principle
-
-> **Before the patient arrives, the Trauma Team Leader should already know the team, the threats, the plan and the next decision.**
-
-The best trauma teams do not wait for chaos to reveal their structure.
-
-They create structure before the chaos begins.

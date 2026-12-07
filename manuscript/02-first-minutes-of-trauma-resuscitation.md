@@ -1,5 +1,7 @@
 # Chapter 2 — The First Minutes of Trauma Resuscitation
 
+---
+
 ## Clinical Scenario
 
 A 27-year-old man is brought to the resuscitation room following a high-speed motor vehicle collision.
@@ -18,6 +20,8 @@ The first minutes therefore require more than simply beginning the primary surve
 
 They require the team leader to establish priorities, allocate tasks, identify immediately reversible threats, anticipate deterioration, and begin planning definitive management.
 
+---
+
 ## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
@@ -30,6 +34,8 @@ By the end of this chapter, the reader should be able to:
 6. Anticipate deterioration and prepare the resources required to manage it.
 7. Recognise when resuscitation must transition towards definitive treatment.
 8. Avoid common errors that create preventable delay during the first minutes of trauma resuscitation.
+
+---
 
 ## Key Concepts
 
@@ -94,6 +100,7 @@ This may include preparing equipment, activating specialist support, arranging b
 
 Anticipation is particularly important when the patient's current physiology suggests a trajectory towards deterioration.
 
+---
 
 ## Practical Approach
 
@@ -289,9 +296,39 @@ This is not a rigid sequence.
 
 Several steps occur simultaneously, and the cycle may need to restart whenever the patient's condition changes.
 
-## Clinical Pearl
+---
+
+## Role of the Trauma Team Leader
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Team Communication
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Common Pitfalls
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Case-Based Discussion
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Key Takeaways
+
+### Clinical Pearl
 
 > **The first minutes of trauma resuscitation are not about completing tasks as quickly as possible. They are about making the right decisions early enough to change the patient's trajectory.**
+
+---
 
 ## References
 

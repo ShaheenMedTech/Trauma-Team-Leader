@@ -1,5 +1,7 @@
 # Chapter 10 — Leading the Primary Survey
 
+---
+
 ## Clinical Scenario
 
 A 34-year-old man is brought to the resuscitation room after a high-speed road traffic collision.
@@ -57,7 +59,7 @@ That means:
 
 ---
 
-# Learning Objectives
+## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
 
@@ -79,7 +81,9 @@ By the end of this chapter, the reader should be able to:
 
 ---
 
-# 1. What Is the Primary Survey?
+## Key Concepts
+
+### What Is the Primary Survey?
 
 The primary survey is the structured initial assessment of the critically injured patient designed to identify and treat immediately life-threatening problems.
 
@@ -109,9 +113,7 @@ For the trauma team leader, the primary survey is therefore both:
 
 The leader must ensure that the clinical assessment occurs while simultaneously maintaining control of the team.
 
----
-
-# 2. Performing the Survey Versus Leading the Survey
+### Performing the Survey Versus Leading the Survey
 
 This distinction is fundamental.
 
@@ -150,9 +152,7 @@ Rather than:
 
 > "What task should I perform next?"
 
----
-
-# 3. The Primary Survey Is a Dynamic Cycle
+### The Primary Survey Is a Dynamic Cycle
 
 The primary survey should not be regarded as a single pass through `<C>ABCDE`.
 
@@ -178,85 +178,9 @@ The patient must be continuously reassessed.
 
 ---
 
-# 4. The Leader's First Task: Establish Control
+## Practical Approach
 
-Before leading the primary survey, the leader should establish control of the room.
-
-This does not require authoritarian behaviour.
-
-It requires clarity.
-
-The team should understand:
-
-- who the leader is,
-- who is responsible for each major task,
-- what the immediate priorities are,
-- how information will be communicated,
-- when reassessment will occur.
-
-A useful opening statement is:
-
-> "I am leading the trauma resuscitation. Please direct major findings and concerns to me. We will work through the primary survey while treating life threats immediately."
-
-This establishes a shared mental model.
-
----
-
-# 5. The Leader Must See the Whole Room
-
-A common failure is tunnel vision.
-
-The leader focuses on the patient but loses awareness of the team.
-
-Another failure is the opposite.
-
-The leader focuses on team coordination but does not understand the patient's physiological deterioration.
-
-Effective leadership requires both.
-
-The leader should continuously monitor:
-
-### Patient
-
-- airway,
-- respiratory effort,
-- oxygenation,
-- circulation,
-- mental state,
-- temperature,
-- visible injuries.
-
-### Monitor
-
-- heart rate,
-- blood pressure,
-- oxygen saturation,
-- ECG,
-- respiratory rate,
-- temperature where available,
-- end-tidal CO₂ when appropriate.
-
-### Team
-
-- who is performing each task,
-- what has been completed,
-- what remains outstanding,
-- whether the team understands the plan.
-
-### Environment
-
-- equipment availability,
-- blood products,
-- imaging access,
-- surgical capability,
-- anaesthetic support,
-- transfer requirements.
-
-This is situational awareness in practice.
-
----
-
-# 6. `<C>` — Catastrophic Haemorrhage
+### `<C>` — Catastrophic Haemorrhage
 
 The primary survey begins with the immediate identification and control of catastrophic external haemorrhage.
 
@@ -287,34 +211,7 @@ These may include:
 - long bones,
 - external wounds.
 
----
-
-# 7. The Leader Should Not Wait for the Survey to Finish
-
-A major leadership principle is:
-
-> **Treat life-threatening problems when they are identified.**
-
-If catastrophic external haemorrhage is identified, it should not wait until the rest of the primary survey has been completed.
-
-The appropriate team member should immediately:
-
-- apply direct pressure,
-- apply a haemostatic dressing where appropriate,
-- apply a tourniquet when indicated,
-- initiate other appropriate haemorrhage-control measures.
-
-The leader should simultaneously move the overall assessment forward.
-
-For example:
-
-> "Major external haemorrhage from the left thigh. Apply the tourniquet now. Continue the primary survey."
-
-The intervention occurs while the team continues assessing the patient.
-
----
-
-# 8. Airway: The Leader's Perspective
+### Airway: The Leader's Perspective
 
 The airway assessment is not simply:
 
@@ -345,9 +242,7 @@ The leader should ask:
 
 > "Is the airway currently adequate, and can the patient maintain it?"
 
----
-
-# 9. Airway and Cervical Spine
+### Airway and Cervical Spine
 
 Airway management must be coordinated with appropriate cervical spine precautions in patients at risk of spinal injury.
 
@@ -362,9 +257,7 @@ The team should understand:
 - what airway strategy is being used,
 - what the backup plan is.
 
----
-
-# 10. Anticipating Airway Deterioration
+### Anticipating Airway Deterioration
 
 The leader should not only assess the current airway.
 
@@ -386,9 +279,7 @@ The important question is:
 
 A currently patent airway can become difficult or impossible to manage later.
 
----
-
-# 11. Airway Leadership During Intubation
+### Airway Leadership During Intubation
 
 If advanced airway management is required, the leader should avoid becoming distracted by the technical procedure.
 
@@ -411,9 +302,7 @@ A useful command is:
 
 This maintains coordination without micromanagement.
 
----
-
-# 12. Breathing: Assess Before Assuming
+### Breathing: Assess Before Assuming
 
 Breathing assessment should identify immediately life-threatening thoracic conditions.
 
@@ -447,9 +336,7 @@ For example:
 
 This should trigger immediate consideration of a life-threatening thoracic injury.
 
----
-
-# 13. Treat the Life Threat, Not the Label
+### Treat the Life Threat, Not the Label
 
 The leader should avoid becoming dependent on diagnostic labels.
 
@@ -463,9 +350,7 @@ The immediate question may be:
 
 When the clinical picture is compelling, treatment should not be unnecessarily delayed while waiting for confirmatory testing.
 
----
-
-# 14. Circulation: Look Beyond the Blood Pressure
+### Circulation: Look Beyond the Blood Pressure
 
 Circulation assessment should consider the entire physiological picture.
 
@@ -490,9 +375,7 @@ The leader should ask:
 
 > "Where could this patient be bleeding?"
 
----
-
-# 15. Search for the Source of Shock
+### Search for the Source of Shock
 
 In major trauma, significant haemorrhage may arise from several anatomical compartments.
 
@@ -512,9 +395,7 @@ This can be expressed as:
 
 The question is particularly important when the patient's physiology is worse than the visible injuries suggest.
 
----
-
-# 16. Resuscitation Must Run in Parallel
+### Resuscitation Must Run in Parallel
 
 A trauma resuscitation is rarely sequential in a literal sense.
 
@@ -536,9 +417,7 @@ The goal is:
 
 > "Maintain the structured priorities while allowing appropriate parallel actions."
 
----
-
-# 17. Disability
+### Disability
 
 Neurological assessment should be rapid and repeatable.
 
@@ -566,9 +445,7 @@ A deteriorating GCS may represent:
 
 The leader should avoid assuming that every change in consciousness is caused by head injury.
 
----
-
-# 18. Exposure and Environmental Control
+### Exposure and Environmental Control
 
 Exposure is essential for identifying injuries that may otherwise remain hidden.
 
@@ -588,9 +465,210 @@ The trauma team leader should therefore ensure:
 
 Hypothermia is particularly important in severely injured and bleeding patients.
 
+### Use Explicit Time Points
+
+During a complex resuscitation, the leader should periodically pause briefly and summarise.
+
+For example:
+
+> "Let's pause for a 20-second update."
+
+Then:
+
+- airway?
+- breathing?
+- circulation?
+- disability?
+- major interventions?
+- response?
+
+This prevents the team from becoming fragmented.
+
+### Reassessment After Intervention
+
+Every major intervention should be followed by reassessment.
+
+Examples:
+
+#### After airway intervention
+
+Reassess:
+
+- oxygenation,
+- ventilation,
+- airway patency,
+- tube position where applicable,
+- haemodynamics.
+
+#### After chest intervention
+
+Reassess:
+
+- respiratory effort,
+- oxygenation,
+- chest findings,
+- haemodynamics.
+
+#### After haemorrhage control
+
+Reassess:
+
+- bleeding,
+- perfusion,
+- haemodynamics,
+- mental status.
+
+#### After blood product administration
+
+Reassess:
+
+- physiology,
+- ongoing bleeding,
+- response,
+- need for definitive haemorrhage control.
+
+The leader should ask:
+
+> "Did the patient improve?"
+
+### Failure to Improve Is Information
+
+If the patient does not respond as expected, the leader should reconsider the working diagnosis.
+
+For example:
+
+> Persistent shock after an intervention does not automatically mean the intervention failed.
+
+It may mean:
+
+- there is another bleeding source,
+- the diagnosis was incomplete,
+- the intervention was inadequate,
+- the patient has multiple simultaneous life threats.
+
+The leader should avoid anchoring.
+
+### The Primary Survey Is Not a Straight Line
+
+A typical mental model may look like:
+
+```text
+<C> → A → B → C → D → E
+          ↓
+       treat
+          ↓
+       reassess
+          ↓
+       return to priorities
+
+```
+
 ---
 
-# 19. The Leader Should Verbalise the Survey
+## Role of the Trauma Team Leader
+
+### The Leader's First Task: Establish Control
+
+Before leading the primary survey, the leader should establish control of the room.
+
+This does not require authoritarian behaviour.
+
+It requires clarity.
+
+The team should understand:
+
+- who the leader is,
+- who is responsible for each major task,
+- what the immediate priorities are,
+- how information will be communicated,
+- when reassessment will occur.
+
+A useful opening statement is:
+
+> "I am leading the trauma resuscitation. Please direct major findings and concerns to me. We will work through the primary survey while treating life threats immediately."
+
+This establishes a shared mental model.
+
+### The Leader Must See the Whole Room
+
+A common failure is tunnel vision.
+
+The leader focuses on the patient but loses awareness of the team.
+
+Another failure is the opposite.
+
+The leader focuses on team coordination but does not understand the patient's physiological deterioration.
+
+Effective leadership requires both.
+
+The leader should continuously monitor:
+
+#### Patient
+
+- airway,
+- respiratory effort,
+- oxygenation,
+- circulation,
+- mental state,
+- temperature,
+- visible injuries.
+
+#### Monitor
+
+- heart rate,
+- blood pressure,
+- oxygen saturation,
+- ECG,
+- respiratory rate,
+- temperature where available,
+- end-tidal CO₂ when appropriate.
+
+#### Team
+
+- who is performing each task,
+- what has been completed,
+- what remains outstanding,
+- whether the team understands the plan.
+
+#### Environment
+
+- equipment availability,
+- blood products,
+- imaging access,
+- surgical capability,
+- anaesthetic support,
+- transfer requirements.
+
+This is situational awareness in practice.
+
+### The Leader Should Not Wait for the Survey to Finish
+
+A major leadership principle is:
+
+> **Treat life-threatening problems when they are identified.**
+
+If catastrophic external haemorrhage is identified, it should not wait until the rest of the primary survey has been completed.
+
+The appropriate team member should immediately:
+
+- apply direct pressure,
+- apply a haemostatic dressing where appropriate,
+- apply a tourniquet when indicated,
+- initiate other appropriate haemorrhage-control measures.
+
+The leader should simultaneously move the overall assessment forward.
+
+For example:
+
+> "Major external haemorrhage from the left thigh. Apply the tourniquet now. Continue the primary survey."
+
+The intervention occurs while the team continues assessing the patient.
+
+---
+
+## Team Communication
+
+### The Leader Should Verbalise the Survey
 
 Silent leadership is often ineffective.
 
@@ -610,9 +688,7 @@ For example:
 
 This creates a shared mental model.
 
----
-
-# 20. Closed-Loop Communication During the Survey
+### Closed-Loop Communication During the Survey
 
 Commands should be directed to a specific person whenever possible.
 
@@ -636,9 +712,7 @@ The leader should acknowledge completion and continue.
 
 This reduces ambiguity.
 
----
-
-# 21. The Leader Should Ask for Findings, Not Just Actions
+### The Leader Should Ask for Findings, Not Just Actions
 
 A common mistake is to ask only:
 
@@ -660,109 +734,23 @@ The leader needs information, not merely confirmation that a task occurred.
 
 ---
 
-# 22. Use Explicit Time Points
+## Common Pitfalls
 
-During a complex resuscitation, the leader should periodically pause briefly and summarise.
-
-For example:
-
-> "Let's pause for a 20-second update."
-
-Then:
-
-- airway?
-- breathing?
-- circulation?
-- disability?
-- major interventions?
-- response?
-
-This prevents the team from becoming fragmented.
+*[Author note: this section is to be written.]*
 
 ---
 
-# 23. Reassessment After Intervention
+## Case-Based Discussion
 
-Every major intervention should be followed by reassessment.
-
-Examples:
-
-### After airway intervention
-
-Reassess:
-
-- oxygenation,
-- ventilation,
-- airway patency,
-- tube position where applicable,
-- haemodynamics.
-
-### After chest intervention
-
-Reassess:
-
-- respiratory effort,
-- oxygenation,
-- chest findings,
-- haemodynamics.
-
-### After haemorrhage control
-
-Reassess:
-
-- bleeding,
-- perfusion,
-- haemodynamics,
-- mental status.
-
-### After blood product administration
-
-Reassess:
-
-- physiology,
-- ongoing bleeding,
-- response,
-- need for definitive haemorrhage control.
-
-The leader should ask:
-
-> "Did the patient improve?"
+*[Author note: this section is to be written.]*
 
 ---
 
-# 24. Failure to Improve Is Information
+## Key Takeaways
 
-If the patient does not respond as expected, the leader should reconsider the working diagnosis.
-
-For example:
-
-> Persistent shock after an intervention does not automatically mean the intervention failed.
-
-It may mean:
-
-- there is another bleeding source,
-- the diagnosis was incomplete,
-- the intervention was inadequate,
-- the patient has multiple simultaneous life threats.
-
-The leader should avoid anchoring.
+*[Author note: this section is to be written.]*
 
 ---
-
-# 25. The Primary Survey Is Not a Straight Line
-
-A typical mental model may look like:
-
-```text
-<C> → A → B → C → D → E
-          ↓
-       treat
-          ↓
-       reassess
-          ↓
-       return to priorities
-
-```
 
 ## References
 

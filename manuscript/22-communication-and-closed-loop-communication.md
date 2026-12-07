@@ -1,5 +1,7 @@
 # Chapter 22 — Communication and Closed-Loop Communication
 
+---
+
 ## Clinical Scenario
 
 A 34-year-old man arrives in the resuscitation room following a high-speed road traffic collision.
@@ -67,7 +69,7 @@ The trauma team leader therefore has a responsibility not merely to communicate,
 
 ---
 
-# Learning Objectives
+## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
 
@@ -89,7 +91,9 @@ By the end of this chapter, the reader should be able to:
 
 ---
 
-# 1. Why Communication Matters in Trauma
+## Key Concepts
+
+### Why Communication Matters in Trauma
 
 Major trauma is a high-risk communication environment.
 
@@ -124,9 +128,7 @@ The leader must ensure that critical information is:
 
 Failure at any point can produce error.
 
----
-
-# 2. Communication Is a Clinical Intervention
+### Communication Is a Clinical Intervention
 
 Communication should not be considered an administrative activity occurring around clinical care.
 
@@ -152,9 +154,7 @@ This is more than good manners.
 
 It is an error-reduction strategy.
 
----
-
-# 3. Communication Under Pressure
+### Communication Under Pressure
 
 Trauma resuscitation creates conditions that make communication difficult.
 
@@ -196,13 +196,11 @@ The team leader should therefore aim for:
 
 > **brevity without ambiguity**
 
----
-
-# 4. The Principles of Effective Trauma Communication
+### The Principles of Effective Trauma Communication
 
 Effective communication in the resuscitation room should be:
 
-## 4.1 Clear
+#### Clear
 
 Use language that is immediately understandable.
 
@@ -218,7 +216,7 @@ say:
 
 ---
 
-## 4.2 Concise
+#### Concise
 
 The trauma leader should communicate the information required for action without unnecessary explanation during the critical phase.
 
@@ -226,7 +224,7 @@ Long explanations can be deferred until the immediate threat is controlled.
 
 ---
 
-## 4.3 Directed
+#### Directed
 
 Instructions should be directed to a specific person whenever possible.
 
@@ -242,7 +240,7 @@ Directed communication reduces ambiguity about responsibility.
 
 ---
 
-## 4.4 Timely
+#### Timely
 
 Information must be delivered when it can influence management.
 
@@ -250,7 +248,7 @@ An important piece of information delivered too late may have little clinical va
 
 ---
 
-## 4.5 Confirmed
+#### Confirmed
 
 Critical instructions should not disappear into the background noise.
 
@@ -263,7 +261,7 @@ The leader should know:
 
 ---
 
-## 4.6 Prioritised
+#### Prioritised
 
 Not every piece of information deserves equal attention.
 
@@ -275,34 +273,7 @@ For example:
 
 is more immediately actionable than a detailed discussion of a minor wound.
 
----
-
-# 5. The Trauma Team Leader as Communication Coordinator
-
-The leader should continuously ask:
-
-> "Does everyone know what matters right now?"
-
-The leader is not required to personally transmit every piece of information.
-
-Instead, the leader coordinates information flow.
-
-This involves:
-
-1. Requesting information.
-2. Receiving information.
-3. Interpreting information.
-4. Sharing important information.
-5. Assigning actions.
-6. Confirming completion.
-7. Updating the team.
-8. Reassessing the shared plan.
-
-This creates a communication loop around the patient.
-
----
-
-# 6. Closed-Loop Communication
+### Closed-Loop Communication
 
 Closed-loop communication is one of the most important communication techniques in high-risk environments.
 
@@ -312,27 +283,25 @@ The basic sequence is:
 
 For example:
 
-### Leader
+#### Leader
 
 > "Ali, apply direct pressure to the right thigh haemorrhage."
 
-### Team member
+#### Team member
 
 > "Applying direct pressure to the right thigh."
 
-### Team member after intervention
+#### Team member after intervention
 
 > "Direct pressure applied. Bleeding is significantly reduced."
 
-### Leader
+#### Leader
 
 > "Good."
 
 The loop is closed.
 
----
-
-# 7. Why Closed-Loop Communication Matters
+### Why Closed-Loop Communication Matters
 
 Without closed-loop communication, the leader may assume that an instruction was understood and completed.
 
@@ -361,13 +330,11 @@ The intervention did not.
 
 Closed-loop communication reduces this gap.
 
----
-
-# 8. The Three Essential Components
+### The Three Essential Components
 
 A practical closed-loop model contains three critical elements.
 
-## Step 1 — Directed instruction
+#### Step 1 — Directed instruction
 
 Identify the person.
 
@@ -379,7 +346,7 @@ Then state the action.
 
 ---
 
-## Step 2 — Acknowledgement
+#### Step 2 — Acknowledgement
 
 The recipient confirms the instruction.
 
@@ -389,7 +356,7 @@ This confirms that the message was heard and understood.
 
 ---
 
-## Step 3 — Completion confirmation
+#### Step 3 — Completion confirmation
 
 The recipient reports completion.
 
@@ -397,9 +364,7 @@ The recipient reports completion.
 
 The leader now knows the intervention occurred.
 
----
-
-# 9. Closed Loop Does Not Mean Repeating Everything
+### Closed Loop Does Not Mean Repeating Everything
 
 Not every sentence requires a formal response.
 
@@ -421,9 +386,47 @@ The goal is:
 
 > **reliable communication where reliability matters most**
 
+### The Shared Mental Model
+
+A high-performing trauma team should have a shared understanding of:
+
+- The patient's current condition
+- The major threats
+- What has already been done
+- What is being done now
+- What needs to happen next
+- What could go wrong
+- What the destination is
+
+The leader creates and maintains this shared mental model.
+
+A useful periodic summary is:
+
+> "Current situation: ongoing haemorrhagic shock. Airway secured. Chest currently stable. Pelvic haemorrhage remains the leading concern. Blood is running. We are preparing for definitive haemorrhage control."
+
+This takes seconds but can significantly improve team alignment.
+
+### Communication and Team Trust
+
+Trust develops when team members experience:
+
+- Clear instructions
+- Predictable leadership
+- Respectful interaction
+- Accurate information
+- Appropriate delegation
+- Acknowledgement of concerns
+- Consistent follow-through
+
+A leader who repeatedly gives instructions without checking completion creates uncertainty.
+
+A leader who listens and closes loops creates reliability.
+
 ---
 
-# 10. Call-Outs
+## Practical Approach
+
+### Call-Outs
 
 A call-out is the deliberate verbal communication of important information to the entire team.
 
@@ -441,9 +444,7 @@ Examples include:
 
 Call-outs create a shared information environment.
 
----
-
-# 11. Why Call-Outs Matter
+### Why Call-Outs Matter
 
 Without call-outs, information can remain trapped within individual team members.
 
@@ -463,9 +464,7 @@ If these observations remain isolated, the team may fail to recognise a developi
 
 Call-outs combine distributed observations into a shared mental model.
 
----
-
-# 12. Effective Call-Outs
+### Effective Call-Outs
 
 An effective call-out should be:
 
@@ -487,9 +486,7 @@ Better still when action is required:
 
 > "Systolic pressure has fallen from 90 to 60 despite blood. We need to reassess haemorrhage control now."
 
----
-
-# 13. Check-Backs
+### Check-Backs
 
 A check-back is used when information needs to be verified.
 
@@ -513,9 +510,7 @@ Check-backs are particularly useful for:
 - Transfer destinations
 - Changes in treatment
 
----
-
-# 14. Read-Back of Critical Information
+### Read-Back of Critical Information
 
 When an instruction or result has high potential for harm if misunderstood, read-back can provide an additional safety barrier.
 
@@ -529,27 +524,25 @@ Recipient:
 
 This is especially important during transitions where assumptions can otherwise develop.
 
----
-
-# 15. SBAR and Structured Communication
+### SBAR and Structured Communication
 
 Structured communication frameworks can help organise information.
 
 One commonly used structure is:
 
-### S — Situation
+#### S — Situation
 
 What is happening now?
 
-### B — Background
+#### B — Background
 
 What relevant information explains the situation?
 
-### A — Assessment
+#### A — Assessment
 
 What do we think is happening?
 
-### R — Recommendation
+#### R — Recommendation
 
 What do we need to do?
 
@@ -565,9 +558,7 @@ Example:
 
 Structured communication reduces omission of important information.
 
----
-
-# 16. Communication During the Primary Survey
+### Communication During the Primary Survey
 
 Communication should follow the structure of the resuscitation.
 
@@ -597,9 +588,7 @@ For example:
 
 This creates a visible progression through the resuscitation.
 
----
-
-# 17. Communication During Airway Management
+### Communication During Airway Management
 
 Airway management is a high-risk communication environment.
 
@@ -627,9 +616,7 @@ After intubation:
 
 This reduces ambiguity during a high-risk procedure.
 
----
-
-# 18. Communication During Haemorrhage
+### Communication During Haemorrhage
 
 Major haemorrhage requires particularly disciplined communication.
 
@@ -656,9 +643,7 @@ Example:
 
 > "Pressure remains 60 systolic after two units. We need definitive haemorrhage control."
 
----
-
-# 19. Communication During Chest Trauma
+### Communication During Chest Trauma
 
 The leader should ensure that findings and interventions are verbalised.
 
@@ -686,9 +671,7 @@ The communication should reflect the clinical cycle:
 
 > **finding → interpretation → intervention → response**
 
----
-
-# 20. Communication During Neurological Deterioration
+### Communication During Neurological Deterioration
 
 Changes in neurological status should be called out.
 
@@ -706,9 +689,7 @@ Then:
 
 This prevents an important change from being treated as merely another observation.
 
----
-
-# 21. Communication About Uncertainty
+### Communication About Uncertainty
 
 Trauma care often occurs without diagnostic certainty.
 
@@ -726,9 +707,7 @@ Useful phrases include:
 
 This is preferable to false certainty.
 
----
-
-# 22. Communicating a Change in Plan
+### Communicating a Change in Plan
 
 The team should be told when the plan changes.
 
@@ -738,53 +717,27 @@ For example:
 
 This prevents team members from continuing with an outdated plan.
 
----
-
-# 23. The Shared Mental Model
-
-A high-performing trauma team should have a shared understanding of:
-
-- The patient's current condition
-- The major threats
-- What has already been done
-- What is being done now
-- What needs to happen next
-- What could go wrong
-- What the destination is
-
-The leader creates and maintains this shared mental model.
-
-A useful periodic summary is:
-
-> "Current situation: ongoing haemorrhagic shock. Airway secured. Chest currently stable. Pelvic haemorrhage remains the leading concern. Blood is running. We are preparing for definitive haemorrhage control."
-
-This takes seconds but can significantly improve team alignment.
-
----
-
-# 24. The Leader's Periodic Update
+### The Leader's Periodic Update
 
 During prolonged resuscitation, the leader should periodically pause and summarise.
 
 A practical structure is:
 
-### What do we know?
+#### What do we know?
 
-### What have we done?
+#### What have we done?
 
-### What has changed?
+#### What has changed?
 
-### What remains unresolved?
+#### What remains unresolved?
 
-### What are we doing next?
+#### What are we doing next?
 
 Example:
 
 > "We have controlled the external haemorrhage and secured the airway. He remains hypotensive despite blood. The chest is currently stable. The major unresolved problem is ongoing internal haemorrhage. Next priority is definitive haemorrhage control."
 
----
-
-# 25. Communication and Delegation
+### Communication and Delegation
 
 Delegation without communication is incomplete.
 
@@ -804,9 +757,7 @@ This is stronger than:
 
 > "We need another IV."
 
----
-
-# 26. Communication and Prioritisation
+### Communication and Prioritisation
 
 The leader should communicate the priority explicitly.
 
@@ -822,9 +773,7 @@ When several problems exist:
 
 The statement provides direction.
 
----
-
-# 27. Avoiding Ambiguous Pronouns
+### Avoiding Ambiguous Pronouns
 
 Avoid:
 
@@ -844,9 +793,7 @@ Instead use specific language:
 
 Specific language reduces misunderstanding.
 
----
-
-# 28. Avoiding Vague Time References
+### Avoiding Vague Time References
 
 Avoid:
 
@@ -868,9 +815,7 @@ Instead use:
 
 Time-critical instructions should have a clear temporal meaning.
 
----
-
-# 29. Communication and Noise
+### Communication and Noise
 
 Resuscitation rooms are noisy.
 
@@ -887,9 +832,7 @@ For critical information:
 
 If the message is critical, repeat it.
 
----
-
-# 30. Managing Multiple Conversations
+### Managing Multiple Conversations
 
 Multiple simultaneous conversations are common.
 
@@ -907,9 +850,7 @@ Then provide the critical update.
 
 This is particularly useful when the patient's condition changes suddenly.
 
----
-
-# 31. Communication During Crisis
+### Communication During Crisis
 
 When the situation deteriorates rapidly, communication should become more structured rather than less structured.
 
@@ -937,269 +878,7 @@ Example:
 
 > "Tell me when each action is complete."
 
----
-
-# 32. Speaking Up
-
-Effective communication must work in both directions.
-
-Team members should be able to communicate concerns to the leader.
-
-A nurse who notices:
-
-> "The blood pressure has fallen."
-
-must feel able to say so immediately.
-
-A junior doctor who notices:
-
-> "The chest drain has stopped swinging and the patient is deteriorating."
-
-must be able to raise the concern.
-
-The leader should actively encourage this.
-
-Useful language:
-
-> "If anyone sees something I am missing, say it immediately."
-
----
-
-# 33. The Leader Must Listen
-
-Communication is not simply speaking.
-
-The leader must actively listen.
-
-Poor leadership may involve:
-
-- Interrupting repeatedly
-- Ignoring concerns
-- Looking only at the monitor
-- Failing to acknowledge information
-- Rejecting contradictory observations
-- Becoming fixated on one diagnosis
-
-Good leadership includes:
-
-> **listening → processing → responding**
-
----
-
-# 34. Psychological Safety
-
-Team members must feel able to speak up about:
-
-- Deterioration
-- Medication errors
-- Equipment problems
-- Incorrect assumptions
-- Procedural difficulties
-- Safety concerns
-
-A psychologically safe team does not mean an unstructured team.
-
-The leader can remain decisive while encouraging challenge.
-
-For example:
-
-> "If you disagree with the plan, tell me. We will resolve it quickly."
-
----
-
-# 35. Graded Assertiveness
-
-When a team member identifies a safety concern that is not being addressed, graded assertiveness can help escalate the message.
-
-A progression may be:
-
-> "I am concerned."
-
-Then:
-
-> "I am seriously concerned."
-
-Then:
-
-> "I think this is unsafe."
-
-The exact wording may vary by local practice.
-
-The important principle is that the team member should be able to escalate when the risk persists.
-
----
-
-# 36. Responding to Challenge
-
-The trauma leader should avoid responding defensively.
-
-If a team member says:
-
-> "I am concerned that we are missing abdominal bleeding."
-
-A poor response is:
-
-> "I know what I am doing."
-
-A better response is:
-
-> "What are you seeing that makes you concerned?"
-
-This converts challenge into useful information.
-
----
-
-# 37. Communication Failure: The Unnamed Task
-
-### Example
-
-Leader:
-
-> "Someone get another IV."
-
-No one responds.
-
-### Failure
-
-Responsibility is undefined.
-
-### Correction
-
-> "Ahmed, insert a second large-bore IV."
-
-### Closed loop
-
-> "Second IV in."
-
----
-
-# 38. Communication Failure: No Confirmation
-
-Leader:
-
-> "Activate the massive haemorrhage protocol."
-
-Silence.
-
-The leader assumes it happened.
-
-### Correction
-
-> "Sarah, activate the massive haemorrhage protocol and confirm when the blood bank has accepted the request."
-
----
-
-# 39. Communication Failure: Information Not Shared
-
-The anaesthetist notices rapidly increasing airway pressures but does not immediately communicate it.
-
-The leader remains focused on pelvic bleeding.
-
-### Correction
-
-The anaesthetist should call out:
-
-> "Airway pressures are rising significantly."
-
-The leader should acknowledge:
-
-> "Received. We have a new ventilation problem. Stop and reassess the airway and chest."
-
----
-
-# 40. Communication Failure: Outdated Plan
-
-The team was preparing for CT.
-
-The patient then becomes profoundly hypotensive.
-
-A radiographer asks:
-
-> "Are we going to CT?"
-
-The team has not discussed the change.
-
-### Correction
-
-The leader announces:
-
-> "No. The patient is now unstable. CT is cancelled. We are proceeding to immediate haemorrhage control."
-
----
-
-# 41. Communication Failure: Overcommunication
-
-Not all communication is useful.
-
-Continuous unnecessary discussion can:
-
-- Increase noise
-- Distract clinicians
-- Delay decisions
-- Hide important information
-- Increase cognitive load
-
-The leader should distinguish:
-
-> **information required for action**
-
-from:
-
-> **information that can wait**
-
----
-
-# 42. Communication Failure: Undercommunication
-
-The opposite problem is silence.
-
-Silence may lead to:
-
-- Assumptions
-- Duplication
-- Omission
-- Unclear responsibility
-- Loss of situational awareness
-
-The leader should therefore communicate enough to keep the team aligned.
-
----
-
-# 43. Communication Failure: Premature Discussion
-
-During an immediate life-threatening problem, prolonged discussion can delay intervention.
-
-For example:
-
-> "Could this be a pelvic bleed, or perhaps an abdominal source, or maybe..."
-
-The team needs an immediate action.
-
-A better approach:
-
-> "He is in haemorrhagic shock. Start haemorrhage-control measures now. We can refine the source as we proceed."
-
----
-
-# 44. Communication Failure: Hierarchy
-
-Hierarchy can prevent junior team members from speaking.
-
-A junior doctor may recognise:
-
-> "The patient is becoming more unstable."
-
-but hesitate to interrupt the consultant.
-
-The leader should actively reduce this barrier.
-
-For example:
-
-> "If you see deterioration, interrupt me."
-
----
-
-# 45. Communication During Procedures
+### Communication During Procedures
 
 Before a high-risk procedure, the leader should establish:
 
@@ -1216,9 +895,7 @@ For example:
 
 > "We are performing emergency thoracic intervention for suspected life-threatening chest injury. Surgeon will perform the procedure. Anaesthesia will maintain airway and circulation. Nurse will prepare equipment and blood. Tell me immediately if physiology deteriorates."
 
----
-
-# 46. Communication Before Transfer
+### Communication Before Transfer
 
 Transfer is a high-risk communication point.
 
@@ -1240,9 +917,7 @@ The leader should explicitly communicate:
 
 > "We are transferring to theatre for definitive haemorrhage control."
 
----
-
-# 47. Handover as a Communication Event
+### Handover as a Communication Event
 
 Handover should not be treated as a simple recitation of facts.
 
@@ -1252,9 +927,7 @@ The receiving team needs to understand:
 
 The leader should ensure that critical information is transferred accurately.
 
----
-
-# 48. Communication and Documentation
+### Communication and Documentation
 
 Important communication may need to be reflected in documentation.
 
@@ -1271,9 +944,7 @@ Examples include:
 
 The documentation should reflect the clinical reality without becoming a substitute for direct communication.
 
----
-
-# 49. Communication and Technology
+### Communication and Technology
 
 Technology can support communication but can also interfere with it.
 
@@ -1298,9 +969,7 @@ The team still needs someone to say:
 
 The clinical meaning must be communicated.
 
----
-
-# 50. Communication and Cognitive Load
+### Communication and Cognitive Load
 
 Under cognitive load, people process less information.
 
@@ -1318,9 +987,7 @@ A simple communication architecture is:
 
 > **Priority → instruction → confirmation → result**
 
----
-
-# 51. The Communication Pause
+### The Communication Pause
 
 At important transition points, the leader can briefly pause the team.
 
@@ -1334,97 +1001,47 @@ Then:
 
 This can reset the team's shared mental model.
 
----
-
-# 52. The One-Minute Team Update
+### The One-Minute Team Update
 
 A useful structure during prolonged resuscitation is:
 
-### 1. Current state
+#### 1. Current state
 
 > "Patient remains unstable."
 
-### 2. Main threats
+#### 2. Main threats
 
 > "Ongoing haemorrhage is the leading concern."
 
-### 3. Completed interventions
+#### 3. Completed interventions
 
 > "Airway secured, pelvic binder applied, blood products running."
 
-### 4. Outstanding actions
+#### 4. Outstanding actions
 
 > "Definitive haemorrhage control is pending."
 
-### 5. Next decision
+#### 5. Next decision
 
 > "We are proceeding to theatre."
 
----
-
-# 53. Communication When the Leader Is Wrong
-
-The trauma leader may make an incorrect assessment.
-
-The communication system should allow correction.
-
-A team member might say:
-
-> "I think the source may be different."
-
-The leader should consider the information rather than defending the original decision.
-
-The correct response may be:
-
-> "Explain."
-
-Then:
-
-> "Thank you. Let's reassess."
-
-Leadership is not demonstrated by never changing the plan.
-
-It is demonstrated by changing the plan appropriately when new information appears.
-
----
-
-# 54. Communication and Situational Awareness
+### Communication and Situational Awareness
 
 Communication is one of the main mechanisms through which situational awareness is maintained.
 
 The leader must know:
 
-### What is happening?
+#### What is happening?
 
-### Why is it happening?
+#### Why is it happening?
 
-### What is likely to happen next?
+#### What is likely to happen next?
 
-### What are we doing about it?
+#### What are we doing about it?
 
 Communication helps the entire team answer these questions.
 
----
-
-# 55. Communication and Team Trust
-
-Trust develops when team members experience:
-
-- Clear instructions
-- Predictable leadership
-- Respectful interaction
-- Accurate information
-- Appropriate delegation
-- Acknowledgement of concerns
-- Consistent follow-through
-
-A leader who repeatedly gives instructions without checking completion creates uncertainty.
-
-A leader who listens and closes loops creates reliability.
-
----
-
-# 56. Practical Communication Algorithm
+### Practical Communication Algorithm
 
 A simple trauma-team communication algorithm is:
 
@@ -1452,50 +1069,520 @@ Example:
 
 > "Start transfusion."
 
----
-
-# 57. Communication Checklist for the Trauma Leader
+### Communication Checklist for the Trauma Leader
 
 During resuscitation, ask:
 
-### Direction
+#### Direction
 
 - Did I name the person?
 - Did I give a clear instruction?
 - Did I specify the expected action?
 
-### Timing
+#### Timing
 
 - Did I state when the action should occur?
 - Is the urgency understood?
 
-### Confirmation
+#### Confirmation
 
 - Did the recipient acknowledge?
 - Did I receive confirmation of completion?
 
-### Shared mental model
+#### Shared mental model
 
 - Does the team know the current priorities?
 - Has the plan changed?
 - Did I communicate the change?
 
-### Information flow
+#### Information flow
 
 - Are important observations being called out?
 - Are concerns being heard?
 - Is anyone missing critical information?
 
-### Safety
+#### Safety
 
 - Can team members challenge the plan?
 - Have I actively invited concerns?
 
+### Practical Resuscitation-Room Communication Model
+
+A highly practical model is:
+
+#### 1. See
+
+Observe the patient.
+
+#### 2. Say
+
+Communicate the important finding.
+
+#### 3. Decide
+
+Identify the priority.
+
+#### 4. Direct
+
+Assign the action.
+
+#### 5. Confirm
+
+Close the communication loop.
+
+#### 6. Reassess
+
+Determine the response.
+
+#### 7. Update
+
+Communicate the new situation.
+
+This creates a continuous cycle:
+
+> **Observe → communicate → act → confirm → reassess → communicate again**
+
+### Final Practical Checklist
+
+Before moving on from a major problem, the trauma leader should ask:
+
+- What did we find?
+- Has the team heard it?
+- What does it mean?
+- What is the immediate priority?
+- Who is doing what?
+- Has the instruction been acknowledged?
+- Has the intervention been completed?
+- What was the response?
+- Does the plan need to change?
+- Does the whole team know the new plan?
+
 ---
 
-# 58. Case-Based Discussion
+## Role of the Trauma Team Leader
 
-## Case
+### The Trauma Team Leader as Communication Coordinator
+
+The leader should continuously ask:
+
+> "Does everyone know what matters right now?"
+
+The leader is not required to personally transmit every piece of information.
+
+Instead, the leader coordinates information flow.
+
+This involves:
+
+1. Requesting information.
+2. Receiving information.
+3. Interpreting information.
+4. Sharing important information.
+5. Assigning actions.
+6. Confirming completion.
+7. Updating the team.
+8. Reassessing the shared plan.
+
+This creates a communication loop around the patient.
+
+### The Leader Must Listen
+
+Communication is not simply speaking.
+
+The leader must actively listen.
+
+Poor leadership may involve:
+
+- Interrupting repeatedly
+- Ignoring concerns
+- Looking only at the monitor
+- Failing to acknowledge information
+- Rejecting contradictory observations
+- Becoming fixated on one diagnosis
+
+Good leadership includes:
+
+> **listening → processing → responding**
+
+### Communication When the Leader Is Wrong
+
+The trauma leader may make an incorrect assessment.
+
+The communication system should allow correction.
+
+A team member might say:
+
+> "I think the source may be different."
+
+The leader should consider the information rather than defending the original decision.
+
+The correct response may be:
+
+> "Explain."
+
+Then:
+
+> "Thank you. Let's reassess."
+
+Leadership is not demonstrated by never changing the plan.
+
+It is demonstrated by changing the plan appropriately when new information appears.
+
+---
+
+## Team Communication
+
+### Speaking Up
+
+Effective communication must work in both directions.
+
+Team members should be able to communicate concerns to the leader.
+
+A nurse who notices:
+
+> "The blood pressure has fallen."
+
+must feel able to say so immediately.
+
+A junior doctor who notices:
+
+> "The chest drain has stopped swinging and the patient is deteriorating."
+
+must be able to raise the concern.
+
+The leader should actively encourage this.
+
+Useful language:
+
+> "If anyone sees something I am missing, say it immediately."
+
+### Psychological Safety
+
+Team members must feel able to speak up about:
+
+- Deterioration
+- Medication errors
+- Equipment problems
+- Incorrect assumptions
+- Procedural difficulties
+- Safety concerns
+
+A psychologically safe team does not mean an unstructured team.
+
+The leader can remain decisive while encouraging challenge.
+
+For example:
+
+> "If you disagree with the plan, tell me. We will resolve it quickly."
+
+### Graded Assertiveness
+
+When a team member identifies a safety concern that is not being addressed, graded assertiveness can help escalate the message.
+
+A progression may be:
+
+> "I am concerned."
+
+Then:
+
+> "I am seriously concerned."
+
+Then:
+
+> "I think this is unsafe."
+
+The exact wording may vary by local practice.
+
+The important principle is that the team member should be able to escalate when the risk persists.
+
+### Responding to Challenge
+
+The trauma leader should avoid responding defensively.
+
+If a team member says:
+
+> "I am concerned that we are missing abdominal bleeding."
+
+A poor response is:
+
+> "I know what I am doing."
+
+A better response is:
+
+> "What are you seeing that makes you concerned?"
+
+This converts challenge into useful information.
+
+### Trauma Team Leader Communication Card
+
+#### BEFORE THE RESUSCITATION
+
+> "I will lead the resuscitation.  
+> Please use names for instructions.  
+> Confirm critical tasks.  
+> Call out important changes.  
+> If you are concerned, speak up."
+
+#### DURING THE RESUSCITATION
+
+> **Name → Action → Time → Confirmation**
+
+#### WHEN THE PATIENT DETERIORATES
+
+> **Call out → Identify threat → Assign actions → Confirm → Reassess**
+
+#### WHEN THE PLAN CHANGES
+
+> **Stop → State change → State new priority → Assign → Confirm**
+
+#### BEFORE TRANSFER
+
+> **Current condition → Major interventions → Remaining problems → Destination → Immediate plan**
+
+> **Good trauma communication is not about talking more. It is about making critical information impossible to miss.**
+
+---
+
+## Common Pitfalls
+
+### Pitfall 1 — Giving instructions to the room
+
+> "Someone get blood."
+
+#### Correction
+
+Name the person.
+
+---
+
+### Pitfall 2 — Assuming completion
+
+> "Give the medication."
+
+Then moving on.
+
+#### Correction
+
+Require confirmation.
+
+---
+
+### Pitfall 3 — Speaking too quickly
+
+Rapid speech may reduce comprehension.
+
+#### Correction
+
+Use short, clear statements.
+
+---
+
+### Pitfall 4 — Excessive discussion
+
+Long conversations can obscure urgent information.
+
+#### Correction
+
+Prioritise actionable information.
+
+---
+
+### Pitfall 5 — Failure to announce deterioration
+
+The team may continue following an outdated plan.
+
+#### Correction
+
+Call out major physiological changes.
+
+---
+
+### Pitfall 6 — Ignoring challenge
+
+This suppresses useful information.
+
+#### Correction
+
+Ask:
+
+> "What are you seeing?"
+
+---
+
+### Pitfall 7 — No periodic summary
+
+The team gradually develops different understandings of the situation.
+
+#### Correction
+
+Use brief communication pauses.
+
+---
+
+### Pitfall 8 — Communication dominated by hierarchy
+
+Junior staff may stop speaking.
+
+#### Correction
+
+Explicitly invite concerns.
+
+---
+
+### Pitfall 9 — Vague language
+
+Words such as:
+
+> "Soon."
+
+> "Maybe."
+
+> "Someone."
+
+create ambiguity.
+
+#### Correction
+
+Use specific actions and responsibilities.
+
+### Communication Failure: The Unnamed Task
+
+#### Example
+
+Leader:
+
+> "Someone get another IV."
+
+No one responds.
+
+#### Failure
+
+Responsibility is undefined.
+
+#### Correction
+
+> "Ahmed, insert a second large-bore IV."
+
+#### Closed loop
+
+> "Second IV in."
+
+### Communication Failure: No Confirmation
+
+Leader:
+
+> "Activate the massive haemorrhage protocol."
+
+Silence.
+
+The leader assumes it happened.
+
+#### Correction
+
+> "Sarah, activate the massive haemorrhage protocol and confirm when the blood bank has accepted the request."
+
+### Communication Failure: Information Not Shared
+
+The anaesthetist notices rapidly increasing airway pressures but does not immediately communicate it.
+
+The leader remains focused on pelvic bleeding.
+
+#### Correction
+
+The anaesthetist should call out:
+
+> "Airway pressures are rising significantly."
+
+The leader should acknowledge:
+
+> "Received. We have a new ventilation problem. Stop and reassess the airway and chest."
+
+### Communication Failure: Outdated Plan
+
+The team was preparing for CT.
+
+The patient then becomes profoundly hypotensive.
+
+A radiographer asks:
+
+> "Are we going to CT?"
+
+The team has not discussed the change.
+
+#### Correction
+
+The leader announces:
+
+> "No. The patient is now unstable. CT is cancelled. We are proceeding to immediate haemorrhage control."
+
+### Communication Failure: Overcommunication
+
+Not all communication is useful.
+
+Continuous unnecessary discussion can:
+
+- Increase noise
+- Distract clinicians
+- Delay decisions
+- Hide important information
+- Increase cognitive load
+
+The leader should distinguish:
+
+> **information required for action**
+
+from:
+
+> **information that can wait**
+
+### Communication Failure: Undercommunication
+
+The opposite problem is silence.
+
+Silence may lead to:
+
+- Assumptions
+- Duplication
+- Omission
+- Unclear responsibility
+- Loss of situational awareness
+
+The leader should therefore communicate enough to keep the team aligned.
+
+### Communication Failure: Premature Discussion
+
+During an immediate life-threatening problem, prolonged discussion can delay intervention.
+
+For example:
+
+> "Could this be a pelvic bleed, or perhaps an abdominal source, or maybe..."
+
+The team needs an immediate action.
+
+A better approach:
+
+> "He is in haemorrhagic shock. Start haemorrhage-control measures now. We can refine the source as we proceed."
+
+### Communication Failure: Hierarchy
+
+Hierarchy can prevent junior team members from speaking.
+
+A junior doctor may recognise:
+
+> "The patient is becoming more unstable."
+
+but hesitate to interrupt the consultant.
+
+The leader should actively reduce this barrier.
+
+For example:
+
+> "If you see deterioration, interrupt me."
+
+---
+
+## Case-Based Discussion
+
+### Case
 
 A 67-year-old man presents following a high-speed collision.
 
@@ -1523,7 +1610,7 @@ The anaesthetist focuses on the airway.
 
 Nobody explicitly states the overall priority.
 
-### Questions
+#### Questions
 
 1. What communication problem is present?
 2. What is the immediate leadership issue?
@@ -1531,7 +1618,7 @@ Nobody explicitly states the overall priority.
 4. How could the instruction be made clearer?
 5. Where should closed-loop communication be used?
 
-### Suggested discussion
+#### Suggested discussion
 
 The leader should first communicate the immediate clinical priority.
 
@@ -1556,11 +1643,9 @@ The team now has:
 - Explicit priorities
 - Clear communication loops
 
----
+### Case-Based Discussion — Communication Breakdown
 
-# 59. Case-Based Discussion — Communication Breakdown
-
-## Case
+#### Case
 
 A patient with penetrating chest trauma suddenly becomes hypotensive.
 
@@ -1576,7 +1661,7 @@ The anaesthetist says:
 
 The surgeon continues discussing the abdominal wound.
 
-### Questions
+##### Questions
 
 What has gone wrong?
 
@@ -1602,11 +1687,9 @@ Then assign actions:
 
 The leader should then reassess.
 
----
+### Case-Based Discussion — Closed Loop Failure
 
-# 60. Case-Based Discussion — Closed Loop Failure
-
-## Case
+#### Case
 
 The leader says:
 
@@ -1622,7 +1705,7 @@ The nurse waits.
 
 The resuscitation continues.
 
-### Lesson
+##### Lesson
 
 An instruction is not complete simply because it was spoken.
 
@@ -1641,11 +1724,9 @@ Example:
 
 If the dose is uncertain, the leader should verify it rather than rely on assumption.
 
----
+### Case-Based Discussion — Speaking Up
 
-# 61. Case-Based Discussion — Speaking Up
-
-## Case
+#### Case
 
 The leader decides to transfer a patient to CT.
 
@@ -1659,7 +1740,7 @@ The leader replies:
 
 > "We need the scan."
 
-### Questions
+##### Questions
 
 What should happen next?
 
@@ -1677,178 +1758,7 @@ The communication system has therefore prevented a potentially dangerous plan fr
 
 ---
 
-# 62. Common Pitfalls
-
-## Pitfall 1 — Giving instructions to the room
-
-> "Someone get blood."
-
-### Correction
-
-Name the person.
-
----
-
-## Pitfall 2 — Assuming completion
-
-> "Give the medication."
-
-Then moving on.
-
-### Correction
-
-Require confirmation.
-
----
-
-## Pitfall 3 — Speaking too quickly
-
-Rapid speech may reduce comprehension.
-
-### Correction
-
-Use short, clear statements.
-
----
-
-## Pitfall 4 — Excessive discussion
-
-Long conversations can obscure urgent information.
-
-### Correction
-
-Prioritise actionable information.
-
----
-
-## Pitfall 5 — Failure to announce deterioration
-
-The team may continue following an outdated plan.
-
-### Correction
-
-Call out major physiological changes.
-
----
-
-## Pitfall 6 — Ignoring challenge
-
-This suppresses useful information.
-
-### Correction
-
-Ask:
-
-> "What are you seeing?"
-
----
-
-## Pitfall 7 — No periodic summary
-
-The team gradually develops different understandings of the situation.
-
-### Correction
-
-Use brief communication pauses.
-
----
-
-## Pitfall 8 — Communication dominated by hierarchy
-
-Junior staff may stop speaking.
-
-### Correction
-
-Explicitly invite concerns.
-
----
-
-## Pitfall 9 — Vague language
-
-Words such as:
-
-> "Soon."
-
-> "Maybe."
-
-> "Someone."
-
-create ambiguity.
-
-### Correction
-
-Use specific actions and responsibilities.
-
----
-
-# 63. The Trauma Leader's Communication Philosophy
-
-The leader should aim for:
-
-> **Clear enough to act.  
-> Brief enough to hear.  
-> Specific enough to understand.  
-> Structured enough to remember.  
-> Confirmed enough to trust.**
-
----
-
-# 64. Practical Resuscitation-Room Communication Model
-
-A highly practical model is:
-
-### 1. See
-
-Observe the patient.
-
-### 2. Say
-
-Communicate the important finding.
-
-### 3. Decide
-
-Identify the priority.
-
-### 4. Direct
-
-Assign the action.
-
-### 5. Confirm
-
-Close the communication loop.
-
-### 6. Reassess
-
-Determine the response.
-
-### 7. Update
-
-Communicate the new situation.
-
-This creates a continuous cycle:
-
-> **Observe → communicate → act → confirm → reassess → communicate again**
-
----
-
-# 65. Final Practical Checklist
-
-Before moving on from a major problem, the trauma leader should ask:
-
-- What did we find?
-- Has the team heard it?
-- What does it mean?
-- What is the immediate priority?
-- Who is doing what?
-- Has the instruction been acknowledged?
-- Has the intervention been completed?
-- What was the response?
-- Does the plan need to change?
-- Does the whole team know the new plan?
-
----
-
-# 66. Key Takeaways
+## Key Takeaways
 
 1. Communication is a clinical intervention in major trauma.
 2. High-quality communication reduces ambiguity and omission.
@@ -1872,9 +1782,19 @@ The trauma leader's job is therefore not simply to speak.
 
 It is to ensure that the right information reaches the right person, at the right time, in a form that produces the right action—and that the result comes back to the team.
 
+### The Trauma Leader's Communication Philosophy
+
+The leader should aim for:
+
+> **Clear enough to act.  
+> Brief enough to hear.  
+> Specific enough to understand.  
+> Structured enough to remember.  
+> Confirmed enough to trust.**
+
 ---
 
-# References
+## References
 
 1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
 
@@ -1907,33 +1827,3 @@ It is to ensure that the right information reaches the right person, at the righ
 15. Reader TW, Flin R, Cuthbertson BH. Communication skills and error in the intensive care unit. *Curr Opin Crit Care*. 2007;13(6):732–736. doi:10.1097/MCC.0b013e3282f1bb0e
 
 16. Lingard L, Espin S, Whyte S, Regehr G, Baker GR, Reznick R, et al. Communication failures in the operating room: an observational classification of recurrent types and effects. *Qual Saf Health Care*. 2004;13(5):330–334. doi:10.1136/qshc.2003.008425
-
----
-
-## Trauma Team Leader Communication Card
-
-### BEFORE THE RESUSCITATION
-
-> "I will lead the resuscitation.  
-> Please use names for instructions.  
-> Confirm critical tasks.  
-> Call out important changes.  
-> If you are concerned, speak up."
-
-### DURING THE RESUSCITATION
-
-> **Name → Action → Time → Confirmation**
-
-### WHEN THE PATIENT DETERIORATES
-
-> **Call out → Identify threat → Assign actions → Confirm → Reassess**
-
-### WHEN THE PLAN CHANGES
-
-> **Stop → State change → State new priority → Assign → Confirm**
-
-### BEFORE TRANSFER
-
-> **Current condition → Major interventions → Remaining problems → Destination → Immediate plan**
-
-> **Good trauma communication is not about talking more. It is about making critical information impossible to miss.**

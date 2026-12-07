@@ -1,5 +1,7 @@
 # Chapter 18 — Burns and Thermal Trauma
 
+---
+
 ## Clinical Scenario
 
 A 29-year-old man is brought to the resuscitation room following a house fire.
@@ -129,9 +131,11 @@ The leader should therefore treat the patient according to both current findings
 
 ---
 
-## A — Airway
+## Practical Approach
 
-### Airway Assessment
+### A — Airway
+
+#### Airway Assessment
 
 The airway should be assessed immediately.
 
@@ -153,7 +157,7 @@ A patient who is initially speaking may still develop progressive airway comprom
 
 ---
 
-### Inhalation Injury
+#### Inhalation Injury
 
 Inhalation injury should be suspected particularly when there has been exposure to:
 
@@ -182,7 +186,7 @@ The leader should therefore integrate the mechanism, clinical findings, and traj
 
 ---
 
-### Anticipate Airway Oedema
+#### Anticipate Airway Oedema
 
 Airway oedema can progress after the initial assessment.
 
@@ -202,7 +206,7 @@ Delayed airway intervention may become more difficult as oedema progresses.
 
 ---
 
-### Airway Intervention
+#### Airway Intervention
 
 When airway protection is required, the team should ensure:
 
@@ -224,11 +228,9 @@ The decision should be based on:
 
 The Trauma Team Leader should ensure that the airway plan is communicated clearly to the entire team.
 
----
+### B — Breathing
 
-## B — Breathing
-
-### Immediate Assessment
+#### Immediate Assessment
 
 Breathing should be assessed using the standard trauma approach.
 
@@ -248,7 +250,7 @@ Other thoracic injuries must remain in the differential diagnosis.
 
 ---
 
-### Smoke and Toxic Gas Exposure
+#### Smoke and Toxic Gas Exposure
 
 Respiratory distress after a fire may result from:
 
@@ -263,7 +265,7 @@ The team should avoid attributing all abnormalities simply to the visible burn.
 
 ---
 
-### Carbon Monoxide Exposure
+#### Carbon Monoxide Exposure
 
 Carbon monoxide exposure should be considered following significant smoke exposure, particularly in an enclosed-space fire.
 
@@ -285,7 +287,7 @@ The clinical context should therefore remain central.
 
 ---
 
-### Respiratory Monitoring
+#### Respiratory Monitoring
 
 The patient should undergo appropriate monitoring according to the severity of injury.
 
@@ -301,7 +303,7 @@ A deteriorating patient should trigger immediate reassessment rather than contin
 
 ---
 
-### Circumferential Chest Burns
+#### Circumferential Chest Burns
 
 A deep circumferential burn involving the chest may restrict chest wall movement.
 
@@ -314,11 +316,9 @@ The leader should consider this when:
 
 If chest restriction becomes clinically significant, urgent specialist intervention may be required.
 
----
+### C — Circulation
 
-## C — Circulation
-
-### Assess Perfusion
+#### Assess Perfusion
 
 The circulation assessment follows the same trauma principles used in other major trauma patients.
 
@@ -344,7 +344,7 @@ Other causes must be considered, including:
 
 ---
 
-### Intravenous Access
+#### Intravenous Access
 
 Patients with significant burns may require reliable vascular access.
 
@@ -354,7 +354,7 @@ If peripheral access is difficult, alternative appropriate access strategies may
 
 ---
 
-### Fluid Resuscitation
+#### Fluid Resuscitation
 
 Patients with significant burns may develop substantial fluid shifts and require formal fluid resuscitation.
 
@@ -369,7 +369,7 @@ The leader should ensure that fluid administration is guided by an appropriate b
 
 ---
 
-### Do Not Over-Resuscitate
+#### Do Not Over-Resuscitate
 
 Excessive fluid administration may worsen:
 
@@ -387,11 +387,9 @@ The goal is:
 
 The patient must be reassessed repeatedly.
 
----
+### Estimating Burn Size
 
-## Estimating Burn Size
-
-### Why Burn Size Matters
+#### Why Burn Size Matters
 
 Estimating the extent of the burn helps determine:
 
@@ -405,7 +403,7 @@ The estimate should be performed systematically.
 
 ---
 
-### Total Body Surface Area
+#### Total Body Surface Area
 
 Burn extent is commonly expressed as a percentage of total body surface area.
 
@@ -415,7 +413,7 @@ Simple erythema without significant tissue injury should not be treated as equiv
 
 ---
 
-### Rule of Nines
+#### Rule of Nines
 
 The Rule of Nines can provide a rapid adult estimate.
 
@@ -427,7 +425,7 @@ The leader should use an appropriate method according to patient age, body habit
 
 ---
 
-### Lund and Browder Method
+#### Lund and Browder Method
 
 The Lund and Browder chart provides a more accurate method of estimating burn extent, particularly in children.
 
@@ -439,7 +437,7 @@ When available, an appropriate age-adjusted burn chart should be used for formal
 
 ---
 
-### Patient's Palm
+#### Patient's Palm
 
 The patient's palm can provide a convenient bedside reference for estimating small burn areas.
 
@@ -447,11 +445,9 @@ This is particularly useful when the burn involves relatively limited or irregul
 
 The estimate should still be interpreted within the overall clinical context.
 
----
+### Burn Depth
 
-## Burn Depth
-
-### Superficial Injury
+#### Superficial Injury
 
 Superficial burns primarily involve the epidermis.
 
@@ -465,7 +461,7 @@ These injuries generally do not form the major component of burn resuscitation c
 
 ---
 
-### Partial-Thickness Burns
+#### Partial-Thickness Burns
 
 Partial-thickness burns involve deeper layers of the skin.
 
@@ -487,7 +483,7 @@ The depth may evolve over time.
 
 ---
 
-### Full-Thickness Burns
+#### Full-Thickness Burns
 
 Full-thickness injury extends through the full thickness of the skin.
 
@@ -502,11 +498,9 @@ Sensation may be reduced because of destruction of cutaneous nerve endings.
 
 The visual appearance alone should not be used to determine the complete extent of tissue injury.
 
----
+### Special Burn Mechanisms
 
-## Special Burn Mechanisms
-
-### Chemical Burns
+#### Chemical Burns
 
 Chemical burns require immediate attention to ongoing exposure.
 
@@ -526,7 +520,7 @@ The leader should ensure that the team does not become exposed during decontamin
 
 ---
 
-### Electrical Burns
+#### Electrical Burns
 
 Electrical injury may cause significant internal damage despite limited external skin findings.
 
@@ -551,7 +545,7 @@ Important information includes:
 
 ---
 
-### Lightning Injury
+#### Lightning Injury
 
 Lightning injury has a distinct mechanism and may cause:
 
@@ -565,7 +559,7 @@ The patient should therefore be assessed as a trauma patient rather than focusin
 
 ---
 
-### Explosion-Related Burns
+#### Explosion-Related Burns
 
 Burns following an explosion may coexist with:
 
@@ -578,11 +572,9 @@ Burns following an explosion may coexist with:
 
 The mechanism should therefore trigger a broad trauma assessment.
 
----
+### Circumferential Burns
 
-## Circumferential Burns
-
-### Why They Matter
+#### Why They Matter
 
 Circumferential burns may produce a constricting eschar.
 
@@ -597,7 +589,7 @@ The risk depends on the depth and location of the burn.
 
 ---
 
-### Circumferential Limb Burns
+#### Circumferential Limb Burns
 
 The team should repeatedly assess:
 
@@ -615,7 +607,7 @@ A normal pulse at one point in time does not eliminate the need for continued mo
 
 ---
 
-### Chest Restriction
+#### Chest Restriction
 
 A circumferential chest burn may impair ventilation by restricting chest wall expansion.
 
@@ -623,9 +615,7 @@ The leader should consider this when respiratory mechanics deteriorate despite a
 
 Urgent specialist assessment may be required.
 
----
-
-## D — Disability
+### D — Disability
 
 Neurological assessment remains essential.
 
@@ -648,11 +638,9 @@ Altered consciousness following a fire may result from:
 
 The finding should therefore not automatically be attributed to smoke inhalation.
 
----
+### E — Exposure and Environmental Control
 
-## E — Exposure and Environmental Control
-
-### Complete Exposure
+#### Complete Exposure
 
 The patient should be adequately exposed to identify:
 
@@ -665,7 +653,7 @@ Clothing and other materials that may retain heat or chemicals should be removed
 
 ---
 
-### Prevent Hypothermia
+#### Prevent Hypothermia
 
 Burned patients are particularly vulnerable to heat loss.
 
@@ -682,11 +670,9 @@ The team should:
 
 Hypothermia may worsen coagulopathy and physiological instability.
 
----
+### Associated Trauma
 
-## Associated Trauma
-
-### Do Not Miss Non-Burn Trauma
+#### Do Not Miss Non-Burn Trauma
 
 A patient involved in a fire may also have sustained significant trauma.
 
@@ -704,7 +690,7 @@ The mechanism should determine the breadth of assessment.
 
 ---
 
-### Falls
+#### Falls
 
 Patients may jump or fall from windows or elevated structures while escaping a fire.
 
@@ -718,9 +704,7 @@ This may produce:
 
 The leader should specifically ask about falls.
 
----
-
-## Secondary Survey in the Burned Patient
+### Secondary Survey in the Burned Patient
 
 Once immediate threats have been addressed, a structured secondary survey should be performed.
 
@@ -739,9 +723,7 @@ The team should document:
 
 The AMPLE history should be obtained where possible.
 
----
-
-## Pain Management
+### Pain Management
 
 Burn injuries can be extremely painful.
 
@@ -756,9 +738,7 @@ The leader should ensure that appropriate analgesia is provided while maintainin
 
 Pain management should not obscure deterioration in consciousness or respiratory function.
 
----
-
-## Temperature Management
+### Temperature Management
 
 Temperature management is a major component of burn care.
 
@@ -773,9 +753,7 @@ Hypothermia may occur rapidly during:
 
 The team should therefore actively prevent heat loss throughout resuscitation.
 
----
-
-## Wound Protection
+### Wound Protection
 
 Burn wounds should be protected appropriately during initial management.
 
@@ -790,9 +768,7 @@ The specific dressing strategy should follow local burns protocols.
 
 The leader should avoid allowing wound dressing to distract from airway, breathing, circulation, or other immediate threats.
 
----
-
-## Eschar and Compartment Problems
+### Eschar and Compartment Problems
 
 Deep circumferential burns may behave as constricting structures.
 
@@ -807,9 +783,7 @@ Potential consequences include:
 
 The leader should therefore ensure serial reassessment rather than relying on a single examination.
 
----
-
-## When Specialist Burn Referral Is Required
+### When Specialist Burn Referral Is Required
 
 The threshold for specialist consultation should be low when there is:
 
@@ -829,9 +803,7 @@ The threshold for specialist consultation should be low when there is:
 
 Local referral criteria should always be followed.
 
----
-
-## Transfer and Definitive Care
+### Transfer and Definitive Care
 
 The Trauma Team Leader should determine early whether the patient requires:
 
@@ -846,9 +818,7 @@ Transfer should not be delayed unnecessarily once the need for specialist care i
 
 The patient must be sufficiently stabilised for transfer, while recognising that definitive care may be required elsewhere.
 
----
-
-## Documentation
+### Documentation
 
 Accurate documentation is particularly important in major burns.
 
@@ -877,9 +847,7 @@ Clear documentation supports:
 - operative planning;
 - and subsequent review.
 
----
-
-## Reassessment
+### Reassessment
 
 The burn patient must be reassessed repeatedly.
 
@@ -899,9 +867,7 @@ and:
 
 > **"Does the current management still fit the patient's physiology?"**
 
----
-
-## Clinical Decision-Making Framework
+### Clinical Decision-Making Framework
 
 A useful approach is:
 
@@ -913,7 +879,9 @@ The patient should not be forced through a predetermined pathway when physiology
 
 ---
 
-## Trauma Team Leader Responsibilities
+## Role of the Trauma Team Leader
+
+### Trauma Team Leader Responsibilities
 
 The Trauma Team Leader should:
 
@@ -935,9 +903,17 @@ The Trauma Team Leader should:
 
 ---
 
-## Common Cognitive Errors
+## Team Communication
 
-### Anchoring on the Burn
+*[Author note: this section is to be written.]*
+
+---
+
+## Common Pitfalls
+
+### Common Cognitive Errors
+
+#### Anchoring on the Burn
 
 A visible burn may dominate the team's attention.
 
@@ -953,7 +929,7 @@ The leader should repeatedly return to the mechanism and the overall trauma asse
 
 ---
 
-### Reassurance From a Normal Oxygen Saturation
+#### Reassurance From a Normal Oxygen Saturation
 
 A normal or near-normal pulse oximetry reading does not exclude significant toxic exposure.
 
@@ -961,7 +937,7 @@ Clinical context remains essential.
 
 ---
 
-### Waiting for Airway Obstruction
+#### Waiting for Airway Obstruction
 
 Waiting until severe airway obstruction develops may make airway management considerably more difficult.
 
@@ -969,7 +945,7 @@ The leader should anticipate deterioration rather than respond only after comple
 
 ---
 
-### Underestimating Burn Size
+#### Underestimating Burn Size
 
 Visual estimation from one body region may underestimate the total injury.
 
@@ -977,7 +953,7 @@ A systematic assessment should be performed.
 
 ---
 
-### Excessive Fluid Administration
+#### Excessive Fluid Administration
 
 Large burns may require substantial resuscitation, but excessive fluid administration can produce significant complications.
 
@@ -985,7 +961,7 @@ Fluid therapy should therefore be guided by an appropriate protocol and repeated
 
 ---
 
-### Forgetting Hypothermia
+#### Forgetting Hypothermia
 
 Repeated exposure during examination and procedures can produce significant heat loss.
 
@@ -993,7 +969,9 @@ The team should actively prevent hypothermia from the beginning of treatment.
 
 ---
 
-## Case Resolution
+## Case-Based Discussion
+
+### Case Resolution
 
 Returning to the opening scenario, the patient has several features that raise concern for significant inhalation injury.
 
@@ -1026,18 +1004,6 @@ It is to prevent a potentially reversible injury from becoming a fatal airway, r
 
 ---
 
-## Clinical Pearl
-
-> **In major burns, treat the mechanism and the physiology—not just the skin.**
-
-A burned patient may deteriorate because of airway oedema, inhalation injury, toxic exposure, associated trauma, hypovolaemia, or hypothermia.
-
-The Trauma Team Leader must continuously integrate:
-
-**Mechanism → Injury pattern → Physiology → Treatment → Response → Trajectory**
-
----
-
 ## Key Takeaways
 
 - Major burns should be managed using trauma principles.
@@ -1053,6 +1019,18 @@ The Trauma Team Leader must continuously integrate:
 - Definitive burn care and transfer should be considered early.
 - Reassessment remains essential throughout the patient's journey.
 - The Trauma Team Leader must anticipate deterioration rather than waiting for physiological collapse.
+
+### Clinical Pearl
+
+> **In major burns, treat the mechanism and the physiology—not just the skin.**
+
+A burned patient may deteriorate because of airway oedema, inhalation injury, toxic exposure, associated trauma, hypovolaemia, or hypothermia.
+
+The Trauma Team Leader must continuously integrate:
+
+**Mechanism → Injury pattern → Physiology → Treatment → Response → Trajectory**
+
+---
 
 ## References
 

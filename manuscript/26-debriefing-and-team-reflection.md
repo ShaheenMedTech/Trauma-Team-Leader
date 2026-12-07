@@ -5,7 +5,21 @@
 
 ---
 
-## 26.1 Introduction
+## Clinical Scenario
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Learning Objectives
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Key Concepts
+
+### Introduction
 
 Debriefing is a structured opportunity for the trauma team to pause after a resuscitation, reconstruct what happened, identify what worked well, recognise what could have been better, and convert experience into improved future performance.
 
@@ -46,23 +60,21 @@ The purpose is to understand:
 
 The trauma team leader has an important role in creating the conditions in which these questions can be answered honestly and constructively.
 
----
-
-# 26.2 The Purpose of Debriefing
+### The Purpose of Debriefing
 
 A useful debrief should achieve several objectives.
 
-### 1. Consolidate learning
+#### 1. Consolidate learning
 
 The team identifies important clinical and behavioural lessons while the events are still relatively fresh.
 
-### 2. Reinforce effective behaviour
+#### 2. Reinforce effective behaviour
 
 Good performance should be explicitly recognised.
 
 This is important because teams learn not only from errors but also from successful behaviours.
 
-### 3. Identify system problems
+#### 3. Identify system problems
 
 Some problems arise from the system rather than from an individual.
 
@@ -77,7 +89,7 @@ Examples include:
 - inappropriate room layout,
 - or unclear institutional protocols.
 
-### 4. Identify human-factor problems
+#### 4. Identify human-factor problems
 
 The team may identify:
 
@@ -90,15 +102,13 @@ The team may identify:
 - unclear leadership,
 - or poor information sharing.
 
-### 5. Improve future performance
+#### 5. Improve future performance
 
 The debrief should result in actionable learning.
 
 A debrief that identifies the same problem repeatedly without changing the system is incomplete.
 
----
-
-# 26.3 Debriefing Is Not Blame
+### Debriefing Is Not Blame
 
 One of the most important principles of trauma-team debriefing is:
 
@@ -125,19 +135,17 @@ Instead ask:
 
 The objective is to understand performance in context.
 
----
-
-# 26.4 Outcome Versus Performance
+### Outcome Versus Performance
 
 The trauma team leader must distinguish between:
 
-## Outcome
+#### Outcome
 
 What happened to the patient.
 
 and:
 
-## Performance
+#### Performance
 
 How the team responded to the situation.
 
@@ -161,15 +169,13 @@ Therefore:
 
 The debrief should examine the decisions and actions available to the team at the time.
 
----
-
-# 26.5 The Timing of Debriefing
+### The Timing of Debriefing
 
 There is no single moment at which every trauma debrief should occur.
 
 Different types of debriefing may be useful.
 
-## Immediate or "Hot" Debrief
+#### Immediate or "Hot" Debrief
 
 A hot debrief occurs shortly after the resuscitation.
 
@@ -187,7 +193,7 @@ It may take only a few minutes.
 
 ---
 
-## Delayed or "Cold" Debrief
+#### Delayed or "Cold" Debrief
 
 A cold debrief occurs later.
 
@@ -203,284 +209,7 @@ It may involve:
 
 The cold debrief allows greater reflection because participants have had time to review the case.
 
----
-
-# 26.6 The Hot Debrief
-
-A useful hot debrief should be:
-
-- brief,
-- structured,
-- psychologically safe,
-- focused,
-- and actionable.
-
-The trauma team leader does not need to conduct a lengthy meeting immediately after every case.
-
-A simple structure is often enough.
-
-### A practical sequence
-
-1. Stabilise the environment.
-2. Confirm the patient has been handed over appropriately.
-3. Check that immediate team needs are addressed.
-4. Thank the team.
-5. Ask what went well.
-6. Ask what was difficult.
-7. Identify immediate safety concerns.
-8. Identify one or two changes for the next case.
-9. Assign responsibility for urgent actions.
-10. Close the debrief.
-
----
-
-# 26.7 First: Stabilise the Team
-
-The team leader should not begin a debrief while the team is still actively managing unresolved clinical problems.
-
-Before starting:
-
-- ensure the patient has been appropriately handed over,
-- confirm ongoing treatment plans,
-- ensure required investigations or procedures are complete or delegated,
-- address immediate safety issues,
-- ensure equipment is restored,
-- and ensure staff understand whether another trauma activation is possible.
-
-Only then should the team transition into reflection.
-
----
-
-# 26.8 Thank the Team
-
-A simple acknowledgement is valuable.
-
-For example:
-
-> "Thank you, everyone. Before we finish, let's take two minutes to review the resuscitation."
-
-This signals that:
-
-- the clinical phase has ended,
-- reflection is expected,
-- and every member of the team may contribute.
-
-The leader should avoid beginning with criticism.
-
----
-
-# 26.9 What Went Well?
-
-Begin by identifying effective performance.
-
-Ask:
-
-> "What went well?"
-
-Potential answers may include:
-
-- early recognition of haemorrhage,
-- rapid activation of the massive transfusion pathway,
-- effective airway preparation,
-- clear role allocation,
-- timely surgical involvement,
-- good communication,
-- successful escalation,
-- efficient transfer to theatre,
-- or appropriate use of imaging.
-
-This question serves two purposes.
-
-First, it identifies behaviours worth repeating.
-
-Second, it prevents the debrief from becoming an exercise focused exclusively on failure.
-
----
-
-# 26.10 What Was Difficult?
-
-The next question should explore difficulty.
-
-Ask:
-
-> "What was difficult?"
-
-Examples include:
-
-- unclear information from the ambulance team,
-- difficulty obtaining intravenous access,
-- conflicting priorities,
-- limited personnel,
-- equipment failure,
-- unclear responsibility,
-- delayed blood products,
-- difficult airway,
-- unexpected deterioration,
-- or uncertainty about the next destination.
-
-The word **difficult** is useful.
-
-It invites discussion without immediately assigning blame.
-
----
-
-# 26.11 What Should We Change?
-
-The final key question is:
-
-> "What should we do differently next time?"
-
-The answer should be specific.
-
-Weak conclusion:
-
-> "Communication needs to improve."
-
-Better conclusion:
-
-> "During the next major trauma activation, the team leader will ask for a verbal confirmation of the blood-product plan before moving the patient."
-
-The second statement can be implemented and evaluated.
-
----
-
-# 26.12 The Three-Question Debrief
-
-When time is extremely limited, use three questions:
-
-### 1. What went well?
-
-### 2. What did not go well?
-
-### 3. What should we change next time?
-
-This simple structure can be completed rapidly.
-
-It is preferable to having no debrief at all.
-
----
-
-# 26.13 The Five-Question Debrief
-
-For more complex cases:
-
-### 1. What happened?
-
-Establish a shared understanding of events.
-
-### 2. What went well?
-
-Identify strengths.
-
-### 3. What did not go as expected?
-
-Identify problems without prematurely assigning blame.
-
-### 4. Why did this happen?
-
-Explore clinical, human-factor, communication, and system contributors.
-
-### 5. What will we change?
-
-Convert learning into action.
-
----
-
-# 26.14 Psychological Safety
-
-Effective debriefing requires psychological safety.
-
-Team members should feel able to say:
-
-- "I was not sure what was happening."
-- "I did not understand the instruction."
-- "I thought someone else had done it."
-- "I was worried about the airway."
-- "I did not know who was leading."
-- "I wanted to speak but could not get the leader's attention."
-- "The equipment was not available."
-- "I think we missed something."
-
-These statements can reveal important problems.
-
-If team members fear humiliation or punishment, they are less likely to disclose them.
-
-Therefore:
-
-> **A debrief must be challenging without being threatening.**
-
----
-
-# 26.15 The Leader Sets the Tone
-
-The behaviour of the trauma team leader strongly influences the debrief.
-
-If the leader says:
-
-> "Everything was fine. We just need to be faster."
-
-the discussion may stop immediately.
-
-If the leader says:
-
-> "There were several difficult moments. I would like to hear what each of you noticed."
-
-the team is more likely to engage.
-
-The leader should demonstrate:
-
-- openness,
-- humility,
-- curiosity,
-- respect,
-- and willingness to hear criticism.
-
----
-
-# 26.16 Leader Vulnerability
-
-A powerful leadership behaviour is acknowledging one's own uncertainty or error.
-
-For example:
-
-> "I think I became focused on the airway and may have missed the change in the circulation. Did anyone else notice that?"
-
-This communicates that speaking honestly is acceptable.
-
-It also demonstrates that leadership does not require pretending to be infallible.
-
----
-
-# 26.17 Avoiding the Blame Trap
-
-A debrief can deteriorate rapidly if it becomes a search for an individual to blame.
-
-For example:
-
-> "Why didn't you give the blood?"
-
-may produce defensiveness.
-
-A better question is:
-
-> "We expected blood to be running earlier. What prevented that from happening?"
-
-The second question explores the process.
-
-Possible explanations may include:
-
-- blood was not immediately available,
-- the request was unclear,
-- responsibility was ambiguous,
-- the blood bank was not informed,
-- the team member was managing another critical task,
-- or the instruction was never closed-loop confirmed.
-
-The goal is to identify the barrier.
-
----
-
-# 26.18 Human Factors
+### Human Factors
 
 Many trauma-team problems are not caused by lack of knowledge.
 
@@ -507,9 +236,7 @@ Ask:
 - Did interruptions occur?
 - Did the team become fixated on one problem?
 
----
-
-# 26.19 Cognitive Overload
+### Cognitive Overload
 
 Trauma resuscitation can generate a large amount of information.
 
@@ -540,9 +267,7 @@ This may reveal that:
 - a task should have been delegated,
 - or the leader needed to step back and reassess.
 
----
-
-# 26.20 Fixation
+### Fixation
 
 Fixation occurs when attention becomes excessively focused on one problem.
 
@@ -561,9 +286,7 @@ If so:
 
 > "What could have helped us step back earlier?"
 
----
-
-# 26.21 Loss of Situational Awareness
+### Loss of Situational Awareness
 
 A team can lose awareness of the overall situation even when individual tasks are being completed correctly.
 
@@ -577,98 +300,174 @@ The debrief should consider:
 
 ---
 
-# 26.22 Communication Problems
+## Practical Approach
 
-Communication failures are common contributors to trauma-team difficulties.
+### The Hot Debrief
 
-Explore:
+A useful hot debrief should be:
 
-- unclear instructions,
-- incomplete information,
-- assumptions,
-- interruptions,
-- failure to confirm,
-- inappropriate communication channels,
-- or excessive background noise.
+- brief,
+- structured,
+- psychologically safe,
+- focused,
+- and actionable.
+
+The trauma team leader does not need to conduct a lengthy meeting immediately after every case.
+
+A simple structure is often enough.
+
+#### A practical sequence
+
+1. Stabilise the environment.
+2. Confirm the patient has been handed over appropriately.
+3. Check that immediate team needs are addressed.
+4. Thank the team.
+5. Ask what went well.
+6. Ask what was difficult.
+7. Identify immediate safety concerns.
+8. Identify one or two changes for the next case.
+9. Assign responsibility for urgent actions.
+10. Close the debrief.
+
+### First: Stabilise the Team
+
+The team leader should not begin a debrief while the team is still actively managing unresolved clinical problems.
+
+Before starting:
+
+- ensure the patient has been appropriately handed over,
+- confirm ongoing treatment plans,
+- ensure required investigations or procedures are complete or delegated,
+- address immediate safety issues,
+- ensure equipment is restored,
+- and ensure staff understand whether another trauma activation is possible.
+
+Only then should the team transition into reflection.
+
+### Thank the Team
+
+A simple acknowledgement is valuable.
+
+For example:
+
+> "Thank you, everyone. Before we finish, let's take two minutes to review the resuscitation."
+
+This signals that:
+
+- the clinical phase has ended,
+- reflection is expected,
+- and every member of the team may contribute.
+
+The leader should avoid beginning with criticism.
+
+### What Went Well?
+
+Begin by identifying effective performance.
 
 Ask:
 
-> "Was there any point where someone did not know what was happening?"
+> "What went well?"
 
-This can identify hidden communication failures.
+Potential answers may include:
 
----
+- early recognition of haemorrhage,
+- rapid activation of the massive transfusion pathway,
+- effective airway preparation,
+- clear role allocation,
+- timely surgical involvement,
+- good communication,
+- successful escalation,
+- efficient transfer to theatre,
+- or appropriate use of imaging.
 
-# 26.23 Closed-Loop Communication During Debrief
+This question serves two purposes.
 
-The same communication principles used during resuscitation should be applied to the debrief.
+First, it identifies behaviours worth repeating.
 
-If the leader assigns an action:
+Second, it prevents the debrief from becoming an exercise focused exclusively on failure.
 
-> "Sarah, please review whether the blood-warmer was functioning."
+### What Was Difficult?
 
-Sarah should confirm:
+The next question should explore difficulty.
 
-> "I'll check it."
+Ask:
 
-Later:
+> "What was difficult?"
 
-> "The blood-warmer was functioning, but the tubing was not available."
+Examples include:
 
-The team has now completed a communication loop.
+- unclear information from the ambulance team,
+- difficulty obtaining intravenous access,
+- conflicting priorities,
+- limited personnel,
+- equipment failure,
+- unclear responsibility,
+- delayed blood products,
+- difficult airway,
+- unexpected deterioration,
+- or uncertainty about the next destination.
 
----
+The word **difficult** is useful.
 
-# 26.24 The Importance of Speaking Up
+It invites discussion without immediately assigning blame.
 
-Every team member should be able to raise a concern.
+### What Should We Change?
 
-A debrief should ask:
+The final key question is:
 
-> "Did anyone have a concern that they felt unable to raise?"
+> "What should we do differently next time?"
 
-This is particularly important if the team encountered:
+The answer should be specific.
 
-- rapidly changing physiology,
-- airway difficulty,
-- unexpected bleeding,
-- medication errors,
-- equipment problems,
-- or uncertainty about the plan.
+Weak conclusion:
 
-The leader should reinforce:
+> "Communication needs to improve."
 
-> **Speaking up is a clinical responsibility, not a challenge to authority.**
+Better conclusion:
 
----
+> "During the next major trauma activation, the team leader will ask for a verbal confirmation of the blood-product plan before moving the patient."
 
-# 26.25 The Two-Challenge Principle
+The second statement can be implemented and evaluated.
 
-If a team member identifies a significant safety concern and it is not acknowledged, escalation should be possible.
+### The Three-Question Debrief
 
-A practical approach is:
+When time is extremely limited, use three questions:
 
-### First challenge
+#### 1. What went well?
 
-Clearly state the concern.
+#### 2. What did not go well?
 
-> "I'm concerned the patient is becoming unstable."
+#### 3. What should we change next time?
 
-### Second challenge
+This simple structure can be completed rapidly.
 
-If the concern is not addressed:
+It is preferable to having no debrief at all.
 
-> "I need the team to stop for a moment. I think we need to reassess the patient now."
+### The Five-Question Debrief
 
-The precise institutional escalation process may vary.
+For more complex cases:
 
-The underlying principle remains:
+#### 1. What happened?
 
-> **Important safety concerns should not disappear because the hierarchy is strong.**
+Establish a shared understanding of events.
 
----
+#### 2. What went well?
 
-# 26.26 Role Clarity
+Identify strengths.
+
+#### 3. What did not go as expected?
+
+Identify problems without prematurely assigning blame.
+
+#### 4. Why did this happen?
+
+Explore clinical, human-factor, communication, and system contributors.
+
+#### 5. What will we change?
+
+Convert learning into action.
+
+### Role Clarity
 
 Debriefing should examine whether roles were clear.
 
@@ -687,9 +486,7 @@ If people were unsure:
 
 > "What could we change during the briefing to make this clearer?"
 
----
-
-# 26.27 Task Ownership
+### Task Ownership
 
 A recurring problem is the difference between:
 
@@ -705,9 +502,7 @@ The second creates ownership.
 
 The debrief should identify tasks that were delayed because ownership was unclear.
 
----
-
-# 26.28 The Handover Interface
+### The Handover Interface
 
 The transition between teams is a high-risk point.
 
@@ -723,9 +518,7 @@ Debrief:
 
 A successful resuscitation can still be followed by a poor handover.
 
----
-
-# 26.29 Debriefing Equipment Problems
+### Debriefing Equipment Problems
 
 Equipment problems should be captured systematically.
 
@@ -751,9 +544,7 @@ Instead determine:
 - Who is responsible for replacement?
 - How will the problem be prevented?
 
----
-
-# 26.30 Debriefing Blood-Product Problems
+### Debriefing Blood-Product Problems
 
 If blood-product delivery was delayed, determine the pathway.
 
@@ -770,9 +561,7 @@ Ask:
 
 This converts a vague complaint into a process problem that can be investigated.
 
----
-
-# 26.31 Debriefing Imaging Problems
+### Debriefing Imaging Problems
 
 For patients requiring urgent imaging, review:
 
@@ -795,9 +584,7 @@ Ask:
 
 This reveals the actual process.
 
----
-
-# 26.32 Debriefing Theatre Transfer
+### Debriefing Theatre Transfer
 
 For patients requiring operative management, consider:
 
@@ -812,13 +599,11 @@ For patients requiring operative management, consider:
 
 The objective is to identify delays and prevent recurrence.
 
----
-
-# 26.33 Debriefing the Primary Survey
+### Debriefing the Primary Survey
 
 Review the primary survey systematically.
 
-### Airway
+#### Airway
 
 - Was airway risk recognised?
 - Was the plan clear?
@@ -826,26 +611,26 @@ Review the primary survey systematically.
 - Was there difficulty with intubation?
 - Was escalation timely?
 
-### Breathing
+#### Breathing
 
 - Were life-threatening thoracic injuries recognised?
 - Was oxygenation monitored?
 - Were interventions performed promptly?
 
-### Circulation
+#### Circulation
 
 - Was haemorrhage recognised?
 - Was vascular access adequate?
 - Was blood-product resuscitation appropriate?
 - Was haemorrhage control prioritised?
 
-### Disability
+#### Disability
 
 - Was neurological deterioration recognised?
 - Was glucose checked when appropriate?
 - Was neurological status communicated?
 
-### Exposure
+#### Exposure
 
 - Was the patient adequately exposed?
 - Was heat loss minimised?
@@ -853,9 +638,7 @@ Review the primary survey systematically.
 
 The review should remain focused on team performance rather than becoming an exhaustive retrospective clinical critique.
 
----
-
-# 26.34 Reassessment
+### Reassessment
 
 A trauma patient is dynamic.
 
@@ -874,9 +657,7 @@ Potential contributors include:
 - competing priorities,
 - or unclear leadership.
 
----
-
-# 26.35 The Importance of Time
+### The Importance of Time
 
 Time perception during resuscitation can be unreliable.
 
@@ -905,9 +686,7 @@ The purpose is not to create a punitive stopwatch.
 
 It is to understand the sequence.
 
----
-
-# 26.36 Reconstructing the Timeline
+### Reconstructing the Timeline
 
 A simple timeline can reveal hidden problems.
 
@@ -931,7 +710,203 @@ CT considered
 Patient deteriorates
       ↓
 Transfer to theatre
+
 ```
+
+---
+
+## Role of the Trauma Team Leader
+
+### The Leader Sets the Tone
+
+The behaviour of the trauma team leader strongly influences the debrief.
+
+If the leader says:
+
+> "Everything was fine. We just need to be faster."
+
+the discussion may stop immediately.
+
+If the leader says:
+
+> "There were several difficult moments. I would like to hear what each of you noticed."
+
+the team is more likely to engage.
+
+The leader should demonstrate:
+
+- openness,
+- humility,
+- curiosity,
+- respect,
+- and willingness to hear criticism.
+
+### Leader Vulnerability
+
+A powerful leadership behaviour is acknowledging one's own uncertainty or error.
+
+For example:
+
+> "I think I became focused on the airway and may have missed the change in the circulation. Did anyone else notice that?"
+
+This communicates that speaking honestly is acceptable.
+
+It also demonstrates that leadership does not require pretending to be infallible.
+
+---
+
+## Team Communication
+
+### Psychological Safety
+
+Effective debriefing requires psychological safety.
+
+Team members should feel able to say:
+
+- "I was not sure what was happening."
+- "I did not understand the instruction."
+- "I thought someone else had done it."
+- "I was worried about the airway."
+- "I did not know who was leading."
+- "I wanted to speak but could not get the leader's attention."
+- "The equipment was not available."
+- "I think we missed something."
+
+These statements can reveal important problems.
+
+If team members fear humiliation or punishment, they are less likely to disclose them.
+
+Therefore:
+
+> **A debrief must be challenging without being threatening.**
+
+### Communication Problems
+
+Communication failures are common contributors to trauma-team difficulties.
+
+Explore:
+
+- unclear instructions,
+- incomplete information,
+- assumptions,
+- interruptions,
+- failure to confirm,
+- inappropriate communication channels,
+- or excessive background noise.
+
+Ask:
+
+> "Was there any point where someone did not know what was happening?"
+
+This can identify hidden communication failures.
+
+### Closed-Loop Communication During Debrief
+
+The same communication principles used during resuscitation should be applied to the debrief.
+
+If the leader assigns an action:
+
+> "Sarah, please review whether the blood-warmer was functioning."
+
+Sarah should confirm:
+
+> "I'll check it."
+
+Later:
+
+> "The blood-warmer was functioning, but the tubing was not available."
+
+The team has now completed a communication loop.
+
+### The Importance of Speaking Up
+
+Every team member should be able to raise a concern.
+
+A debrief should ask:
+
+> "Did anyone have a concern that they felt unable to raise?"
+
+This is particularly important if the team encountered:
+
+- rapidly changing physiology,
+- airway difficulty,
+- unexpected bleeding,
+- medication errors,
+- equipment problems,
+- or uncertainty about the plan.
+
+The leader should reinforce:
+
+> **Speaking up is a clinical responsibility, not a challenge to authority.**
+
+### The Two-Challenge Principle
+
+If a team member identifies a significant safety concern and it is not acknowledged, escalation should be possible.
+
+A practical approach is:
+
+#### First challenge
+
+Clearly state the concern.
+
+> "I'm concerned the patient is becoming unstable."
+
+#### Second challenge
+
+If the concern is not addressed:
+
+> "I need the team to stop for a moment. I think we need to reassess the patient now."
+
+The precise institutional escalation process may vary.
+
+The underlying principle remains:
+
+> **Important safety concerns should not disappear because the hierarchy is strong.**
+
+---
+
+## Common Pitfalls
+
+### Avoiding the Blame Trap
+
+A debrief can deteriorate rapidly if it becomes a search for an individual to blame.
+
+For example:
+
+> "Why didn't you give the blood?"
+
+may produce defensiveness.
+
+A better question is:
+
+> "We expected blood to be running earlier. What prevented that from happening?"
+
+The second question explores the process.
+
+Possible explanations may include:
+
+- blood was not immediately available,
+- the request was unclear,
+- responsibility was ambiguous,
+- the blood bank was not informed,
+- the team member was managing another critical task,
+- or the instruction was never closed-loop confirmed.
+
+The goal is to identify the barrier.
+
+---
+
+## Case-Based Discussion
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Key Takeaways
+
+*[Author note: this section is to be written.]*
+
+---
 
 ## References
 
