@@ -1636,21 +1636,27 @@ It is to make the team ready for the important possibilities.
 
 # 60. References
 
-The recommendations in this chapter should be interpreted alongside current local trauma protocols and contemporary major-trauma guidance.
+The recommendations in this chapter should be interpreted alongside current local trauma protocols and contemporary major-trauma guidance. Local protocols should always take precedence where they differ from general guidance.
 
-Key sources for further reading include:
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
 
-- Advanced Trauma Life Support (ATLS), American College of Surgeons Committee on Trauma.
-- European guideline on management of major bleeding and coagulopathy following trauma.
-- NICE guideline: Major Trauma — Assessment and Initial Management.
-- NICE guideline: Major Trauma — Service Delivery.
-- Royal College of Emergency Medicine guidance relevant to major trauma and emergency care.
-- Faculty of Pre-Hospital Care and relevant UK trauma-system guidance.
-- Trauma Quality Improvement Program (TQIP) resources.
-- World Health Organization resources relevant to emergency and trauma care.
-- Current peer-reviewed literature on trauma team performance, briefing, communication and human factors.
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
 
-Local protocols should always take precedence where they differ from general guidance.
+3. National Institute for Health and Care Excellence. *Major trauma: service delivery*. NICE guideline NG40. London: NICE; 17 February 2016. Available from: https://www.nice.org.uk/guidance/ng40
+
+4. Rossaint R, Afshari A, Bouillon B, Cerny V, Cimpoesu D, Curry N, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. *Crit Care*. 2023;27(1):80. doi:10.1186/s13054-023-04327-7
+
+5. Tiel Groenestege-Kreb D, van Maarseveen O, Leenen L. Trauma team. *Br J Anaesth*. 2014;113(2):258–265. doi:10.1093/bja/aeu236
+
+6. Hughes KM, Benenson RS, Krichten AE, Clancy KD, Ryan JP, Hammond C. A crew resource management program tailored to trauma resuscitation improves team behavior and communication. *J Am Coll Surg*. 2014;219(3):545–551. doi:10.1016/j.jamcollsurg.2014.03.049
+
+7. Ford K, Menchine M, Burner E, Arora S, Inaba K, Demetriades D, et al. Leadership and teamwork in trauma and resuscitation. *West J Emerg Med*. 2016;17(5):549–556. doi:10.5811/westjem.2016.7.29812
+
+8. Härgestam M, Lindkvist M, Brulin C, Jacobsson M, Hultin M. Communication in interdisciplinary teams: exploring closed-loop communication during in situ trauma team training. *BMJ Open*. 2013;3(10):e003525. doi:10.1136/bmjopen-2013-003525
+
+9. Edmondson A. Psychological safety and learning behavior in work teams. *Adm Sci Q*. 1999;44(2):350–383. doi:10.2307/2666999
+
+10. Agency for Healthcare Research and Quality. *TeamSTEPPS 3.0: Team Strategies and Tools to Enhance Performance and Patient Safety*. Rockville, MD: AHRQ; 2023. Available from: https://www.ahrq.gov/teamstepps-program/
 
 ---
 

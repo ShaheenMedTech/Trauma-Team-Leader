@@ -1242,25 +1242,31 @@ The leader therefore contributes to patient care even when not personally perfor
 
 # References
 
-1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS): Student Course Manual*. American College of Surgeons.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
 
-2. National Institute for Health and Care Excellence. *Major Trauma: Assessment and Initial Management*. NICE Guideline NG39.
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
 
-3. National Institute for Health and Care Excellence. *Major Trauma: Service Delivery*. NICE Guideline NG40.
+3. National Institute for Health and Care Excellence. *Major trauma: service delivery*. NICE guideline NG40. London: NICE; 17 February 2016. Available from: https://www.nice.org.uk/guidance/ng40
 
-4. European Resuscitation Council. *European Resuscitation Council Guidelines*. European Resuscitation Council.
+4. Mock C, Lormand JD, Goosen J, Joshipura M, Peden M. *Guidelines for Essential Trauma Care*. Geneva: World Health Organization; 2004. ISBN 92-4-154640-9.
 
-5. American College of Surgeons Committee on Trauma. Resources and guidance relating to trauma team organisation, resuscitation and multidisciplinary trauma care.
+5. Tiel Groenestege-Kreb D, van Maarseveen O, Leenen L. Trauma team. *Br J Anaesth*. 2014;113(2):258–265. doi:10.1093/bja/aeu236
 
-6. World Health Organization. *Guidelines for Essential Trauma Care*. World Health Organization.
+6. Hjortdahl M, Ringen AH, Naess AC, Wisborg T. Leadership is the essential non-technical skill in the trauma team: results of a qualitative study. *Scand J Trauma Resusc Emerg Med*. 2009;17:48. doi:10.1186/1757-7241-17-48
 
-7. Krage R, Zwaan L, Tjon Soei Len L, et al. Relationship between non-technical skills and technical performance during resuscitation. Relevant literature on human factors and team performance in acute care.
+7. Ford K, Menchine M, Burner E, Arora S, Inaba K, Demetriades D, et al. Leadership and teamwork in trauma and resuscitation. *West J Emerg Med*. 2016;17(5):549–556. doi:10.5811/westjem.2016.7.29812
 
-8. Flin R, O'Connor P, Crichton M. *Safety at the Sharp End: A Guide to Non-Technical Skills*. Ashgate.
+8. Leeper WR, Leeper TJ, Vogt KN, Charyk-Stewart T, Gray DK, Parry NG. The role of trauma team leaders in missed injuries: does specialty matter? *J Trauma Acute Care Surg*. 2013;75(3):387–390. doi:10.1097/TA.0b013e31829cfa32
 
-9. Reader TW, Flin R, Cuthbertson BH. Team leadership in the intensive care unit: the role of non-technical skills.
+9. Fernandez R, Rosenman ED, Olenick J, Misisco A, Brolliar SM, Chipman AK, et al. Simulation-based team leadership training improves team leadership during actual trauma resuscitations: a randomized controlled trial. *Crit Care Med*. 2020;48(1):73–82. doi:10.1097/CCM.0000000000004077
 
-10. Manser T. Teamwork and patient safety in dynamic domains of healthcare.
+10. Krage R, Zwaan L, Tjon Soei Len L, Kolenbrander MW, van Groeningen D, Loer SA. Relationship between non-technical skills and technical performance during cardiopulmonary resuscitation: does stress have an influence? *Emerg Med J*. 2017;34(11):728–733. doi:10.1136/emermed-2016-205754
+
+11. Reader TW, Flin R, Cuthbertson BH. Team leadership in the intensive care unit: the perspective of specialists. *Crit Care Med*. 2011;39(7):1683–1691. doi:10.1097/CCM.0b013e318218a4c7
+
+12. Manser T. Teamwork and patient safety in dynamic domains of healthcare: a review of the literature. *Acta Anaesthesiol Scand*. 2009;53(2):143–151. doi:10.1111/j.1399-6576.2008.01717.x
+
+13. Flin R, O'Connor P, Crichton M. *Safety at the Sharp End: A Guide to Non-Technical Skills*. Aldershot: Ashgate; 2008. ISBN 978-0-7546-4600-6.
 
 ---
 

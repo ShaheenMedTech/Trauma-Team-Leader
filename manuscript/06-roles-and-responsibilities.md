@@ -1522,18 +1522,24 @@ It is to ensure that the right tasks are performed at the right time.
 
 # References
 
-1. American College of Surgeons Committee on Trauma. Advanced Trauma Life Support (ATLS): Student Course Manual. Latest available edition.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
 
-2. European Resuscitation Council. European Resuscitation Council Guidelines. Latest available edition.
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
 
-3. National Institute for Health and Care Excellence. Major trauma: assessment and initial management. NICE guideline NG39.
+3. National Institute for Health and Care Excellence. *Major trauma: service delivery*. NICE guideline NG40. London: NICE; 17 February 2016. Available from: https://www.nice.org.uk/guidance/ng40
 
-4. National Institute for Health and Care Excellence. Major trauma: service delivery. NICE guideline NG40.
+4. Tiel Groenestege-Kreb D, van Maarseveen O, Leenen L. Trauma team. *Br J Anaesth*. 2014;113(2):258–265. doi:10.1093/bja/aeu236
 
-5. World Health Organization. Basic Emergency Care: Approach to the Acutely Ill and Injured.
+5. Driscoll PA, Vincent CA. Organizing an efficient trauma team. *Injury*. 1992;23(2):107–110. doi:10.1016/0020-1383(92)90043-R
 
-6. World Health Organization. Trauma care systems and emergency care guidance.
+6. Georgiou A, Lockey DJ. The performance and assessment of hospital trauma teams. *Scand J Trauma Resusc Emerg Med*. 2010;18:66. doi:10.1186/1757-7241-18-66
 
-7. Association of Anaesthetists. Guidelines and consensus statements relevant to major trauma and emergency airway management.
+7. Hughes KM, Benenson RS, Krichten AE, Clancy KD, Ryan JP, Hammond C. A crew resource management program tailored to trauma resuscitation improves team behavior and communication. *J Am Coll Surg*. 2014;219(3):545–551. doi:10.1016/j.jamcollsurg.2014.03.049
 
-8. Relevant contemporary peer-reviewed literature on trauma team performance, leadership, communication, human factors and non-technical skills.
+8. Härgestam M, Lindkvist M, Brulin C, Jacobsson M, Hultin M. Communication in interdisciplinary teams: exploring closed-loop communication during in situ trauma team training. *BMJ Open*. 2013;3(10):e003525. doi:10.1136/bmjopen-2013-003525
+
+9. Edmondson A. Psychological safety and learning behavior in work teams. *Adm Sci Q*. 1999;44(2):350–383. doi:10.2307/2666999
+
+10. Manser T. Teamwork and patient safety in dynamic domains of healthcare: a review of the literature. *Acta Anaesthesiol Scand*. 2009;53(2):143–151. doi:10.1111/j.1399-6576.2008.01717.x
+
+11. Flin R, O'Connor P, Crichton M. *Safety at the Sharp End: A Guide to Non-Technical Skills*. Aldershot: Ashgate; 2008. ISBN 978-0-7546-4600-6.

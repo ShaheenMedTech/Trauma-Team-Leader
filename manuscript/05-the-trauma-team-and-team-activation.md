@@ -1395,8 +1395,14 @@ Change the response as the clinical picture evolves.
 
 # References
 
-1. National Institute for Health and Care Excellence. Major trauma: service delivery. NICE Guideline NG40.
-2. American College of Surgeons Committee on Trauma. Resources for Optimal Care of the Injured Patient. 2022 Standards, revised July 2025.
-3. American College of Surgeons Committee on Trauma. National Guidelines for the Field Triage of Injured Patients. 2021.
-4. American College of Surgeons Trauma Quality Programs. Trauma Best Practices and Protocol Resources.
-5. American College of Surgeons Committee on Trauma. Trauma systems and performance improvement resources.
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: service delivery*. NICE guideline NG40. London: NICE; 17 February 2016. Available from: https://www.nice.org.uk/guidance/ng40
+
+3. American College of Surgeons Committee on Trauma. *Resources for Optimal Care of the Injured Patient: 2022 Standards* (released March 2022, revised July 2025). Chicago, IL: American College of Surgeons; 2025. Available from: https://www.facs.org/quality-programs/trauma/quality/verification-review-and-consultation-program/standards/
+
+4. Newgard CD, Fischer PE, Gestring M, Michaels HN, Jurkovich GJ, Lerner EB, et al. National guideline for the field triage of injured patients: recommendations of the National Expert Panel on Field Triage, 2021. *J Trauma Acute Care Surg*. 2022;93(2):e49–e60. doi:10.1097/TA.0000000000003627
+
+5. Tiel Groenestege-Kreb D, van Maarseveen O, Leenen L. Trauma team. *Br J Anaesth*. 2014;113(2):258–265. doi:10.1093/bja/aeu236
+
+6. Georgiou A, Lockey DJ. The performance and assessment of hospital trauma teams. *Scand J Trauma Resusc Emerg Med*. 2010;18:66. doi:10.1186/1757-7241-18-66

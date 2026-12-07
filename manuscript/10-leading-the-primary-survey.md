@@ -763,3 +763,25 @@ A typical mental model may look like:
        return to priorities
 
 ```
+
+## References
+
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. Hodgetts TJ, Mahoney PF, Russell MQ, Byers M. ABC to <C>ABC: redefining the military trauma paradigm. *Emerg Med J*. 2006;23(10):745–746. doi:10.1136/emj.2006.039610
+
+3. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+4. Tiel Groenestege-Kreb D, van Maarseveen O, Leenen L. Trauma team. *Br J Anaesth*. 2014;113(2):258–265. doi:10.1093/bja/aeu236
+
+5. Ford K, Menchine M, Burner E, Arora S, Inaba K, Demetriades D, et al. Leadership and teamwork in trauma and resuscitation. *West J Emerg Med*. 2016;17(5):549–556. doi:10.5811/westjem.2016.7.29812
+
+6. Härgestam M, Lindkvist M, Brulin C, Jacobsson M, Hultin M. Communication in interdisciplinary teams: exploring closed-loop communication during in situ trauma team training. *BMJ Open*. 2013;3(10):e003525. doi:10.1136/bmjopen-2013-003525
+
+7. El-Shafy IA, Delgado J, Akerman M, Bullaro F, Christopherson NAM, Prince JM. Closed-loop communication improves task completion in pediatric trauma resuscitation. *J Surg Educ*. 2018;75(1):58–64. doi:10.1016/j.jsurg.2017.06.025
+
+8. Lubbert PH, Kaasschieter EG, Hoorntje LE, Leenen LP. Video registration of trauma team performance in the emergency department: the results of a 2-year analysis in a level 1 trauma center. *J Trauma*. 2009;67(6):1412–1420. doi:10.1097/TA.0b013e31818d0e43
+
+9. Leeper WR, Leeper TJ, Vogt KN, Charyk-Stewart T, Gray DK, Parry NG. The role of trauma team leaders in missed injuries: does specialty matter? *J Trauma Acute Care Surg*. 2013;75(3):387–390. doi:10.1097/TA.0b013e31829cfa32
+
+10. Fernandez R, Rosenman ED, Olenick J, Misisco A, Brolliar SM, Chipman AK, et al. Simulation-based team leadership training improves team leadership during actual trauma resuscitations: a randomized controlled trial. *Crit Care Med*. 2020;48(1):73–82. doi:10.1097/CCM.0000000000004077
