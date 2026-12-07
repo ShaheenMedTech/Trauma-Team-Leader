@@ -4,7 +4,7 @@
 
 This appendix provides a structured template for handing over a major trauma patient from the resuscitation room to CT, the operating theatre, interventional radiology, intensive care or another hospital. It also includes the pre-transfer pause.
 
-It is based on Chapter 29 (Handover, Transfer, Complex Trauma, and Resource Constraints) and Chapter 22 (Communication and Closed-Loop Communication).
+It is based on Chapter 29 (Handover and Transfer) and Chapter 22 (Communication and Closed-Loop Communication).
 
 > **Do not tell the story in chronological order. Lead with what is most dangerous now.** *(Chapter 29)*
 
