@@ -1053,3 +1053,13 @@ The Trauma Team Leader must continuously integrate:
 - Definitive burn care and transfer should be considered early.
 - Reassessment remains essential throughout the patient's journey.
 - The Trauma Team Leader must anticipate deterioration rather than waiting for physiological collapse.
+
+## References
+
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. ISBI Practice Guidelines Committee; Ahuja RB, Gibran N, Greenhalgh D, Jeng J, Mackie D, Moghazy A, et al. ISBI Practice Guidelines for Burn Care. *Burns*. 2016;42(5):953–1021. doi:10.1016/j.burns.2016.05.013
+
+3. ISBI Practice Guidelines Committee; Allorto N, Atieh B, Bolgiani A, Chatterjee P, Cioffi W, Dziewulski P, et al. ISBI Practice Guidelines for Burn Care, Part 2. *Burns*. 2018;44(7):1617–1706. doi:10.1016/j.burns.2018.09.012
+
+4. Jeschke MG, van Baar ME, Choudhry MA, Chung KK, Gibran NS, Logsetty S. Burn injury. *Nat Rev Dis Primers*. 2020;6(1):11. doi:10.1038/s41572-020-0145-5

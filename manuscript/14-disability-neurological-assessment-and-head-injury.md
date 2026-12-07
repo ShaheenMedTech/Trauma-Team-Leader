@@ -1181,3 +1181,19 @@ The key principles of disability assessment in trauma are:
 - and anticipate the next step before the patient deteriorates further.
 
 > **Disability assessment is not the final step of the primary survey. It is a continuous process of recognising neurological change, protecting the injured brain, and directing the patient towards definitive care.**
+
+## References
+
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Head injury: assessment and early management*. NICE guideline NG232. London: NICE; 18 May 2023. Available from: https://www.nice.org.uk/guidance/ng232
+
+3. National Institute for Health and Care Excellence. *Spinal injury: assessment and initial management*. NICE guideline NG41. London: NICE; 17 February 2016 (minor update May 2021). Available from: https://www.nice.org.uk/guidance/ng41
+
+4. Carney N, Totten AM, O'Reilly C, Ullman JS, Hawryluk GW, Bell MJ, et al. Guidelines for the management of severe traumatic brain injury, fourth edition. *Neurosurgery*. 2017;80(1):6–15. doi:10.1227/NEU.0000000000001432
+
+5. CRASH-3 trial collaborators. Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury (CRASH-3): a randomised, placebo-controlled trial. *Lancet*. 2019;394(10210):1713–1723. doi:10.1016/S0140-6736(19)32233-0
+
+6. Teasdale G, Maas A, Lecky F, Manley G, Stocchetti N, Murray G. The Glasgow Coma Scale at 40 years: standing the test of time. *Lancet Neurol*. 2014;13(8):844–854. doi:10.1016/S1474-4422(14)70120-6
+
+7. Chesnut RM, Marshall LF, Klauber MR, Blunt BA, Baldwin N, Eisenberg HM, et al. The role of secondary brain injury in determining outcome from severe head injury. *J Trauma*. 1993;34(2):216–222. doi:10.1097/00005373-199302000-00006

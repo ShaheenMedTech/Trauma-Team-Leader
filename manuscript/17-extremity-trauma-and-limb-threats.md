@@ -1130,3 +1130,23 @@ The leader should not allow a diagnostic pathway to delay definitive treatment o
 - [ ] Imaging does not create avoidable delay
 - [ ] Reassessment plan established
 - [ ] Transfer and handover plan documented
+
+## References
+
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Fractures (complex): assessment and management*. NICE guideline NG37. London: NICE; 17 February 2016 (last updated 23 November 2022). Available from: https://www.nice.org.uk/guidance/ng37
+
+3. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+4. Kragh JF Jr, Walters TJ, Baer DG, Fox CJ, Wade CE, Salinas J, et al. Survival with emergency tourniquet use to stop bleeding in major limb trauma. *Ann Surg*. 2009;249(1):1–7. doi:10.1097/SLA.0b013e31818842ba
+
+5. British Orthopaedic Association, British Association of Plastic, Reconstructive and Aesthetic Surgeons. *BOAST: Open fractures*. London: BOA; December 2017. Available from: https://www.boa.ac.uk/standards-guidance/boasts/trauma-boasts.html
+
+6. British Orthopaedic Association. *BOAST: Diagnosis and management of compartment syndrome of the extremities*. London: BOA; updated July 2025. Available from: https://www.boa.ac.uk/standards-guidance/boasts/trauma-boasts.html
+
+7. British Orthopaedic Association. *BOAST: Diagnosis and management of arterial injuries associated with musculoskeletal trauma*. London: BOA; June 2026. Available from: https://www.boa.ac.uk/standards-guidance/boasts/trauma-boasts.html
+
+8. McQueen MM, Court-Brown CM. Compartment monitoring in tibial fractures: the pressure threshold for decompression. *J Bone Joint Surg Br*. 1996;78(1):99–104. doi:10.1302/0301-620X.78B1.0780099
+
+9. Feliciano DV, Moore FA, Moore EE, West MA, Davis JW, Cocanour CS, et al. Evaluation and management of peripheral vascular injury. Part 1. Western Trauma Association/critical decisions in trauma. *J Trauma*. 2011;70(6):1551–1556. doi:10.1097/TA.0b013e31821b5bdd

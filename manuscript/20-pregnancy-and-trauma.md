@@ -516,7 +516,7 @@ Current trauma guidance recommends consideration of Kleihauer-Betke testing in R
 
 Fetal assessment should occur early once a rapid maternal assessment and initial stabilisation have been achieved.
 
-The 2025 EAST systematic review and guideline suggests fetal assessment at the end of the primary survey after rapid maternal evaluation and stabilisation in trauma patients with viable pregnancies. :contentReference[oaicite:1]{index=1}
+The 2025 EAST systematic review and guideline suggests fetal assessment at the end of the primary survey after rapid maternal evaluation and stabilisation in trauma patients with viable pregnancies.
 
 The exact approach depends on:
 
@@ -546,7 +546,7 @@ The key principle is:
 
 In a viable pregnancy following significant trauma, continuous or prolonged cardiotocographic monitoring may be appropriate.
 
-The 2025 EAST guideline conditionally recommends a formal observation period of at least 4–6 hours in trauma patients with viable pregnancies. Monitoring should be extended when concerning clinical or fetal findings are present. :contentReference[oaicite:2]{index=2}
+The 2025 EAST guideline conditionally recommends a formal observation period of at least 4–6 hours in trauma patients with viable pregnancies. Monitoring should be extended when concerning clinical or fetal findings are present.
 
 Concerning findings include:
 
@@ -591,7 +591,7 @@ This is a critical leadership principle.
 
 If the mother may have a serious injury, failure to diagnose that injury can pose a greater risk to both mother and fetus than the radiation exposure associated with an appropriately performed diagnostic study.
 
-ACOG states that medically indicated radiography and CT should not be withheld solely because of pregnancy when these examinations are necessary for diagnosis and management. :contentReference[oaicite:3]{index=3}
+ACOG states that medically indicated radiography and CT should not be withheld solely because of pregnancy when these examinations are necessary for diagnosis and management.
 
 Therefore:
 
@@ -796,7 +796,7 @@ The key concept is:
 
 Resuscitative hysterotomy should be considered in a pregnant patient with traumatic cardiac arrest when the gestational age is sufficient for the gravid uterus to contribute significantly to aortocaval compression.
 
-The current EAST guideline conditionally recommends resuscitative hysterotomy as soon as possible in traumatic arrest with a viable pregnancy at approximately 20 weeks' gestation or greater. :contentReference[oaicite:4]{index=4}
+The current EAST guideline conditionally recommends resuscitative hysterotomy as soon as possible in traumatic arrest with a viable pregnancy at approximately 20 weeks' gestation or greater.
 
 The procedure should not be delayed while waiting for:
 
@@ -820,7 +820,7 @@ The important principle is:
 
 > **Once indicated, do not delay resuscitative hysterotomy.**
 
-The 2025 EAST guideline emphasises performing the procedure as soon as possible in the appropriate clinical context. :contentReference[oaicite:5]{index=5}
+The 2025 EAST guideline emphasises performing the procedure as soon as possible in the appropriate clinical context.
 
 Local protocols should define:
 
@@ -1406,3 +1406,21 @@ The successful trauma team does not manage the mother and fetus as competing pri
 It recognises that, in most traumatic emergencies:
 
 > **Saving the mother is the most immediate and effective way to save the fetus.**
+
+## References
+
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. Appelbaum RD, Yorkgitis BK, Rosen J, Butts CA, To JQ, Knight AW, et al. Trauma in pregnancy: a systematic review, meta-analysis, and practice management guideline from the Eastern Association for the Surgery of Trauma. *J Trauma Acute Care Surg*. 2025;99(2):298–309. doi:10.1097/TA.0000000000004661
+
+3. American College of Obstetricians and Gynecologists Committee on Obstetric Practice. Committee Opinion No. 723: Guidelines for diagnostic imaging during pregnancy and lactation. *Obstet Gynecol*. 2017;130(4):e210–e216. doi:10.1097/AOG.0000000000002355
+
+4. Chu J, Johnston TA, Geoghegan J; Royal College of Obstetricians and Gynaecologists. Maternal collapse in pregnancy and the puerperium: Green-top Guideline No. 56. *BJOG*. 2020;127(5):e14–e52. doi:10.1111/1471-0528.15995
+
+5. Jain V, Chari R, Maslovitz S, Farine D, Bujold E, Gagnon R, et al. Guidelines for the management of a pregnant trauma patient. *J Obstet Gynaecol Can*. 2015;37(6):553–571. doi:10.1016/S1701-2163(15)30232-2
+
+6. Lott C, Karageorgos V, Abelairas-Gómez C, Alfonzo A, Bierens J, Cantellow S, et al. European Resuscitation Council Guidelines 2025: Special circumstances in resuscitation. *Resuscitation*. 2025;215:110753. doi:10.1016/j.resuscitation.2025.110753
+
+7. Qureshi H, Massey E, Kirwan D, Davies T, Robson S, White J, et al. BCSH guideline for the use of anti-D immunoglobulin for the prevention of haemolytic disease of the fetus and newborn. *Transfus Med*. 2014;24(1):8–20. doi:10.1111/tme.12091
+
+8. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39

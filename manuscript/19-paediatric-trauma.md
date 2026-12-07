@@ -1123,3 +1123,21 @@ The Trauma Team Leader must therefore recognise the early signs of physiological
 - Communication with children and families is an important part of trauma leadership.
 - Specialist paediatric trauma input and transfer should be considered early when required.
 - Reassessment remains essential throughout the child's care.
+
+## References
+
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. National Institute for Health and Care Excellence. *Spinal injury: assessment and initial management*. NICE guideline NG41. London: NICE; 17 February 2016 (minor update May 2021). Available from: https://www.nice.org.uk/guidance/ng41
+
+4. National Institute for Health and Care Excellence. *Head injury: assessment and early management*. NICE guideline NG232. London: NICE; 18 May 2023. Available from: https://www.nice.org.uk/guidance/ng232
+
+5. Kuppermann N, Holmes JF, Dayan PS, Hoyle JD Jr, Atabaki SM, Holubkov R, et al. Identification of children at very low risk of clinically-important brain injuries after head trauma: a prospective cohort study. *Lancet*. 2009;374(9696):1160–1170. doi:10.1016/S0140-6736(09)61558-0
+
+6. Stanworth SJ, Dowling K, Curry N, Doughty H, Hunt BJ, Fraser L, et al. Haematological management of major haemorrhage: a British Society for Haematology Guideline. *Br J Haematol*. 2022;198(4):654–667. doi:10.1111/bjh.18275
+
+7. National Institute for Health and Care Excellence. *Child maltreatment: when to suspect maltreatment in under 18s*. Clinical guideline CG89. London: NICE; 2009 (last updated March 2026). Available from: https://www.nice.org.uk/guidance/cg89
+
+8. Djakow J, Turner NM, Skellett S, Buysse C, Cardona F, de Lucas N, et al. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215:110767. doi:10.1016/j.resuscitation.2025.110767

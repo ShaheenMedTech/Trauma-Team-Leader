@@ -668,3 +668,17 @@ The key principles of exposure and temperature control in trauma are:
 - and anticipate deterioration before significant hypothermia develops.
 
 > **Exposure is part of assessment, but temperature control is part of resuscitation.**
+
+## References
+
+1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
+
+2. National Institute for Health and Care Excellence. *Major trauma: assessment and initial management*. NICE guideline NG39. London: NICE; 17 February 2016 (minor update November 2020). Available from: https://www.nice.org.uk/guidance/ng39
+
+3. Rossaint R, Afshari A, Bouillon B, Cerny V, Cimpoesu D, Curry N, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. *Crit Care*. 2023;27(1):80. doi:10.1186/s13054-023-04327-7
+
+4. Wang HE, Callaway CW, Peitzman AB, Tisherman SA. Admission hypothermia and outcome after major trauma. *Crit Care Med*. 2005;33(6):1296–1301. doi:10.1097/01.CCM.0000165965.31895.80
+
+5. Perlman R, Callum J, Laflamme C, Tien H, Nascimento B, Beckett A, et al. A recommended early goal-directed management guideline for the prevention of hypothermia-related transfusion, morbidity, and mortality in severely injured trauma patients. *Crit Care*. 2016;20(1):107. doi:10.1186/s13054-016-1271-z
+
+6. Lott C, Karageorgos V, Abelairas-Gómez C, Alfonzo A, Bierens J, Cantellow S, et al. European Resuscitation Council Guidelines 2025: Special circumstances in resuscitation. *Resuscitation*. 2025;215:110753. doi:10.1016/j.resuscitation.2025.110753
