@@ -1,5 +1,7 @@
 # Chapter 3 — Primary Survey: <C>ABCDE
 
+---
+
 ## Clinical Scenario
 
 A 32-year-old man is brought to the resuscitation room following a high-speed road traffic collision.
@@ -25,6 +27,8 @@ However, the leader must also recognise that the primary survey is not simply a 
 
 It is a framework for identifying and treating immediately life-threatening problems while continuously reassessing the patient's response.
 
+---
+
 ## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
@@ -39,6 +43,8 @@ By the end of this chapter, the reader should be able to:
 8. Coordinate parallel assessment and intervention during the primary survey.
 9. Reassess the patient after major interventions and when physiology changes.
 10. Recognise when the primary survey should trigger escalation towards definitive management.
+
+---
 
 ## Key Concepts
 
@@ -115,9 +121,13 @@ After intervention, the leader should ask:
 
 If not, the working diagnosis and overall strategy should be reconsidered.
 
-## <C> Catastrophic Haemorrhage
+---
 
-### Why It Comes First
+## Practical Approach
+
+### <C> Catastrophic Haemorrhage
+
+#### Why It Comes First
 
 Major external or immediately recognisable haemorrhage can cause rapid cardiovascular collapse.
 
@@ -134,7 +144,7 @@ This may include:
 
 The precise intervention depends on the source and severity of bleeding.
 
-### Look Beyond External Bleeding
+#### Look Beyond External Bleeding
 
 The absence of obvious external haemorrhage does not exclude major blood loss.
 
@@ -155,15 +165,15 @@ Potential sources include the:
 - retroperitoneum;
 - and long bones or other injured tissues.
 
-### The Leader's Role
+#### The Leader's Role
 
 The Trauma Team Leader should ensure that suspected major haemorrhage is communicated clearly and that the required resources are activated early.
 
 The leader should also consider whether the patient is moving towards a need for definitive haemorrhage control rather than allowing diagnostic processes to create avoidable delay.
 
-## A — Airway and Cervical Spine
+### A — Airway and Cervical Spine
 
-### Immediate Airway Assessment
+#### Immediate Airway Assessment
 
 The first question is whether the patient can maintain a patent airway and protect it adequately.
 
@@ -179,7 +189,7 @@ The leader should look for:
 
 A patient who is speaking clearly currently has an apparently patent airway, but this does not guarantee that it will remain so.
 
-### Anticipate Airway Deterioration
+#### Anticipate Airway Deterioration
 
 Airway compromise may develop because of:
 
@@ -192,7 +202,7 @@ Airway compromise may develop because of:
 
 The team should therefore prepare appropriate airway equipment and expertise when deterioration is foreseeable.
 
-### Cervical Spine Considerations
+#### Cervical Spine Considerations
 
 Cervical spine protection should be integrated into the airway assessment according to the mechanism, clinical findings, and local trauma protocols.
 
@@ -200,15 +210,15 @@ The presence of suspected cervical spine injury should not prevent the team from
 
 The leader must balance protection of the cervical spine with the immediate need to maintain oxygenation and a patent airway.
 
-### When Airway Intervention Is Required
+#### When Airway Intervention Is Required
 
 The decision to secure the airway should be based on the patient's clinical condition, anticipated trajectory, and ability to maintain airway patency and adequate ventilation and oxygenation.
 
 The leader should ensure that appropriate expertise, equipment, monitoring, and a backup plan are available when advanced airway management is required.
 
-## B — Breathing
+### B — Breathing
 
-### Immediate Assessment
+#### Immediate Assessment
 
 The breathing assessment should rapidly identify immediately life-threatening thoracic conditions.
 
@@ -223,7 +233,7 @@ The leader should integrate:
 - tracheal position where relevant;
 - and overall clinical trajectory.
 
-### Life-Threatening Chest Problems
+#### Life-Threatening Chest Problems
 
 The team should actively consider conditions such as:
 
@@ -234,7 +244,7 @@ The team should actively consider conditions such as:
 
 When a life-threatening chest problem is sufficiently recognised clinically, treatment should not be unnecessarily delayed by investigations.
 
-### Response to Intervention
+#### Response to Intervention
 
 Following an intervention, the leader should reassess:
 
@@ -246,9 +256,9 @@ Following an intervention, the leader should reassess:
 
 Failure to improve should prompt reconsideration of the diagnosis, adequacy of treatment, and presence of another concurrent problem.
 
-## C — Circulation
+### C — Circulation
 
-### Assess Perfusion, Not Just Blood Pressure
+#### Assess Perfusion, Not Just Blood Pressure
 
 Circulatory assessment should include more than a single blood pressure measurement.
 
@@ -265,13 +275,13 @@ The leader should integrate:
 
 A preserved blood pressure does not exclude significant haemorrhage.
 
-### Search for the Source
+#### Search for the Source
 
 When haemorrhage is suspected, the team should actively consider the likely source rather than simply treating the physiological consequences.
 
 The mechanism and injury pattern should guide the search.
 
-### Reassessment
+#### Reassessment
 
 The response to resuscitation provides important information.
 
@@ -283,9 +293,9 @@ If the patient's physiology fails to improve as expected, the leader should ask:
 - Is another life-threatening problem present?
 - Does the patient require definitive haemorrhage control?
 
-## D — Disability
+### D — Disability
 
-### Focused Neurological Assessment
+#### Focused Neurological Assessment
 
 The disability assessment should rapidly establish the patient's neurological status and identify deterioration.
 
@@ -297,7 +307,7 @@ This includes assessment of:
 - glucose when indicated;
 - and changes from the previous neurological state.
 
-### Trend Matters
+#### Trend Matters
 
 A single neurological assessment is less informative than a trend.
 
@@ -305,9 +315,9 @@ A patient whose consciousness deteriorates during resuscitation requires immedia
 
 The leader should not assume that neurological deterioration is necessarily an isolated intracranial problem.
 
-## E — Exposure and Environmental Control
+### E — Exposure and Environmental Control
 
-### Complete the Assessment
+#### Complete the Assessment
 
 The patient should be adequately exposed to identify injuries that may otherwise remain hidden.
 
@@ -319,7 +329,7 @@ This may include examination of:
 - limbs;
 - and other areas that may be concealed by clothing.
 
-### Prevent Heat Loss
+#### Prevent Heat Loss
 
 Exposure must be balanced against the risk of hypothermia.
 
@@ -332,12 +342,25 @@ The team should actively minimise unnecessary heat loss through:
 
 Hypothermia is particularly important in patients with major haemorrhage and severe trauma.
 
-## Clinical Pearl
+### Reprioritisation During the Primary Survey
 
-> **The primary survey is not a race through A to E. It is a structured method for identifying the problems most likely to kill the patient and treating them before they become irreversible.**
+The order of priorities may change during resuscitation.
 
+For example, a patient initially requiring urgent attention to breathing may subsequently develop evidence of major haemorrhage.
 
-## Role of the Trauma Team Leader During <C>ABCDE
+Similarly, a patient with an apparently adequate airway may deteriorate as consciousness falls or facial swelling progresses.
+
+The leader should therefore continuously integrate:
+
+**Current findings → Intervention → Response → New trajectory**
+
+A change in trajectory should trigger reassessment rather than continuation of the original plan.
+
+---
+
+## Role of the Trauma Team Leader
+
+### Role of the Trauma Team Leader During <C>ABCDE
 
 The Trauma Team Leader is responsible for maintaining the overall clinical picture while individual team members perform focused assessments and interventions.
 
@@ -356,7 +379,7 @@ The leader should avoid becoming absorbed in a single procedure or diagnostic pr
 
 The primary survey is a team process, and the leader's value lies in coordinating the process rather than personally performing every component.
 
-### Maintain a Shared Mental Model
+#### Maintain a Shared Mental Model
 
 As the assessment progresses, the leader should periodically summarise the situation for the team.
 
@@ -375,7 +398,7 @@ For example:
 
 A shared mental model reduces ambiguity and helps the team understand both the current priorities and the anticipated next steps.
 
-### Reassess After Major Interventions
+#### Reassess After Major Interventions
 
 Every major intervention should be followed by an assessment of its effect.
 
@@ -390,67 +413,65 @@ If the response differs from expectation, the team should reconsider:
 - whether the intervention has introduced a new problem;
 - and whether another life-threatening condition is present.
 
-## Reprioritisation During the Primary Survey
+---
 
-The order of priorities may change during resuscitation.
+## Team Communication
 
-For example, a patient initially requiring urgent attention to breathing may subsequently develop evidence of major haemorrhage.
+*[Author note: this section is to be written.]*
 
-Similarly, a patient with an apparently adequate airway may deteriorate as consciousness falls or facial swelling progresses.
+---
 
-The leader should therefore continuously integrate:
+## Common Pitfalls
 
-**Current findings → Intervention → Response → New trajectory**
+### Common Errors During the Primary Survey
 
-A change in trajectory should trigger reassessment rather than continuation of the original plan.
-
-## Common Errors During the Primary Survey
-
-### Treating the Primary Survey as a Rigid Checklist
+#### Treating the Primary Survey as a Rigid Checklist
 
 A structured approach is valuable, but rigid progression through A to E can become dangerous if the patient's condition changes.
 
 The primary survey should remain dynamic.
 
-### Completing Assessment Before Treating
+#### Completing Assessment Before Treating
 
 A life-threatening problem should not be left untreated simply because the team has not yet completed the entire primary survey.
 
 Assessment and treatment should occur together.
 
-### Focusing on a Single Abnormality
+#### Focusing on a Single Abnormality
 
 One dramatic injury or abnormal observation should not obscure other potentially fatal problems.
 
 The leader should maintain a broad view of the patient.
 
-### Over-reliance on a Single Physiological Measurement
+#### Over-reliance on a Single Physiological Measurement
 
 A single blood pressure, oxygen saturation, or neurological assessment may provide an incomplete picture.
 
 Trends and response to intervention are often more informative.
 
-### Failure to Reassess
+#### Failure to Reassess
 
 An intervention is not the endpoint.
 
 Failure to reassess may result in continued treatment of a problem that has not actually been corrected.
 
-### Failure to Anticipate Deterioration
+#### Failure to Anticipate Deterioration
 
 The team should prepare for foreseeable deterioration rather than waiting for physiological collapse.
 
-### Poor Task Ownership
+#### Poor Task Ownership
 
 Important tasks should have identifiable owners.
 
 A general instruction to the room may result in nobody assuming responsibility.
 
-### Allowing Diagnostic Processes to Delay Definitive Care
+#### Allowing Diagnostic Processes to Delay Definitive Care
 
 Investigations should support clinical decision-making rather than become an endpoint.
 
 When the patient requires definitive intervention, the team should move towards it without unnecessary delay.
+
+---
 
 ## Case-Based Discussion
 
@@ -519,6 +540,8 @@ The leader must continuously coordinate:
 
 The sequence provides structure, but the patient's physiology determines what matters most at any given moment.
 
+---
+
 ## Key Takeaways
 
 1. **The primary survey is a structured framework for identifying and treating immediately life-threatening problems.**
@@ -534,6 +557,12 @@ The sequence provides structure, but the patient's physiology determines what ma
 11. **The leader should anticipate deterioration and prepare resources before they become urgently required.**
 12. **The primary survey should lead efficiently towards definitive treatment when life-threatening pathology requires it.**
 13. **The practical mental model is: Recognise → Prioritise → Delegate → Intervene → Reassess → Reprioritise → Anticipate → Definitive Care.**
+
+### Clinical Pearl
+
+> **The primary survey is not a race through A to E. It is a structured method for identifying the problems most likely to kill the patient and treating them before they become irreversible.**
+
+---
 
 ## References
 

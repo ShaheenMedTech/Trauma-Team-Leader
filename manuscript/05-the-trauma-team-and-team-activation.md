@@ -1,5 +1,7 @@
 # Chapter 5 — Trauma Team Activation
 
+---
+
 ## Clinical Scenario
 
 It is 02:15.
@@ -32,7 +34,7 @@ The trauma team leader must therefore treat activation criteria as a **safety sy
 
 ---
 
-# Learning Objectives
+## Learning Objectives
 
 By the end of this chapter, the reader should be able to:
 
@@ -51,7 +53,9 @@ By the end of this chapter, the reader should be able to:
 
 ---
 
-# 1. The Trauma Team as a Clinical System
+## Key Concepts
+
+### The Trauma Team as a Clinical System
 
 A trauma team is a multidisciplinary group of healthcare professionals assembled to assess and treat patients with major or potentially life-threatening trauma.
 
@@ -87,9 +91,7 @@ Its purpose is to increase the team's ability to:
 
 A high-performing trauma team should therefore be understood as a structured clinical system rather than a collection of individuals.
 
----
-
-# 2. Why Trauma Team Activation Exists
+### Why Trauma Team Activation Exists
 
 Major trauma is time-critical.
 
@@ -123,9 +125,7 @@ Therefore, trauma activation should not be viewed as a single binary event.
 
 It is better understood as a **graded mobilisation system**.
 
----
-
-# 3. Activation Is a System, Not a Telephone Call
+### Activation Is a System, Not a Telephone Call
 
 A trauma activation pathway usually contains several linked processes:
 
@@ -146,13 +146,11 @@ A weak system may have excellent clinicians but still perform poorly because inf
 
 A strong system reduces unnecessary delay before the patient reaches the resuscitation room.
 
----
-
-# 4. Trauma Activation Versus Field Triage
+### Trauma Activation Versus Field Triage
 
 These concepts are related but not identical.
 
-## Field Triage
+#### Field Triage
 
 Field triage helps determine:
 
@@ -162,7 +160,7 @@ Field triage helps determine:
 
 The 2021 ACS National Guideline for the Field Triage of Injured Patients is specifically designed to support prehospital destination decisions. ACS explicitly states that these guidelines should not be used directly as hospital trauma-team activation criteria. 
 
-## Hospital Trauma-Team Activation
+#### Hospital Trauma-Team Activation
 
 Hospital activation answers a different question:
 
@@ -177,9 +175,7 @@ The hospital may receive:
 
 The two systems should communicate with each other, but they should not be treated as interchangeable.
 
----
-
-# 5. The Principle of Anticipation
+### The Principle of Anticipation
 
 The trauma team leader should ask:
 
@@ -191,7 +187,7 @@ Then:
 
 For example:
 
-### Patient A
+#### Patient A
 
 High-speed collision, hypotension, suspected pelvic injury.
 
@@ -206,7 +202,7 @@ Possible needs:
 - operating theatre
 - interventional radiology
 
-### Patient B
+#### Patient B
 
 Penetrating neck injury with airway bleeding.
 
@@ -219,7 +215,7 @@ Possible needs:
 - operating theatre
 - blood products
 
-### Patient C
+#### Patient C
 
 Severe head injury with GCS 6.
 
@@ -234,9 +230,7 @@ Possible needs:
 
 The activation decision should therefore be based on **anticipated clinical needs**, not simply on the mechanism of injury.
 
----
-
-# 6. Activation Criteria
+### Activation Criteria
 
 Every trauma system should have locally agreed activation criteria.
 
@@ -255,7 +249,7 @@ There is no single universal list that should simply be copied into every hospit
 
 However, common triggers include:
 
-## Physiological compromise
+#### Physiological compromise
 
 Examples include:
 
@@ -272,9 +266,7 @@ Examples include:
 
 Physiological deterioration should generally carry greater weight than mechanism alone.
 
----
-
-# 7. High-Risk Injury Patterns
+### High-Risk Injury Patterns
 
 Certain injury patterns should prompt a high level of concern.
 
@@ -297,9 +289,7 @@ These examples should be interpreted according to local activation policy.
 
 The presence of one feature should not automatically replace clinical judgment.
 
----
-
-# 8. Mechanism of Injury
+### Mechanism of Injury
 
 Mechanism remains useful.
 
@@ -326,9 +316,7 @@ A patient with a dramatic mechanism may have limited injury.
 
 A patient with a seemingly minor mechanism may have catastrophic injury.
 
----
-
-# 9. Special Populations
+### Special Populations
 
 Some patients require a lower threshold for escalation because their physiology or injury pattern may be difficult to interpret.
 
@@ -350,15 +338,13 @@ The trauma team leader should ask:
 
 > "Could this patient's apparent stability be misleading?"
 
----
-
-# 10. Tiered Trauma Activation
+### Tiered Trauma Activation
 
 A useful trauma system may employ different levels of activation.
 
 For example:
 
-## Level 1 — Full Trauma Team Activation
+#### Level 1 — Full Trauma Team Activation
 
 Used when there is a high probability of immediate life-threatening injury or need for multiple simultaneous interventions.
 
@@ -380,7 +366,7 @@ The exact composition should follow local policy.
 
 ---
 
-## Level 2 — Modified Trauma Activation
+#### Level 2 — Modified Trauma Activation
 
 Used when serious injury is suspected but a full multidisciplinary response may not initially be necessary.
 
@@ -397,7 +383,7 @@ The team can then escalate rapidly if the patient deteriorates.
 
 ---
 
-## Specialty-Specific Activation
+#### Specialty-Specific Activation
 
 Some situations require immediate mobilisation of a particular service.
 
@@ -416,15 +402,68 @@ The principle is:
 
 > **Activate the resources required by the patient, not simply the resources traditionally associated with the trauma team.**
 
+### Performance Improvement
+
+Trauma activation should be reviewed as part of the trauma service's performance-improvement process.
+
+Useful questions include:
+
+#### Under-Triage
+
+- Which patients were not activated but subsequently required major intervention?
+- Were there delays?
+- Were activation criteria followed?
+- Was the pre-alert adequate?
+
+#### Over-Triage
+
+- Which activations resulted in no significant injury?
+- Was the activation appropriate based on information available at the time?
+- Could the activation criteria be improved?
+
+#### Process
+
+- Did the team arrive on time?
+- Was the trauma leader present?
+- Was blood available when required?
+- Were theatre and specialist services notified appropriately?
+- Were roles clear?
+- Were communication failures identified?
+
+ACS trauma standards emphasise structured trauma-system readiness and performance improvement, while trauma activation criteria should be reviewed regularly for effectiveness. 
+
+### The Activation System Should Be Locally Owned
+
+A textbook cannot provide a universal activation protocol for every hospital.
+
+The final activation criteria should reflect:
+
+- trauma centre designation
+- available specialists
+- operating theatre access
+- interventional radiology availability
+- blood bank capability
+- paediatric resources
+- transfer pathways
+- regional trauma network
+- staffing model
+- local governance
+
+The practical rule is:
+
+> **Use evidence to design the system, but use local governance to define the operational pathway.**
+
 ---
 
-# 11. The Trauma Team Leader's Role Before Arrival
+## Practical Approach
+
+### The Trauma Team Leader's Role Before Arrival
 
 Once activated, the trauma team leader should not simply wait for the patient.
 
 The leader should establish:
 
-### 1. What is coming?
+#### 1. What is coming?
 
 - age
 - sex
@@ -432,7 +471,7 @@ The leader should establish:
 - number of patients
 - estimated time of arrival
 
-### 2. How sick is the patient?
+#### 2. How sick is the patient?
 
 - airway
 - breathing
@@ -441,13 +480,13 @@ The leader should establish:
 - haemorrhage
 - interventions already performed
 
-### 3. What is likely to kill the patient first?
+#### 3. What is likely to kill the patient first?
 
 Think:
 
 > **What must we be ready to treat immediately?**
 
-### 4. What resources might be required?
+#### 4. What resources might be required?
 
 - blood
 - airway equipment
@@ -460,21 +499,19 @@ Think:
 - interventional radiology
 - specialist teams
 
-### 5. What is the contingency plan?
+#### 5. What is the contingency plan?
 
 Ask:
 
 > "If the patient arrives worse than described, what will we do?"
 
----
-
-# 12. The Pre-Alert
+### The Pre-Alert
 
 A useful pre-alert should be concise and structured.
 
 One practical format is:
 
-### ATMIST
+#### ATMIST
 
 **A — Age**
 
@@ -497,9 +534,7 @@ The receiving team should listen specifically for:
 - interventions already performed
 - estimated arrival time
 
----
-
-# 13. Do Not Let the Pre-Alert Become Noise
+### Do Not Let the Pre-Alert Become Noise
 
 Pre-alert information can become ineffective when too many details are transmitted without prioritisation.
 
@@ -520,13 +555,11 @@ This immediately suggests:
 
 The leader does not need the entire history before activating the team.
 
----
-
-# 14. The Five-Minute Preparation
+### The Five-Minute Preparation
 
 During the final minutes before arrival, the team should prepare the room.
 
-## Airway
+#### Airway
 
 Check:
 
@@ -539,7 +572,7 @@ Check:
 - capnography
 - surgical airway equipment
 
-## Breathing
+#### Breathing
 
 Prepare:
 
@@ -549,7 +582,7 @@ Prepare:
 - chest drains
 - ultrasound if available
 
-## Circulation
+#### Circulation
 
 Prepare:
 
@@ -562,7 +595,7 @@ Prepare:
 - haemostatic dressings
 - blood products according to local protocol
 
-## Disability
+#### Disability
 
 Prepare:
 
@@ -571,7 +604,7 @@ Prepare:
 - appropriate sedation and airway medications
 - temperature monitoring
 
-## Exposure
+#### Exposure
 
 Prepare:
 
@@ -581,9 +614,7 @@ Prepare:
 - fluid warming
 - temperature control
 
----
-
-# 15. Blood Bank Activation
+### Blood Bank Activation
 
 If major haemorrhage is suspected, the trauma team leader should ensure that the appropriate haemorrhage pathway is activated early.
 
@@ -605,9 +636,7 @@ The key principle is:
 
 NICE recommends that major trauma systems provide immediate access to haemorrhage-control pathways and supports a tiered trauma response with mobilisation of transfusion and other specialist services when required. 
 
----
-
-# 16. Operating Theatre and Interventional Radiology
+### Operating Theatre and Interventional Radiology
 
 Activation may need to extend beyond the emergency department.
 
@@ -626,9 +655,7 @@ The answer should not be discovered after twenty minutes of unsuccessful resusci
 
 It should be anticipated.
 
----
-
-# 17. Activation Does Not Mean Every Resource Must Arrive
+### Activation Does Not Mean Every Resource Must Arrive
 
 A common error is to interpret activation as a command for every available specialist to attend every patient.
 
@@ -647,54 +674,7 @@ The better principle is:
 
 This is one reason tiered activation systems are useful.
 
----
-
-# 18. Under-Triage
-
-Under-triage occurs when a patient who requires a higher level of trauma response does not receive it.
-
-Potential consequences include:
-
-- delayed airway management
-- delayed haemorrhage control
-- delayed blood products
-- delayed specialist intervention
-- delayed theatre access
-- delayed transfer to a trauma centre
-- increased risk of preventable deterioration
-
-The trauma team leader should be particularly cautious when:
-
-- physiology is abnormal
-- the patient is deteriorating
-- there is uncontrolled haemorrhage
-- the injury pattern is unclear
-- the patient cannot provide reliable history
-- multiple body regions may be injured
-
----
-
-# 19. Over-Triage
-
-Over-triage occurs when the trauma response is activated for a patient who ultimately does not have severe injury.
-
-Some degree of over-triage is expected in trauma systems.
-
-The alternative—attempting to eliminate all unnecessary activations—may increase under-triage.
-
-The goal is therefore not:
-
-> "Never activate unnecessarily."
-
-The goal is:
-
-> **Maintain an acceptable balance between under-triage and over-triage.**
-
-ACS emphasises that trauma activation criteria should be evidence-based and regularly reassessed for effectiveness. It also recognises that some patients who meet activation criteria will ultimately not have serious injuries. 
-
----
-
-# 20. The Activation Decision Should Be Reversible
+### The Activation Decision Should Be Reversible
 
 Activation is not a one-way decision.
 
@@ -721,9 +701,7 @@ Conversely:
 
 The activation level must immediately escalate.
 
----
-
-# 21. Escalation After Arrival
+### Escalation After Arrival
 
 The trauma team leader should have a low threshold for escalating the response when new information appears.
 
@@ -748,9 +726,7 @@ A useful command is:
 
 The escalation should be explicit.
 
----
-
-# 22. De-Escalation
+### De-Escalation
 
 De-escalation should also be explicit.
 
@@ -771,9 +747,7 @@ However:
 
 Clinical risk determines the response.
 
----
-
-# 23. Multiple Casualties
+### Multiple Casualties
 
 A major trauma activation system must also function when there is more than one patient.
 
@@ -795,9 +769,7 @@ Mass-casualty triage requires a separate system.
 
 The ACS field triage guidelines explicitly state that they are not designed for mass-casualty incidents. 
 
----
-
-# 24. Paediatric Trauma Activation
+### Paediatric Trauma Activation
 
 Children may require:
 
@@ -815,9 +787,7 @@ The activation pathway should therefore identify children early.
 
 A paediatric patient should not arrive before the team discovers that the equipment and personnel are inappropriate.
 
----
-
-# 25. Trauma in Pregnancy
+### Trauma in Pregnancy
 
 Pregnancy introduces additional considerations.
 
@@ -833,9 +803,7 @@ The maternal trauma response remains the priority.
 
 The activation system should ensure that obstetric expertise is mobilised when required rather than waiting for deterioration.
 
----
-
-# 26. Penetrating Trauma
+### Penetrating Trauma
 
 Penetrating trauma may require a different activation pattern from blunt trauma.
 
@@ -861,9 +829,147 @@ should trigger a different specialist response from:
 
 The word "penetrating" alone does not determine the exact activation level.
 
+### The Leader's Activation Checklist
+
+Before the patient arrives, ask:
+
+#### Patient
+
+- Who is coming?
+- How old?
+- What mechanism?
+- How many patients?
+- What is the ETA?
+
+#### Physiology
+
+- Blood pressure?
+- Heart rate?
+- Respiratory status?
+- GCS?
+- Oxygenation?
+- Evidence of shock?
+
+#### Injury
+
+- Airway?
+- Chest?
+- Abdomen?
+- Pelvis?
+- Head?
+- Spine?
+- Limbs?
+- Major haemorrhage?
+
+#### Resources
+
+- Full or modified activation?
+- Anaesthesia?
+- Surgery?
+- Blood bank?
+- Theatre?
+- Interventional radiology?
+- Neurosurgery?
+- Orthopaedics?
+- Obstetrics?
+- Paediatrics?
+
+#### Environment
+
+- Resuscitation bay ready?
+- Equipment checked?
+- Blood available?
+- Warming measures ready?
+- Imaging pathway ready?
+
+#### Contingency
+
+- What if the patient arrives worse?
+- Where will the patient go after resuscitation?
+- Who will make the next decision?
+
+### A Practical Mental Model
+
+A useful mental model is:
+
+#### ACTIVATE
+
+##### A — Assess the threat
+
+What is the mechanism?
+
+What is the physiology?
+
+What injuries are suspected?
+
+##### C — Choose the response
+
+Full?
+
+Modified?
+
+Specialty-specific?
+
+##### T — Tell the team
+
+Who needs to know?
+
+What do they need to prepare?
+
+##### I — Identify resources
+
+Blood?
+
+Airway?
+
+Theatre?
+
+IR?
+
+Specialists?
+
+##### V — Verify readiness
+
+Has the team arrived?
+
+Is equipment ready?
+
+Are critical services aware?
+
+##### A — Anticipate deterioration
+
+What if the patient arrives worse?
+
+##### T — Track the response
+
+Is the current activation level still appropriate?
+
+##### E — Escalate or de-escalate
+
+Change the response as the clinical picture evolves.
+
 ---
 
-# 27. The Trauma Team Leader Should Not Be the Sole Source of Information
+## Role of the Trauma Team Leader
+
+The trauma team leader should:
+
+1. Recognise the need for activation.
+2. Select the appropriate response level.
+3. Communicate the activation clearly.
+4. Ensure the resuscitation room is prepared.
+5. Anticipate likely interventions.
+6. Mobilise additional resources.
+7. Confirm that critical tasks have been completed.
+8. Reassess the patient continuously.
+9. Escalate when required.
+10. De-escalate when safe.
+11. Coordinate disposition planning.
+12. Participate in review of activation performance.
+
+The leader therefore manages **risk before diagnosis is complete**.
+
+### The Trauma Team Leader Should Not Be the Sole Source of Information
 
 Activation should be supported by multiple information channels.
 
@@ -893,7 +999,9 @@ Ask:
 
 ---
 
-# 28. Activation and Closed-Loop Communication
+## Team Communication
+
+### Activation and Closed-Loop Communication
 
 Activation commands should be closed-loop.
 
@@ -926,70 +1034,148 @@ The same principle applies to:
 
 ---
 
-# 29. The Leader's Activation Checklist
+## Common Pitfalls
 
-Before the patient arrives, ask:
+### Pitfall 1 — Waiting for the Patient to Arrive
 
-### Patient
+This wastes the pre-arrival period.
 
-- Who is coming?
-- How old?
-- What mechanism?
-- How many patients?
-- What is the ETA?
+#### Better approach
 
-### Physiology
-
-- Blood pressure?
-- Heart rate?
-- Respiratory status?
-- GCS?
-- Oxygenation?
-- Evidence of shock?
-
-### Injury
-
-- Airway?
-- Chest?
-- Abdomen?
-- Pelvis?
-- Head?
-- Spine?
-- Limbs?
-- Major haemorrhage?
-
-### Resources
-
-- Full or modified activation?
-- Anaesthesia?
-- Surgery?
-- Blood bank?
-- Theatre?
-- Interventional radiology?
-- Neurosurgery?
-- Orthopaedics?
-- Obstetrics?
-- Paediatrics?
-
-### Environment
-
-- Resuscitation bay ready?
-- Equipment checked?
-- Blood available?
-- Warming measures ready?
-- Imaging pathway ready?
-
-### Contingency
-
-- What if the patient arrives worse?
-- Where will the patient go after resuscitation?
-- Who will make the next decision?
+Use the pre-alert to prepare the team and resources.
 
 ---
 
-# 30. Case-Based Discussion
+### Pitfall 2 — Using Mechanism Alone
 
-## Case 1 — Obvious Full Activation
+A dramatic mechanism can create unnecessary activation.
+
+A seemingly minor mechanism can create dangerous reassurance.
+
+#### Better approach
+
+Integrate:
+
+- mechanism
+- physiology
+- injury pattern
+- patient factors
+- clinical judgment
+
+---
+
+### Pitfall 3 — Delaying Activation Until Diagnosis Is Certain
+
+Activation exists because diagnosis is often uncertain.
+
+#### Better approach
+
+Activate based on anticipated risk.
+
+---
+
+### Pitfall 4 — Treating Activation as Binary
+
+Full activation versus no activation is often an oversimplification.
+
+#### Better approach
+
+Use tiered activation where supported by the local system.
+
+---
+
+### Pitfall 5 — Failing to Escalate
+
+A patient may deteriorate after arrival.
+
+#### Better approach
+
+Continuously reassess the activation level.
+
+---
+
+### Pitfall 6 — Failing to De-Escalate
+
+An unnecessarily large team may create confusion.
+
+#### Better approach
+
+Stand down clearly when clinically appropriate.
+
+---
+
+### Pitfall 7 — Forgetting Supporting Services
+
+The emergency department may be ready while:
+
+- blood bank
+- theatre
+- radiology
+- interventional radiology
+- intensive care
+
+are unaware.
+
+#### Better approach
+
+Think beyond the resuscitation room.
+
+---
+
+### Pitfall 8 — Unclear Responsibility
+
+Everyone assumes someone else has made the call.
+
+#### Better approach
+
+Assign named tasks and use closed-loop communication.
+
+### Under-Triage
+
+Under-triage occurs when a patient who requires a higher level of trauma response does not receive it.
+
+Potential consequences include:
+
+- delayed airway management
+- delayed haemorrhage control
+- delayed blood products
+- delayed specialist intervention
+- delayed theatre access
+- delayed transfer to a trauma centre
+- increased risk of preventable deterioration
+
+The trauma team leader should be particularly cautious when:
+
+- physiology is abnormal
+- the patient is deteriorating
+- there is uncontrolled haemorrhage
+- the injury pattern is unclear
+- the patient cannot provide reliable history
+- multiple body regions may be injured
+
+### Over-Triage
+
+Over-triage occurs when the trauma response is activated for a patient who ultimately does not have severe injury.
+
+Some degree of over-triage is expected in trauma systems.
+
+The alternative—attempting to eliminate all unnecessary activations—may increase under-triage.
+
+The goal is therefore not:
+
+> "Never activate unnecessarily."
+
+The goal is:
+
+> **Maintain an acceptable balance between under-triage and over-triage.**
+
+ACS emphasises that trauma activation criteria should be evidence-based and regularly reassessed for effectiveness. It also recognises that some patients who meet activation criteria will ultimately not have serious injuries. 
+
+---
+
+## Case-Based Discussion
+
+### Case 1 — Obvious Full Activation
 
 A 24-year-old male is involved in a high-speed collision.
 
@@ -1001,7 +1187,7 @@ Pre-alert:
 - suspected pelvic fracture
 - ongoing external haemorrhage
 
-### Questions
+#### Questions
 
 1. Should the trauma team be activated?
 2. What additional services should be considered?
@@ -1009,7 +1195,7 @@ Pre-alert:
 4. Should blood products be anticipated?
 5. Where might the patient go after initial resuscitation?
 
-### Leadership approach
+#### Leadership approach
 
 This patient requires a high-level trauma response.
 
@@ -1024,9 +1210,7 @@ The leader should anticipate:
 
 The leader should not wait for the patient's arrival before mobilising critical resources.
 
----
-
-# 31. Case 2 — Dramatic Mechanism, Stable Patient
+### Case 2 — Dramatic Mechanism, Stable Patient
 
 A 28-year-old patient is involved in a high-speed collision.
 
@@ -1040,7 +1224,7 @@ The patient is:
 - SpO₂ 99%
 - no obvious major injury
 
-### Question
+#### Question
 
 Should this automatically result in full trauma activation?
 
@@ -1056,9 +1240,7 @@ Mechanism is important, but activation should incorporate:
 
 The patient may require a trauma response, but the level should reflect the actual risk.
 
----
-
-# 32. Case 3 — Apparently Minor Mechanism
+### Case 3 — Apparently Minor Mechanism
 
 An 82-year-old patient falls from standing height.
 
@@ -1082,9 +1264,7 @@ The leader should avoid anchoring on the phrase:
 
 Age, medication, physiological reserve, and neurological findings may substantially change the risk.
 
----
-
-# 33. Case 4 — Stable Penetrating Injury
+### Case 4 — Stable Penetrating Injury
 
 A patient presents with a single stab wound to the forearm.
 
@@ -1108,9 +1288,7 @@ However, the clinician must still assess:
 
 Activation should match the anticipated clinical need.
 
----
-
-# 34. Case 5 — The Activation That Must Escalate
+### Case 5 — The Activation That Must Escalate
 
 A patient arrives under a modified activation.
 
@@ -1137,243 +1315,7 @@ The initial activation level does not constrain the subsequent response.
 
 ---
 
-# 35. Common Pitfalls
-
-## Pitfall 1 — Waiting for the Patient to Arrive
-
-This wastes the pre-arrival period.
-
-### Better approach
-
-Use the pre-alert to prepare the team and resources.
-
----
-
-## Pitfall 2 — Using Mechanism Alone
-
-A dramatic mechanism can create unnecessary activation.
-
-A seemingly minor mechanism can create dangerous reassurance.
-
-### Better approach
-
-Integrate:
-
-- mechanism
-- physiology
-- injury pattern
-- patient factors
-- clinical judgment
-
----
-
-## Pitfall 3 — Delaying Activation Until Diagnosis Is Certain
-
-Activation exists because diagnosis is often uncertain.
-
-### Better approach
-
-Activate based on anticipated risk.
-
----
-
-## Pitfall 4 — Treating Activation as Binary
-
-Full activation versus no activation is often an oversimplification.
-
-### Better approach
-
-Use tiered activation where supported by the local system.
-
----
-
-## Pitfall 5 — Failing to Escalate
-
-A patient may deteriorate after arrival.
-
-### Better approach
-
-Continuously reassess the activation level.
-
----
-
-## Pitfall 6 — Failing to De-Escalate
-
-An unnecessarily large team may create confusion.
-
-### Better approach
-
-Stand down clearly when clinically appropriate.
-
----
-
-## Pitfall 7 — Forgetting Supporting Services
-
-The emergency department may be ready while:
-
-- blood bank
-- theatre
-- radiology
-- interventional radiology
-- intensive care
-
-are unaware.
-
-### Better approach
-
-Think beyond the resuscitation room.
-
----
-
-## Pitfall 8 — Unclear Responsibility
-
-Everyone assumes someone else has made the call.
-
-### Better approach
-
-Assign named tasks and use closed-loop communication.
-
----
-
-# 36. Performance Improvement
-
-Trauma activation should be reviewed as part of the trauma service's performance-improvement process.
-
-Useful questions include:
-
-### Under-Triage
-
-- Which patients were not activated but subsequently required major intervention?
-- Were there delays?
-- Were activation criteria followed?
-- Was the pre-alert adequate?
-
-### Over-Triage
-
-- Which activations resulted in no significant injury?
-- Was the activation appropriate based on information available at the time?
-- Could the activation criteria be improved?
-
-### Process
-
-- Did the team arrive on time?
-- Was the trauma leader present?
-- Was blood available when required?
-- Were theatre and specialist services notified appropriately?
-- Were roles clear?
-- Were communication failures identified?
-
-ACS trauma standards emphasise structured trauma-system readiness and performance improvement, while trauma activation criteria should be reviewed regularly for effectiveness. 
-
----
-
-# 37. The Activation System Should Be Locally Owned
-
-A textbook cannot provide a universal activation protocol for every hospital.
-
-The final activation criteria should reflect:
-
-- trauma centre designation
-- available specialists
-- operating theatre access
-- interventional radiology availability
-- blood bank capability
-- paediatric resources
-- transfer pathways
-- regional trauma network
-- staffing model
-- local governance
-
-The practical rule is:
-
-> **Use evidence to design the system, but use local governance to define the operational pathway.**
-
----
-
-# 38. Role of the Trauma Team Leader
-
-The trauma team leader should:
-
-1. Recognise the need for activation.
-2. Select the appropriate response level.
-3. Communicate the activation clearly.
-4. Ensure the resuscitation room is prepared.
-5. Anticipate likely interventions.
-6. Mobilise additional resources.
-7. Confirm that critical tasks have been completed.
-8. Reassess the patient continuously.
-9. Escalate when required.
-10. De-escalate when safe.
-11. Coordinate disposition planning.
-12. Participate in review of activation performance.
-
-The leader therefore manages **risk before diagnosis is complete**.
-
----
-
-# 39. A Practical Mental Model
-
-A useful mental model is:
-
-## ACTIVATE
-
-### A — Assess the threat
-
-What is the mechanism?
-
-What is the physiology?
-
-What injuries are suspected?
-
-### C — Choose the response
-
-Full?
-
-Modified?
-
-Specialty-specific?
-
-### T — Tell the team
-
-Who needs to know?
-
-What do they need to prepare?
-
-### I — Identify resources
-
-Blood?
-
-Airway?
-
-Theatre?
-
-IR?
-
-Specialists?
-
-### V — Verify readiness
-
-Has the team arrived?
-
-Is equipment ready?
-
-Are critical services aware?
-
-### A — Anticipate deterioration
-
-What if the patient arrives worse?
-
-### T — Track the response
-
-Is the current activation level still appropriate?
-
-### E — Escalate or de-escalate
-
-Change the response as the clinical picture evolves.
-
----
-
-# 40. Key Takeaways
+## Key Takeaways
 
 - Trauma activation is a **readiness system**, not merely a notification.
 - The purpose is to have the appropriate team and resources available before critical interventions are required.
@@ -1393,7 +1335,7 @@ Change the response as the clinical picture evolves.
 
 ---
 
-# References
+## References
 
 1. National Institute for Health and Care Excellence. Major trauma: service delivery. NICE Guideline NG40.
 2. American College of Surgeons Committee on Trauma. Resources for Optimal Care of the Injured Patient. 2022 Standards, revised July 2025.

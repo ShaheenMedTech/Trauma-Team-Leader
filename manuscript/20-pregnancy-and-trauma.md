@@ -1,5 +1,7 @@
 # Chapter 20 — Pregnancy and Trauma
 
+---
+
 ## Clinical Scenario
 
 A 29-year-old woman at approximately 30 weeks' gestation is brought to the trauma centre following a high-speed motor vehicle collision.
@@ -53,7 +55,7 @@ By the end of this chapter, the reader should be able to:
 
 ---
 
-## Key Concept
+## Key Concepts
 
 > **There is one resuscitation with two patients.**
 
@@ -75,9 +77,7 @@ At the same time, the team must recognise pregnancy-specific threats to the fetu
 
 The fetal condition therefore provides additional information about the mother's physiological state, but fetal assessment must not distract the team from maternal resuscitation.
 
----
-
-# Physiological Changes Relevant to Trauma
+### Physiological Changes Relevant to Trauma
 
 Pregnancy produces major physiological adaptations.
 
@@ -87,7 +87,7 @@ The Trauma Team Leader should understand these changes rather than relying exclu
 
 ---
 
-## Blood Volume
+#### Blood Volume
 
 Maternal plasma volume increases substantially during pregnancy.
 
@@ -121,7 +121,7 @@ as a combined picture rather than relying on a single parameter.
 
 ---
 
-## Cardiovascular Changes
+#### Cardiovascular Changes
 
 Cardiac output increases during pregnancy.
 
@@ -150,7 +150,7 @@ The Trauma Team Leader should therefore treat unexplained tachycardia seriously,
 
 ---
 
-## Respiratory Changes
+#### Respiratory Changes
 
 Pregnancy increases oxygen consumption.
 
@@ -174,7 +174,7 @@ Pregnancy is not a reason to postpone definitive airway management when it is cl
 
 ---
 
-## Gastrointestinal and Anatomical Changes
+#### Gastrointestinal and Anatomical Changes
 
 The enlarging uterus displaces abdominal organs.
 
@@ -193,9 +193,7 @@ These changes may affect:
 
 The uterus becomes increasingly vulnerable to direct trauma as pregnancy progresses.
 
----
-
-# Positioning and Aortocaval Compression
+### Positioning and Aortocaval Compression
 
 In later pregnancy, the enlarged uterus can compress the inferior vena cava and reduce venous return when the patient is supine.
 
@@ -219,9 +217,7 @@ If spinal precautions or other injuries require the patient to remain supine, ma
 
 The Trauma Team Leader should explicitly assign this task.
 
----
-
-# Maternal Resuscitation Comes First
+### Maternal Resuscitation Comes First
 
 The first priority remains the same:
 
@@ -229,7 +225,7 @@ The first priority remains the same:
 
 The primary survey should follow the established trauma sequence.
 
-### Airway
+#### Airway
 
 Assess and secure the airway when indicated.
 
@@ -244,7 +240,7 @@ Do not delay a necessary airway intervention because of concern about the fetus.
 
 ---
 
-### Breathing
+#### Breathing
 
 Assess:
 
@@ -259,7 +255,7 @@ Treat life-threatening chest injury according to standard trauma principles.
 
 ---
 
-### Circulation
+#### Circulation
 
 Assume significant haemorrhage when the mechanism and findings support it.
 
@@ -279,7 +275,7 @@ In some situations, the source of blood loss may not be immediately obvious.
 
 ---
 
-### Disability
+#### Disability
 
 Assess:
 
@@ -294,7 +290,7 @@ Do not attribute altered mental status to pregnancy.
 
 ---
 
-### Exposure
+#### Exposure
 
 Fully expose the patient while actively preventing hypothermia.
 
@@ -312,7 +308,9 @@ Maintain dignity and minimise unnecessary exposure.
 
 ---
 
-# The Seatbelt Sign
+## Practical Approach
+
+### The Seatbelt Sign
 
 A visible abdominal seatbelt mark after significant blunt trauma should increase suspicion for internal injury.
 
@@ -329,9 +327,7 @@ The absence of severe abdominal pain does not reliably exclude significant injur
 
 The Trauma Team Leader should therefore consider the mechanism, physical findings, physiological status, and imaging together.
 
----
-
-# Shock in Pregnancy
+### Shock in Pregnancy
 
 Shock should be treated aggressively.
 
@@ -350,9 +346,7 @@ Important warning signs include:
 
 The team should not wait for profound hypotension before activating a major haemorrhage response when the clinical picture indicates significant bleeding.
 
----
-
-# Haemorrhage Control
+### Haemorrhage Control
 
 The principles of haemorrhage control remain unchanged.
 
@@ -370,9 +364,7 @@ Potential interventions include:
 
 The presence of pregnancy should not delay life-saving haemorrhage control.
 
----
-
-# Blood Products
+### Blood Products
 
 Significant traumatic haemorrhage should be managed using an institutional major haemorrhage protocol.
 
@@ -391,9 +383,7 @@ The team should consider:
 
 The goal is restoration of effective maternal circulation and haemostasis.
 
----
-
-# Pelvic Trauma
+### Pelvic Trauma
 
 Pelvic trauma in pregnancy presents a particular challenge.
 
@@ -417,9 +407,7 @@ A pelvic binder may be appropriate for suspected unstable pelvic haemorrhage acc
 
 Its application should account for the pregnancy and uterine position while maintaining effective pelvic stabilisation.
 
----
-
-# Abdominal Trauma
+### Abdominal Trauma
 
 Abdominal trauma may cause:
 
@@ -439,9 +427,7 @@ Pain and tenderness may also be attributed incorrectly to pregnancy.
 
 The leader should therefore maintain a low threshold for appropriate imaging when significant injury is suspected.
 
----
-
-# Placental Abruption
+### Placental Abruption
 
 Placental abruption is one of the most important pregnancy-specific complications following trauma.
 
@@ -472,9 +458,7 @@ Therefore, the Trauma Team Leader should consider abruption whenever significant
 - fetal distress;
 - or unexplained maternal deterioration.
 
----
-
-# Uterine Rupture
+### Uterine Rupture
 
 Uterine rupture is uncommon but potentially catastrophic.
 
@@ -498,9 +482,7 @@ The diagnosis may be difficult in the severely injured patient.
 
 When suspected, urgent multidisciplinary management is required.
 
----
-
-# Fetomaternal Haemorrhage
+### Fetomaternal Haemorrhage
 
 Trauma can disrupt the maternal-fetal interface and allow fetal red cells to enter the maternal circulation.
 
@@ -510,9 +492,7 @@ The Trauma Team Leader should ensure that the appropriate laboratory and obstetr
 
 Current trauma guidance recommends consideration of Kleihauer-Betke testing in Rh-negative patients with suspected abdominal trauma to help guide RhD immunoglobulin dosing according to local obstetric protocols.
 
----
-
-# Fetal Assessment
+### Fetal Assessment
 
 Fetal assessment should occur early once a rapid maternal assessment and initial stabilisation have been achieved.
 
@@ -540,9 +520,7 @@ The key principle is:
 
 > **Fetal assessment complements maternal resuscitation; it does not replace it.**
 
----
-
-# Fetal Heart-Rate Monitoring
+### Fetal Heart-Rate Monitoring
 
 In a viable pregnancy following significant trauma, continuous or prolonged cardiotocographic monitoring may be appropriate.
 
@@ -560,9 +538,7 @@ Concerning findings include:
 
 The exact duration should follow current local obstetric and trauma protocols.
 
----
-
-# Ultrasound
+### Ultrasound
 
 Ultrasound can provide useful information about:
 
@@ -581,9 +557,7 @@ Ultrasound should therefore be interpreted within the complete clinical picture.
 
 It should not be used as a reason to avoid definitive imaging when maternal injury is suspected.
 
----
-
-# Diagnostic Imaging
+### Diagnostic Imaging
 
 Pregnancy should not automatically prevent clinically indicated imaging.
 
@@ -597,9 +571,7 @@ Therefore:
 
 > **Do not allow fear of radiation to create a diagnostic delay that places the mother and fetus at greater risk.**
 
----
-
-# Choosing Imaging
+### Choosing Imaging
 
 Imaging should answer a clinical question.
 
@@ -625,9 +597,7 @@ The choice should be based on:
 
 Ultrasound and MRI do not use ionising radiation, but they are not substitutes for CT when CT is the appropriate test for a potentially life-threatening traumatic injury.
 
----
-
-# CT in Pregnancy
+### CT in Pregnancy
 
 CT may be necessary in significant trauma.
 
@@ -649,9 +619,7 @@ rather than:
 
 > **Can we avoid CT because the patient is pregnant?**
 
----
-
-# MRI
+### MRI
 
 MRI may be useful when it can answer a relevant clinical question without delaying urgent treatment.
 
@@ -664,27 +632,7 @@ However, MRI may be impractical in unstable trauma patients because of:
 
 The patient's physiology and the urgency of diagnosis remain decisive.
 
----
-
-# Diagnostic Imaging: Leadership Principle
-
-The Trauma Team Leader should actively prevent two opposite errors.
-
-### Error 1: Over-imaging
-
-Ordering investigations without a clinical question creates delay, radiation exposure, transport risk, and resource use.
-
-### Error 2: Under-imaging
-
-Avoiding clinically necessary imaging because of pregnancy may result in missed maternal injury.
-
-The correct approach is:
-
-> **Use the investigation that provides the information required to make the next important clinical decision.**
-
----
-
-# Obstetric Consultation
+### Obstetric Consultation
 
 Significant trauma during pregnancy should trigger early communication with obstetric services.
 
@@ -706,34 +654,7 @@ The presence of multiple specialties should not result in diffusion of responsib
 
 One clinician must remain clearly responsible for overall trauma leadership.
 
----
-
-# The Trauma Team Leader's Role
-
-The Trauma Team Leader should establish:
-
-1. Who is leading maternal resuscitation.
-2. Who is responsible for airway management.
-3. Who is responsible for circulation and haemorrhage control.
-4. Who is obtaining fetal assessment.
-5. Who is coordinating obstetric input.
-6. What imaging is required.
-7. What definitive treatment may be needed.
-8. Where the patient should go next.
-
-Possible destinations include:
-
-- CT;
-- operating theatre;
-- interventional radiology;
-- obstetric theatre;
-- intensive care;
-- high-dependency care;
-- or transfer to a higher-level trauma centre.
-
----
-
-# Maternal and Fetal Priorities
+### Maternal and Fetal Priorities
 
 At times, maternal and fetal priorities may appear to conflict.
 
@@ -750,9 +671,7 @@ Examples include:
 
 In each situation, stabilisation of the mother is the primary intervention for both patients.
 
----
-
-# When Maternal Condition Is Unstable
+### When Maternal Condition Is Unstable
 
 If the patient remains unstable:
 
@@ -771,9 +690,7 @@ Do not delay life-saving treatment for:
 - non-essential laboratory testing;
 - or routine fetal assessment.
 
----
-
-# Maternal Cardiac Arrest
+### Maternal Cardiac Arrest
 
 Maternal cardiac arrest is a special circumstance.
 
@@ -790,9 +707,7 @@ The key concept is:
 
 > **Resuscitative hysterotomy is primarily a maternal resuscitation procedure that may also provide fetal benefit.**
 
----
-
-# Resuscitative Hysterotomy
+### Resuscitative Hysterotomy
 
 Resuscitative hysterotomy should be considered in a pregnant patient with traumatic cardiac arrest when the gestational age is sufficient for the gravid uterus to contribute significantly to aortocaval compression.
 
@@ -808,9 +723,7 @@ The procedure should not be delayed while waiting for:
 
 The trauma team should recognise the need early and activate the appropriate personnel and equipment.
 
----
-
-# The Four-Minute Concept
+### The Four-Minute Concept
 
 Historically, resuscitative hysterotomy has been taught using the concept of initiating the procedure within approximately 4 minutes of maternal arrest when indicated.
 
@@ -831,39 +744,37 @@ Local protocols should define:
 - neonatal response;
 - and location of emergency equipment.
 
----
-
-# Maternal Cardiac Arrest: Team Organisation
+### Maternal Cardiac Arrest: Team Organisation
 
 The Trauma Team Leader should immediately assign roles.
 
 For example:
 
-### Team Leader
+#### Team Leader
 
 Coordinates the resuscitation and decision-making.
 
-### Airway Lead
+#### Airway Lead
 
 Manages oxygenation and airway.
 
-### CPR Lead
+#### CPR Lead
 
 Coordinates high-quality chest compressions.
 
-### Circulation Lead
+#### Circulation Lead
 
 Manages vascular access, blood products, and reversible causes.
 
-### Obstetric Lead
+#### Obstetric Lead
 
 Prepares for and performs resuscitative hysterotomy when indicated.
 
-### Neonatal Lead
+#### Neonatal Lead
 
 Prepares for immediate neonatal resuscitation.
 
-### Recorder
+#### Recorder
 
 Documents:
 
@@ -876,9 +787,7 @@ Documents:
 
 Clear role allocation prevents delay.
 
----
-
-# Trauma in Pregnancy: Special Mechanisms
+### Trauma in Pregnancy: Special Mechanisms
 
 The Trauma Team Leader should consider:
 
@@ -896,9 +805,7 @@ Mechanism should guide the search for injury.
 
 Pregnancy does not protect against standard trauma pathology.
 
----
-
-# Road Traffic Collision
+### Road Traffic Collision
 
 Important considerations include:
 
@@ -916,9 +823,7 @@ The leader should obtain pre-hospital information whenever possible.
 
 A apparently minor collision does not necessarily imply minor injury.
 
----
-
-# Penetrating Trauma
+### Penetrating Trauma
 
 Penetrating trauma requires standard trauma assessment with consideration of the altered anatomy of pregnancy.
 
@@ -937,9 +842,7 @@ The enlarged uterus may alter the organs at risk.
 
 Management should be based on maternal physiology and suspected injury rather than pregnancy alone.
 
----
-
-# Burns and Pregnancy
+### Burns and Pregnancy
 
 Burns in pregnancy require simultaneous maternal resuscitation and pregnancy-specific assessment.
 
@@ -958,9 +861,7 @@ Carbon monoxide exposure is particularly important because fetal clearance may l
 
 Appropriate oxygen therapy and definitive burn management should not be delayed.
 
----
-
-# Trauma-Induced Preterm Labour
+### Trauma-Induced Preterm Labour
 
 Trauma may precipitate uterine contractions and premature labour.
 
@@ -976,9 +877,7 @@ Management should be coordinated with obstetric services.
 
 The trauma team should continue to focus on maternal injury while obstetric management proceeds in parallel.
 
----
-
-# Vaginal Bleeding
+### Vaginal Bleeding
 
 Vaginal bleeding after trauma should never be dismissed.
 
@@ -995,9 +894,7 @@ The amount of visible blood does not necessarily represent total blood loss.
 
 Concealed bleeding remains possible.
 
----
-
-# Abdominal Examination
+### Abdominal Examination
 
 The abdominal examination should assess:
 
@@ -1016,9 +913,7 @@ However, repeated examinations should be purposeful.
 
 The team should not use serial examination as a reason to delay appropriate imaging or definitive treatment.
 
----
-
-# Reassessment
+### Reassessment
 
 Pregnant trauma patients require repeated assessment.
 
@@ -1037,9 +932,7 @@ Reassessment should include:
 
 A previously reassuring assessment does not guarantee continued stability.
 
----
-
-# Disposition
+### Disposition
 
 The destination should reflect the patient's actual clinical needs.
 
@@ -1058,9 +951,7 @@ The decision should be made early.
 
 The leader should avoid allowing the patient to remain in the emergency department simply because no single service has assumed responsibility.
 
----
-
-# Transfer
+### Transfer
 
 Transfer may be required when the current facility lacks:
 
@@ -1089,9 +980,7 @@ The sending team should communicate:
 - procedures performed;
 - and anticipated interventions.
 
----
-
-# Discharge After Minor Trauma
+### Discharge After Minor Trauma
 
 A pregnant patient who appears well after trauma may still require observation depending on:
 
@@ -1114,112 +1003,11 @@ Before discharge, the team should ensure:
 
 The threshold for reassessment should remain low if symptoms develop later.
 
----
-
-# Common Cognitive Errors
-
-## Error 1: Treating the Fetus Instead of the Mother
-
-Fetal distress may trigger intense attention to the fetal monitor.
-
-However, maternal hypoxia or hypotension may be the underlying cause.
-
-**Correction:**
-
-Return to maternal physiology.
-
----
-
-## Error 2: Assuming Normal Blood Pressure Means No Major Haemorrhage
-
-Pregnancy provides increased circulating volume.
-
-**Correction:**
-
-Interpret the entire physiological picture.
-
----
-
-## Error 3: Avoiding CT Because of Pregnancy
-
-This may lead to missed maternal injury.
-
-**Correction:**
-
-Use clinically indicated imaging.
-
----
-
-## Error 4: Assuming No Vaginal Bleeding Means No Placental Abruption
-
-Abruption can be concealed.
-
-**Correction:**
-
-Consider uterine tenderness, contractions, fetal abnormalities, and maternal physiology.
-
----
-
-## Error 5: Allowing Obstetric Assessment to Delay Trauma Resuscitation
-
-**Correction:**
-
-Run maternal resuscitation and obstetric assessment in parallel.
-
----
-
-## Error 6: Assuming the Fetal Heart Rate Is a Maternal Vital Sign
-
-The fetal heart rate provides important information but does not replace maternal assessment.
-
-**Correction:**
-
-Treat maternal physiology independently.
-
----
-
-## Error 7: Delaying Resuscitative Hysterotomy
-
-Waiting for additional confirmation can cost valuable time.
-
-**Correction:**
-
-Recognise maternal arrest early and activate the appropriate pathway immediately.
-
----
-
-## Error 8: Forgetting Aortocaval Compression
-
-Prolonged supine positioning can worsen venous return in later pregnancy.
-
-**Correction:**
-
-Use appropriate uterine displacement while maintaining trauma priorities.
-
----
-
-## Error 9: Focusing Only on the Abdomen
-
-Pregnancy does not protect the patient from:
-
-- traumatic brain injury;
-- chest trauma;
-- pelvic injury;
-- limb trauma;
-- vascular injury;
-- or spinal injury.
-
-**Correction:**
-
-Complete the trauma assessment.
-
----
-
-# Trauma Team Leader Checklist
+### Trauma Team Leader Checklist
 
 When a pregnant trauma patient arrives, the leader should ask:
 
-### Maternal
+#### Maternal
 
 - Is the airway secure?
 - Is oxygenation adequate?
@@ -1231,7 +1019,7 @@ When a pregnant trauma patient arrives, the leader should ask:
 - Is pelvic injury suspected?
 - Is the patient deteriorating?
 
-### Pregnancy
+#### Pregnancy
 
 - What is the gestational age?
 - Is the pregnancy viable?
@@ -1243,7 +1031,7 @@ When a pregnant trauma patient arrives, the leader should ask:
 - Does the patient require cardiotocographic monitoring?
 - Is obstetric consultation required?
 
-### Investigation
+#### Investigation
 
 - What injury am I trying to diagnose?
 - Will the investigation change management?
@@ -1251,7 +1039,7 @@ When a pregnant trauma patient arrives, the leader should ask:
 - Could ultrasound or MRI answer the question?
 - Am I delaying definitive treatment?
 
-### Definitive pathway
+#### Definitive pathway
 
 - Does the patient require theatre?
 - Interventional radiology?
@@ -1262,7 +1050,48 @@ When a pregnant trauma patient arrives, the leader should ask:
 
 ---
 
-# Leadership Framework
+## Role of the Trauma Team Leader
+
+### Diagnostic Imaging: Leadership Principle
+
+The Trauma Team Leader should actively prevent two opposite errors.
+
+#### Error 1: Over-imaging
+
+Ordering investigations without a clinical question creates delay, radiation exposure, transport risk, and resource use.
+
+#### Error 2: Under-imaging
+
+Avoiding clinically necessary imaging because of pregnancy may result in missed maternal injury.
+
+The correct approach is:
+
+> **Use the investigation that provides the information required to make the next important clinical decision.**
+
+### The Trauma Team Leader's Role
+
+The Trauma Team Leader should establish:
+
+1. Who is leading maternal resuscitation.
+2. Who is responsible for airway management.
+3. Who is responsible for circulation and haemorrhage control.
+4. Who is obtaining fetal assessment.
+5. Who is coordinating obstetric input.
+6. What imaging is required.
+7. What definitive treatment may be needed.
+8. Where the patient should go next.
+
+Possible destinations include:
+
+- CT;
+- operating theatre;
+- interventional radiology;
+- obstetric theatre;
+- intensive care;
+- high-dependency care;
+- or transfer to a higher-level trauma centre.
+
+### Leadership Framework
 
 The Trauma Team Leader should think in five simultaneous domains:
 
@@ -1298,7 +1127,116 @@ This can be summarised as:
 
 ---
 
-# Clinical Scenario: Revisited
+## Team Communication
+
+*[Author note: this section is to be written.]*
+
+---
+
+## Common Pitfalls
+
+### Common Cognitive Errors
+
+#### Error 1: Treating the Fetus Instead of the Mother
+
+Fetal distress may trigger intense attention to the fetal monitor.
+
+However, maternal hypoxia or hypotension may be the underlying cause.
+
+**Correction:**
+
+Return to maternal physiology.
+
+---
+
+#### Error 2: Assuming Normal Blood Pressure Means No Major Haemorrhage
+
+Pregnancy provides increased circulating volume.
+
+**Correction:**
+
+Interpret the entire physiological picture.
+
+---
+
+#### Error 3: Avoiding CT Because of Pregnancy
+
+This may lead to missed maternal injury.
+
+**Correction:**
+
+Use clinically indicated imaging.
+
+---
+
+#### Error 4: Assuming No Vaginal Bleeding Means No Placental Abruption
+
+Abruption can be concealed.
+
+**Correction:**
+
+Consider uterine tenderness, contractions, fetal abnormalities, and maternal physiology.
+
+---
+
+#### Error 5: Allowing Obstetric Assessment to Delay Trauma Resuscitation
+
+**Correction:**
+
+Run maternal resuscitation and obstetric assessment in parallel.
+
+---
+
+#### Error 6: Assuming the Fetal Heart Rate Is a Maternal Vital Sign
+
+The fetal heart rate provides important information but does not replace maternal assessment.
+
+**Correction:**
+
+Treat maternal physiology independently.
+
+---
+
+#### Error 7: Delaying Resuscitative Hysterotomy
+
+Waiting for additional confirmation can cost valuable time.
+
+**Correction:**
+
+Recognise maternal arrest early and activate the appropriate pathway immediately.
+
+---
+
+#### Error 8: Forgetting Aortocaval Compression
+
+Prolonged supine positioning can worsen venous return in later pregnancy.
+
+**Correction:**
+
+Use appropriate uterine displacement while maintaining trauma priorities.
+
+---
+
+#### Error 9: Focusing Only on the Abdomen
+
+Pregnancy does not protect the patient from:
+
+- traumatic brain injury;
+- chest trauma;
+- pelvic injury;
+- limb trauma;
+- vascular injury;
+- or spinal injury.
+
+**Correction:**
+
+Complete the trauma assessment.
+
+---
+
+## Case-Based Discussion
+
+### Clinical Scenario: Revisited
 
 The 29-year-old woman remains tachycardic with borderline blood pressure.
 
@@ -1344,27 +1282,7 @@ It was recognising that pregnancy changes the context of trauma without changing
 
 ---
 
-# Clinical Pearl
-
-> **In the injured pregnant patient, the best initial treatment for the fetus is effective resuscitation of the mother.**
-
-Pregnancy should trigger additional vigilance, not diagnostic paralysis.
-
-The Trauma Team Leader must simultaneously protect:
-
-- maternal oxygenation;
-- maternal circulation;
-- haemorrhage control;
-- fetal wellbeing;
-- and the pathway to definitive treatment.
-
-The correct approach is not to choose between mother and fetus.
-
-It is to optimise maternal survival while identifying and treating pregnancy-specific threats as early as possible.
-
----
-
-# Key Takeaways
+## Key Takeaways
 
 1. Pregnancy does not change the fundamental priorities of trauma resuscitation.
 2. Maternal resuscitation is the first priority.
@@ -1387,9 +1305,25 @@ It is to optimise maternal survival while identifying and treating pregnancy-spe
 19. Fetal monitoring should never replace maternal reassessment.
 20. The endpoint of trauma assessment is definitive treatment, not completion of a checklist.
 
----
+### Clinical Pearl
 
-# Final Leadership Principle
+> **In the injured pregnant patient, the best initial treatment for the fetus is effective resuscitation of the mother.**
+
+Pregnancy should trigger additional vigilance, not diagnostic paralysis.
+
+The Trauma Team Leader must simultaneously protect:
+
+- maternal oxygenation;
+- maternal circulation;
+- haemorrhage control;
+- fetal wellbeing;
+- and the pathway to definitive treatment.
+
+The correct approach is not to choose between mother and fetus.
+
+It is to optimise maternal survival while identifying and treating pregnancy-specific threats as early as possible.
+
+### Final Leadership Principle
 
 > **Pregnancy creates two interdependent patients, but one immediate resuscitation priority: restore and maintain the mother's oxygenation, circulation, and survival.**
 
@@ -1406,3 +1340,9 @@ The successful trauma team does not manage the mother and fetus as competing pri
 It recognises that, in most traumatic emergencies:
 
 > **Saving the mother is the most immediate and effective way to save the fetus.**
+
+---
+
+## References
+
+References will be added and verified during the evidence-review stage of the manuscript.

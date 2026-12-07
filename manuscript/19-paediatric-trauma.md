@@ -1,5 +1,7 @@
 # Chapter 19 — Paediatric Trauma
 
+---
+
 ## Clinical Scenario
 
 A 7-year-old child is brought to the resuscitation room following a high-speed road traffic collision.
@@ -105,9 +107,11 @@ The team should avoid applying adult thresholds automatically to children.
 
 ---
 
-## The Paediatric Trauma Team
+## Practical Approach
 
-### Preparation
+### The Paediatric Trauma Team
+
+#### Preparation
 
 Before the child's arrival, the leader should ensure that the team is prepared for:
 
@@ -127,7 +131,7 @@ If an accurate weight is unavailable, an appropriate validated weight-estimation
 
 ---
 
-### Equipment
+#### Equipment
 
 Equipment should be appropriate for the child's:
 
@@ -141,9 +145,7 @@ A major source of avoidable error is using equipment or medication doses without
 
 The leader should ensure that critical calculations are checked.
 
----
-
-## Primary Survey
+### Primary Survey
 
 The paediatric trauma patient should be assessed using the same fundamental priorities:
 
@@ -151,11 +153,9 @@ The paediatric trauma patient should be assessed using the same fundamental prio
 
 However, the interpretation and management must be adapted to the child's physiology and anatomy.
 
----
+### <C> Catastrophic Haemorrhage
 
-# <C> Catastrophic Haemorrhage
-
-### Identify Major Bleeding
+#### Identify Major Bleeding
 
 The first priority remains identification and control of catastrophic haemorrhage.
 
@@ -173,7 +173,7 @@ Direct pressure and appropriate haemorrhage-control measures should be applied i
 
 ---
 
-### Internal Haemorrhage
+#### Internal Haemorrhage
 
 Children may lose a significant volume of blood internally before obvious external signs develop.
 
@@ -191,7 +191,7 @@ A child involved in high-energy trauma should not be considered stable simply be
 
 ---
 
-### Paediatric Blood Volume
+#### Paediatric Blood Volume
 
 Children have a smaller absolute circulating blood volume than adults.
 
@@ -204,11 +204,9 @@ This is why apparently small amounts of blood loss should be interpreted in rela
 - estimated circulating volume;
 - and physiological response.
 
----
+### A — Airway
 
-## A — Airway
-
-### Airway Anatomy
+#### Airway Anatomy
 
 The paediatric airway differs from the adult airway.
 
@@ -223,7 +221,7 @@ Small changes in airway calibre may therefore produce significant increases in a
 
 ---
 
-### Airway Assessment
+#### Airway Assessment
 
 The leader should assess:
 
@@ -241,7 +239,7 @@ A child who is crying or speaking effectively currently has evidence of airway p
 
 ---
 
-### Cervical Spine
+#### Cervical Spine
 
 The mechanism should determine concern for cervical spine injury.
 
@@ -256,7 +254,7 @@ The leader should ensure that cervical spine protection does not compromise:
 
 ---
 
-### Airway Obstruction
+#### Airway Obstruction
 
 Children may deteriorate rapidly from:
 
@@ -271,7 +269,7 @@ The leader should anticipate deterioration rather than waiting for complete obst
 
 ---
 
-### Advanced Airway Management
+#### Advanced Airway Management
 
 If advanced airway management is required, the team should ensure:
 
@@ -286,11 +284,9 @@ Paediatric airway management should follow local specialist protocols.
 
 The leader should ensure that weight-based medication calculations are checked before administration.
 
----
+### B — Breathing
 
-# B — Breathing
-
-### Respiratory Physiology
+#### Respiratory Physiology
 
 Children generally have higher metabolic oxygen requirements than adults.
 
@@ -307,7 +303,7 @@ The leader should pay particular attention to:
 
 ---
 
-### Chest Injury
+#### Chest Injury
 
 Important thoracic injuries include:
 
@@ -323,7 +319,7 @@ The relative flexibility of the paediatric chest wall may allow substantial ener
 
 ---
 
-### Tension Pneumothorax
+#### Tension Pneumothorax
 
 A child with:
 
@@ -338,7 +334,7 @@ When the diagnosis is sufficiently likely clinically, treatment should not be de
 
 ---
 
-### Pulmonary Contusion
+#### Pulmonary Contusion
 
 Pulmonary contusion may develop following blunt chest trauma.
 
@@ -346,11 +342,9 @@ Respiratory compromise may worsen over time.
 
 The leader should therefore consider the patient's trajectory rather than relying solely on the initial examination.
 
----
+### C — Circulation
 
-## C — Circulation
-
-### Recognising Shock
+#### Recognising Shock
 
 The leader should assess:
 
@@ -367,7 +361,7 @@ No single measurement should be interpreted in isolation.
 
 ---
 
-### Tachycardia
+#### Tachycardia
 
 Tachycardia is an important physiological sign in children.
 
@@ -386,7 +380,7 @@ Persistent tachycardia despite appropriate treatment should prompt reassessment.
 
 ---
 
-### Hypotension
+#### Hypotension
 
 Hypotension may be a late sign of significant paediatric shock.
 
@@ -399,11 +393,9 @@ The leader should immediately reassess for:
 - cardiac injury;
 - and other causes of circulatory collapse.
 
----
+### Vascular Access
 
-## Vascular Access
-
-### Peripheral Access
+#### Peripheral Access
 
 The first approach should generally be appropriate peripheral intravenous access.
 
@@ -411,7 +403,7 @@ The team should avoid repeated prolonged attempts when rapid access is required.
 
 ---
 
-### Intraosseous Access
+#### Intraosseous Access
 
 If vascular access cannot be established rapidly in a critically injured child, intraosseous access may provide a rapid route for:
 
@@ -423,7 +415,7 @@ The decision should follow local paediatric trauma protocols.
 
 ---
 
-### Access and Team Coordination
+#### Access and Team Coordination
 
 The leader should assign clear responsibility for vascular access.
 
@@ -435,11 +427,9 @@ At the same time, other team members should continue:
 - monitoring;
 - and preparation of definitive treatment.
 
----
+### Fluid and Blood Resuscitation
 
-## Fluid and Blood Resuscitation
-
-### Avoid Blind Volume Administration
+#### Avoid Blind Volume Administration
 
 Paediatric resuscitation should not rely on indiscriminate administration of large fluid volumes.
 
@@ -452,7 +442,7 @@ The team should prioritise:
 
 ---
 
-### Weight-Based Management
+#### Weight-Based Management
 
 Many paediatric interventions are weight-based.
 
@@ -468,7 +458,7 @@ The leader should ensure that weight-based calculations are clearly communicated
 
 ---
 
-### Major Haemorrhage
+#### Major Haemorrhage
 
 If significant haemorrhage is suspected, the team should activate the appropriate paediatric major haemorrhage pathway.
 
@@ -481,11 +471,9 @@ The leader should coordinate:
 - warming;
 - and definitive haemorrhage control.
 
----
+### D — Disability
 
-## D — Disability
-
-### Neurological Assessment
+#### Neurological Assessment
 
 Neurological assessment should include:
 
@@ -499,7 +487,7 @@ The child's normal behaviour should be considered when interpreting the examinat
 
 ---
 
-### Behavioural Change
+#### Behavioural Change
 
 In children, agitation may represent:
 
@@ -514,11 +502,9 @@ Similarly, a quiet or unusually sleepy child may be significantly unwell.
 
 Changes from the child's baseline should therefore be taken seriously.
 
----
+### Paediatric Traumatic Brain Injury
 
-## Paediatric Traumatic Brain Injury
-
-### Primary Brain Injury
+#### Primary Brain Injury
 
 Traumatic brain injury may result from:
 
@@ -530,7 +516,7 @@ The leader should consider the mechanism and neurological findings together.
 
 ---
 
-### Secondary Brain Injury
+#### Secondary Brain Injury
 
 Preventing secondary brain injury is a major priority.
 
@@ -546,7 +532,7 @@ Adequate oxygenation and cerebral perfusion should be maintained.
 
 ---
 
-### Deterioration
+#### Deterioration
 
 A declining GCS, new pupillary abnormality, seizure, or worsening neurological state should trigger immediate reassessment.
 
@@ -557,11 +543,9 @@ The team should return to the primary survey and reconsider:
 - circulation;
 - and intracranial injury.
 
----
+### E — Exposure and Environmental Control
 
-# E — Exposure and Environmental Control
-
-### Full Exposure
+#### Full Exposure
 
 The child should be adequately exposed to identify injuries.
 
@@ -580,7 +564,7 @@ Clothing may conceal significant injuries.
 
 ---
 
-### Prevent Hypothermia
+#### Prevent Hypothermia
 
 Children are particularly vulnerable to heat loss.
 
@@ -594,9 +578,7 @@ The leader should therefore:
 
 Hypothermia can worsen physiological instability and coagulopathy.
 
----
-
-## Paediatric Secondary Survey
+### Paediatric Secondary Survey
 
 Once immediate life threats have been addressed, the team should perform a structured secondary survey.
 
@@ -616,11 +598,9 @@ The examination should remain guided by:
 
 **Mechanism → Injury pattern → Examination → Physiology → Investigation**
 
----
+### Mechanism-Specific Injuries
 
-## Mechanism-Specific Injuries
-
-### Road Traffic Collision
+#### Road Traffic Collision
 
 The leader should consider:
 
@@ -636,7 +616,7 @@ A child who was restrained may still sustain significant internal injury.
 
 ---
 
-### Seat-Belt Injury
+#### Seat-Belt Injury
 
 Bruising across the abdomen or chest following restraint should increase suspicion for underlying injury.
 
@@ -650,7 +630,7 @@ Potential associated injuries may include:
 
 ---
 
-### Falls
+#### Falls
 
 Children may sustain significant injury following falls.
 
@@ -662,9 +642,7 @@ The assessment should consider:
 - head impact;
 - and associated injuries.
 
----
-
-## Occult Injury
+### Occult Injury
 
 Children may have significant internal injury with relatively limited external signs.
 
@@ -676,11 +654,9 @@ The leader should therefore maintain suspicion when:
 - examination is limited;
 - or the child cannot communicate symptoms reliably.
 
----
+### Imaging
 
-## Imaging
-
-### Imaging Should Answer a Clinical Question
+#### Imaging Should Answer a Clinical Question
 
 Investigations should be selected according to:
 
@@ -694,7 +670,7 @@ The availability of imaging should not replace clinical judgement.
 
 ---
 
-### Radiation Exposure
+#### Radiation Exposure
 
 Children are more sensitive to ionising radiation than adults.
 
@@ -704,7 +680,7 @@ Imaging should be justified by the clinical question and use appropriate paediat
 
 ---
 
-### CT
+#### CT
 
 CT may be appropriate when the clinical probability of significant injury is sufficient to justify the examination.
 
@@ -718,17 +694,15 @@ However, the decision should consider:
 
 ---
 
-### Unstable Patient
+#### Unstable Patient
 
 An unstable child should not be sent away from the resuscitation environment for imaging simply because a scan has been ordered.
 
 If immediate intervention is required, definitive treatment takes priority.
 
----
+### Safeguarding and Non-Accidental Injury
 
-## Safeguarding and Non-Accidental Injury
-
-### Consider Safeguarding
+#### Consider Safeguarding
 
 Trauma assessment should include consideration of whether the reported mechanism is consistent with the injuries.
 
@@ -742,7 +716,7 @@ The team should remain alert to possible:
 
 ---
 
-### Concerning Findings
+#### Concerning Findings
 
 Features that may raise concern include:
 
@@ -757,61 +731,13 @@ The leader should avoid premature accusations while ensuring appropriate safegua
 
 ---
 
-### The Child's Safety Comes First
+#### The Child's Safety Comes First
 
 When safeguarding concerns arise, the priority is the child's immediate safety.
 
 Appropriate senior, safeguarding, paediatric, and social-care pathways should be activated according to local policy.
 
----
-
-## Communication With Children
-
-### Communication Is Part of Resuscitation
-
-A frightened child may be unable to cooperate fully with assessment.
-
-The team should use:
-
-- simple language;
-- calm explanations;
-- reassurance;
-- age-appropriate communication;
-- and appropriate involvement of parents or carers.
-
----
-
-### Behaviour as a Clinical Sign
-
-A sudden change from crying and interacting to quietness or reduced responsiveness may represent physiological deterioration.
-
-The leader should therefore distinguish between:
-
-- emotional distress;
-- pain;
-- fear;
-- and genuine neurological or physiological deterioration.
-
----
-
-## Communication With Parents and Carers
-
-Parents and carers may provide important information regarding:
-
-- baseline behaviour;
-- medical history;
-- medications;
-- allergies;
-- developmental status;
-- and the mechanism.
-
-They may also help calm the child.
-
-However, the need for immediate resuscitation should take priority when the child is critically unwell.
-
----
-
-## Pain Management
+### Pain Management
 
 Pain should be assessed and treated appropriately.
 
@@ -827,11 +753,9 @@ However, analgesia should be administered with appropriate monitoring.
 
 The leader should avoid attributing all abnormal physiology to pain without considering other causes.
 
----
+### Medication Safety
 
-## Medication Safety
-
-### Weight-Based Dosing
+#### Weight-Based Dosing
 
 Many paediatric medications are prescribed according to body weight.
 
@@ -847,15 +771,13 @@ A medication error can occur when the wrong concentration or adult preparation i
 
 ---
 
-### Double-Checking
+#### Double-Checking
 
 High-risk medication calculations should be checked by another trained team member whenever feasible.
 
 The leader should encourage a culture in which team members can challenge an uncertain dose.
 
----
-
-## Immobilisation and Spinal Considerations
+### Immobilisation and Spinal Considerations
 
 Spinal precautions should be based on:
 
@@ -868,9 +790,7 @@ The team should avoid unnecessary immobilisation when it provides no clinical be
 
 At the same time, suspected significant spinal injury should be managed appropriately.
 
----
-
-## Pelvic and Limb Injury
+### Pelvic and Limb Injury
 
 The secondary survey should include careful assessment of:
 
@@ -883,9 +803,7 @@ The secondary survey should include careful assessment of:
 
 A child's smaller blood volume means that significant bleeding from a limb injury may have important physiological consequences.
 
----
-
-## Temperature and Environment
+### Temperature and Environment
 
 The resuscitation environment should be warm and controlled.
 
@@ -898,9 +816,7 @@ The team should minimise:
 
 Temperature should be reassessed throughout prolonged resuscitation.
 
----
-
-## Reassessment
+### Reassessment
 
 The paediatric trauma patient should be reassessed frequently.
 
@@ -924,9 +840,7 @@ Failure to improve should trigger reconsideration of:
 - airway or breathing problems;
 - and occult injury.
 
----
-
-## Definitive Care
+### Definitive Care
 
 The leader should determine whether the child requires:
 
@@ -940,9 +854,7 @@ The leader should determine whether the child requires:
 
 The decision should be made early when the injury pattern is severe.
 
----
-
-## Transfer
+### Transfer
 
 Transfer may be required when the facility cannot provide the necessary:
 
@@ -966,7 +878,9 @@ Before transfer, the team should ensure:
 
 ---
 
-## Trauma Team Leader Responsibilities
+## Role of the Trauma Team Leader
+
+### Trauma Team Leader Responsibilities
 
 The Trauma Team Leader should:
 
@@ -993,9 +907,57 @@ The Trauma Team Leader should:
 
 ---
 
-## Common Cognitive Errors
+## Team Communication
 
-### Treating the Child as a Small Adult
+### Communication With Children
+
+#### Communication Is Part of Resuscitation
+
+A frightened child may be unable to cooperate fully with assessment.
+
+The team should use:
+
+- simple language;
+- calm explanations;
+- reassurance;
+- age-appropriate communication;
+- and appropriate involvement of parents or carers.
+
+---
+
+#### Behaviour as a Clinical Sign
+
+A sudden change from crying and interacting to quietness or reduced responsiveness may represent physiological deterioration.
+
+The leader should therefore distinguish between:
+
+- emotional distress;
+- pain;
+- fear;
+- and genuine neurological or physiological deterioration.
+
+### Communication With Parents and Carers
+
+Parents and carers may provide important information regarding:
+
+- baseline behaviour;
+- medical history;
+- medications;
+- allergies;
+- developmental status;
+- and the mechanism.
+
+They may also help calm the child.
+
+However, the need for immediate resuscitation should take priority when the child is critically unwell.
+
+---
+
+## Common Pitfalls
+
+### Common Cognitive Errors
+
+#### Treating the Child as a Small Adult
 
 Adult thresholds, equipment, doses, and physiological assumptions may be inappropriate.
 
@@ -1003,7 +965,7 @@ The leader should ensure age- and weight-appropriate management.
 
 ---
 
-### Reassurance From Normal Blood Pressure
+#### Reassurance From Normal Blood Pressure
 
 A normal blood pressure does not exclude significant blood loss.
 
@@ -1011,7 +973,7 @@ The entire physiological picture must be considered.
 
 ---
 
-### Attributing Tachycardia to Distress
+#### Attributing Tachycardia to Distress
 
 Pain and fear may cause tachycardia.
 
@@ -1025,7 +987,7 @@ The cause must be actively assessed.
 
 ---
 
-### Delaying Treatment for Imaging
+#### Delaying Treatment for Imaging
 
 A critically unstable child should not be sent for imaging when immediate treatment is required.
 
@@ -1033,7 +995,7 @@ The leader should prioritise life-saving intervention.
 
 ---
 
-### Missing Hypothermia
+#### Missing Hypothermia
 
 Children lose heat rapidly.
 
@@ -1041,7 +1003,7 @@ Hypothermia prevention should begin early and continue throughout resuscitation.
 
 ---
 
-### Underestimating Occult Injury
+#### Underestimating Occult Injury
 
 Limited external findings do not exclude significant internal injury.
 
@@ -1049,7 +1011,7 @@ Mechanism and physiology should guide suspicion.
 
 ---
 
-### Failing to Consider Safeguarding
+#### Failing to Consider Safeguarding
 
 Not every injury is accidental.
 
@@ -1057,7 +1019,9 @@ The team should recognise concerning patterns and activate appropriate safeguard
 
 ---
 
-## Case Resolution
+## Case-Based Discussion
+
+### Case Resolution
 
 Returning to the opening scenario, the child has several findings that require immediate attention.
 
@@ -1095,16 +1059,6 @@ The overall objective is to identify life-threatening injury early while prevent
 
 ---
 
-## Clinical Pearl
-
-> **In paediatric trauma, deterioration may occur before hypotension becomes obvious.**
-
-The Trauma Team Leader must therefore recognise the early signs of physiological compromise and integrate:
-
-**Mechanism → Age → Weight → Injury pattern → Physiology → Response → Trajectory**
-
----
-
 ## Key Takeaways
 
 - Children are not simply small adults.
@@ -1123,3 +1077,17 @@ The Trauma Team Leader must therefore recognise the early signs of physiological
 - Communication with children and families is an important part of trauma leadership.
 - Specialist paediatric trauma input and transfer should be considered early when required.
 - Reassessment remains essential throughout the child's care.
+
+### Clinical Pearl
+
+> **In paediatric trauma, deterioration may occur before hypotension becomes obvious.**
+
+The Trauma Team Leader must therefore recognise the early signs of physiological compromise and integrate:
+
+**Mechanism → Age → Weight → Injury pattern → Physiology → Response → Trajectory**
+
+---
+
+## References
+
+References will be added and verified during the evidence-review stage of the manuscript.
