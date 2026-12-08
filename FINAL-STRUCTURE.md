@@ -1,6 +1,6 @@
 # Trauma Team Leader — Final Book Structure
 
-_Updated 2026-12-07 to match the 30 chapters in `manuscript/`._
+_Updated 2026-12-08 to match the 36 chapters in `manuscript/`._
 
 This is the current chapter order of the manuscript. The chapter files carry
 no Part headings yet, so the Part grouping below is the planning view and can
@@ -35,27 +35,32 @@ be changed without renumbering any chapter.
 18. Burns and Thermal Trauma
 19. Paediatric Trauma
 20. Pregnancy and Trauma
+21. Older, Frail and Other Special Populations
 
 ## Part VI — Leadership Skills During Resuscitation
-21. Prioritisation and Delegation
-22. Communication and Closed-Loop Communication
-23. Situational Awareness
-24. Anticipating the Next Problem
-25. Managing the Team During Crisis
+22. Prioritisation and Delegation
+23. Decision-Making Under Pressure
+24. Communication and Closed-Loop Communication
+25. Situational Awareness
+26. Anticipating the Next Problem
+27. Managing the Team During Crisis
 
 ## Part VII — Human Factors, Safety and Learning
-26. Debriefing and Team Reflection
-27. Team Performance and Human Factors
-28. Error Management, Safety and Clinical Governance
+28. Debriefing and Team Reflection
+29. Team Performance and Human Factors
+30. Error Management, Safety and Clinical Governance
 
 ## Part VIII — Beyond the Resuscitation Room
-29. Handover, Transfer, Complex Trauma and Resource Constraints
-    - 29A Handover and transfer
-    - 29B Leading complex and multi-system trauma
-    - 29C Leading in resource-limited and constrained environments
-30. Leading the Trauma Team in Uncertain and Evolving Situations
+31. Handover and Transfer
+32. Leading Complex and Multi-System Trauma
+33. Leading the Trauma Team in Rare and High-Risk Scenarios
+34. Leading in Resource-Limited and Constrained Environments
+35. Leading the Trauma Team in Uncertain and Evolving Situations
+36. Leading the Trauma Team in Mass-Casualty and Disaster Incidents
 
-## Appendices (drafts in progress, not yet in the repository)
+## Appendices
+Drafts are in `manuscript/appendices/`. Entries marked **[AUTHOR CHECK]**
+still need the author's review.
 - A — Trauma Team Leader Cognitive Aid
 - B — Trauma Team Pre-Arrival Checklist
 - C — Trauma Team Briefing
@@ -64,37 +69,33 @@ be changed without renumbering any chapter.
 - F — Trauma Debrief Template
 - G — Simulation Scenarios
 
-## Changes From the August 2026 Plan
+## How the Structure Has Changed
 
-The August 2026 plan (Parts I–V, Chapters 1–30) was replaced when the
-manuscript was rebuilt on 30 August 2026. The main differences:
+- **30 August 2026.** The manuscript was rebuilt into 30 chapters. The clinical
+  chapters became numbered chapters; Exposure (now Ch 15) was written new;
+  Error Management and Clinical Governance were joined (now Ch 30); Handover,
+  Complex Trauma and Resource-Limited Environments were joined into one
+  chapter. Six earlier drafts were left in `archive/`.
+- **7 December 2026.** The joined handover / complex trauma / resource chapter
+  was split again into three chapters. Every chapter was given the ten
+  blueprint sections and a References list.
+- **8 December 2026 (author decision).** The six archived drafts were brought
+  back as follows:
 
-- The clinical chapters (airway, breathing, circulation, disability, exposure,
-  pelvis, extremity, burns, paediatrics, pregnancy) are now numbered chapters
-  (11–20) rather than unnumbered "clinical reference chapters".
-- Exposure, Environment and Temperature Control (Chapter 15) is new.
-- Error Management and Clinical Governance are one chapter (28).
-- Handover and Transfer, Complex and Multi-System Trauma, and Resource-Limited
-  Environments are one chapter (29).
+| Archived draft | Where it went |
+|---|---|
+| Decision-Making Under Pressure | Restored as Ch 23. Its five cognitive-bias sections were left out (Ch 29 covers them) |
+| Communication During Resuscitation | Its new sections merged into Ch 24 (specialty and family communication, five cases, practical phrases) |
+| The Leader's Mental Model | Its framework merged into Ch 8 (layers of the model, Now / Next / Later, template, five-line model) |
+| Rare and High-Risk Scenarios | Restored as Ch 33. Its burns, inhalation and electrical injury sections were left out (Ch 18 covers them) |
+| Special Populations | Paediatric, pregnancy and burns leadership sections moved into Chs 19, 20 and 18; the rest restored as Ch 21, without the general-leadership sections that repeat Part VI |
+| Mass-Casualty and Disaster Incidents | Restored as Ch 36 |
 
-Planned chapters that are not in the current manuscript. Their earlier drafts
-are kept in `archive/manuscript-pre-rebuild/`:
+Sections left out stay in `archive/manuscript-pre-rebuild/`. CONTENT-MAP.md
+lists them.
 
-| Planned chapter | Archived draft | Words |
-|---|---|---|
-| The Leader's Mental Model | 12-the-leaders-mental-model.md | 6,596 |
-| Decision-Making Under Pressure | 14-decision-making-under-pressure.md | 8,665 |
-| Rare and High-Risk Scenarios | 26-leading-the-trauma-team-in-rare-and-high-risk-scenarios.md | 6,804 |
-| Special Populations (leadership) | 27-leading-the-trauma-team-in-special-populations.md | 7,056 |
-| Mass-Casualty and Disaster Incidents | 29-leading-the-trauma-team-in-mass-casualty-and-disaster-incidents.md | 6,873 |
-| Integrated Leadership Framework | none (never drafted) | — |
-
-The early chapter "Communication During Resuscitation"
-(`09-communication-during-resuscitation.md`, 5,080 words) was planned to merge
-into the communication chapter, but none of its text is in Chapter 22.
-
-Whether each of these returns, is merged into an existing chapter, or is
-dropped is an open decision. See CONSOLIDATION-PLAN.md.
+The closing chapter "Integrated Leadership Framework" was planned but never
+drafted. It is not in the current structure; see CONSOLIDATION-PLAN.md.
 
 ## Structural Rule
 
@@ -107,5 +108,4 @@ Content is:
 4. merged where appropriate,
 5. renumbered only after the final architecture is approved.
 
-Material that is not carried into the manuscript stays in `archive/` until a
-decision is recorded for it.
+Material that is not carried into the manuscript stays in `archive/`.

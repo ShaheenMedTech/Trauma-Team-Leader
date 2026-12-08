@@ -4,7 +4,7 @@
 
 This appendix gives a structure for the Trauma Team Leader's pre-arrival briefing, with 60-second and 30-second versions.
 
-It is based on Chapter 7 (Team Briefing Before Patient Arrival) and Chapter 22 (Communication and Closed-Loop Communication).
+It is based on Chapter 7 (Team Briefing Before Patient Arrival) and Chapter 24 (Communication and Closed-Loop Communication).
 
 ---
 
@@ -92,9 +92,9 @@ It is based on Chapter 7 (Team Briefing Before Patient Arrival) and Chapter 22 (
 | Profoundly hypotensive | Immediate haemorrhage control, blood products, major haemorrhage pathway, source identification, surgical or interventional control. |
 | Hypoxic | Airway obstruction, pneumothorax, haemothorax, pulmonary injury, equipment failure. |
 | Neurologically worse | Hypoxia, hypotension, intracranial injury, seizure, hypoglycaemia, other reversible causes. |
-| In traumatic cardiac arrest | The local traumatic cardiac arrest algorithm, with roles for the reversible causes allocated in advance. **[AUTHOR CHECK — Chapter 7 does not include this contingency; Chapter 27 Section 27.51 covers the human factors. Confirm wording.]** |
+| In traumatic cardiac arrest | The local traumatic cardiac arrest algorithm, with roles for the reversible causes allocated in advance. **[AUTHOR CHECK — Chapter 7 does not include this contingency; Chapter 29 Section 29.51 covers the human factors. Confirm wording.]** |
 
-*(Chapter 7, Section 26; Chapter 24)*
+*(Chapter 7, Section 26; Chapter 26)*
 
 ---
 

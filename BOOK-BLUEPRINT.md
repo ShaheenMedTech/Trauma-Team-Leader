@@ -59,13 +59,13 @@ Current chapter-by-chapter structure: see FINAL-STRUCTURE.md.
 
 ### Part IV — Clinical Resuscitation by System (Chapters 11–17)
 
-### Part V — Special Injuries and Populations (Chapters 18–20)
+### Part V — Special Injuries and Populations (Chapters 18–21)
 
-### Part VI — Leadership Skills During Resuscitation (Chapters 21–25)
+### Part VI — Leadership Skills During Resuscitation (Chapters 22–27)
 
-### Part VII — Human Factors, Safety and Learning (Chapters 26–28)
+### Part VII — Human Factors, Safety and Learning (Chapters 28–30)
 
-### Part VIII — Beyond the Resuscitation Room (Chapters 29–30)
+### Part VIII — Beyond the Resuscitation Room (Chapters 31–36)
 
 ### Appendices
 

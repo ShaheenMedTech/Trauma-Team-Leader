@@ -1,4 +1,4 @@
-# Chapter 25 — Managing the Team During Crisis
+# Chapter 27 — Managing the Team During Crisis
 
 ---
 

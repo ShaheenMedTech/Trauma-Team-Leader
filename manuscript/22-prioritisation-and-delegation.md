@@ -1,4 +1,4 @@
-# Chapter 21 — Prioritisation and Delegation
+# Chapter 22 — Prioritisation and Delegation
 
 ---
 

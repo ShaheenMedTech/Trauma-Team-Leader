@@ -1,4 +1,4 @@
-# Chapter 32 — Leading the Trauma Team in Uncertain and Evolving Situations
+# Chapter 35 — Leading the Trauma Team in Uncertain and Evolving Situations
 
 ---
 

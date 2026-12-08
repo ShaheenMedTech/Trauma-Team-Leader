@@ -1,4 +1,4 @@
-# Chapter 22 — Communication and Closed-Loop Communication
+# Chapter 24 — Communication and Closed-Loop Communication
 
 ---
 
@@ -1041,6 +1041,353 @@ The leader must know:
 
 Communication helps the entire team answer these questions.
 
+### One Instruction at a Time
+
+Under pressure, leaders may issue multiple instructions rapidly:
+
+> “Get blood, check the pelvis, do the FAST, call surgery, prepare the airway and get another IV.”
+
+The team may remember only some of these instructions.
+
+A better approach is to prioritise.
+
+> “Nurse one, activate the major haemorrhage protocol.”
+
+Pause.
+
+> “Nurse two, obtain two large-bore IVs and send blood samples.”
+
+Pause.
+
+> “Doctor, perform FAST and call out the findings.”
+
+This makes task ownership clearer.
+
+### Call Out Positive Findings
+
+A common error is to communicate only when something is abnormal after being specifically asked.
+
+Instead, important positive findings should be called out immediately.
+
+For example:
+
+> “Airway obstructed.”
+
+or
+
+> “Chest movement absent on the right.”
+
+or
+
+> “No radial pulse.”
+
+The person identifying the life-threatening problem should not wait for the leader to ask the next question.
+
+### Avoid Communication Tunnels
+
+During a technically difficult procedure, clinicians can become focused on the procedure and lose awareness of the wider resuscitation.
+
+For example, during intubation:
+
+* Blood pressure may fall.
+* Oxygen saturation may deteriorate.
+* External haemorrhage may continue.
+* Blood products may arrive.
+* The patient may develop arrhythmia.
+
+The trauma team leader must maintain the wider picture.
+
+Useful communication:
+
+> “Airway team, continue. I am monitoring the circulation. Blood pressure is now 58 systolic. Continue blood products and prepare for immediate haemorrhage control.”
+
+### The Power of Silence
+
+There are moments when the best communication is deliberate silence.
+
+During:
+
+* Critical airway procedures
+* Interpretation of a difficult ultrasound
+* Confirmation of a pulse
+* Critical rhythm assessment
+* Major clinical deterioration
+
+the leader may say:
+
+> “Quiet for a moment.”
+
+This allows the team to concentrate on critical information.
+
+### Avoid Unnecessary Shouting
+
+Volume does not equal leadership.
+
+Shouting may:
+
+* Increase stress
+* Reduce listening
+* Encourage defensive behaviour
+* Make communication less precise
+* Cause quieter team members to stop speaking
+
+A calm, deliberate voice is often more effective.
+
+The leader should increase volume only when necessary to overcome environmental noise.
+
+### Maintain a Calm Tone
+
+The trauma leader may be concerned or even alarmed.
+
+However, uncontrolled emotional expression can spread through the team.
+
+Compare:
+
+> “This is a disaster! What is happening?”
+
+with:
+
+> “The patient is deteriorating. We have persistent shock despite resuscitation. We need to move to definitive haemorrhage control.”
+
+The second statement communicates urgency without creating chaos.
+
+### Separate Facts From Interpretation
+
+For example:
+
+**Fact:**
+
+> “Blood pressure is 65 systolic.”
+
+**Interpretation:**
+
+> “This is consistent with severe shock.”
+
+**Plan:**
+
+> “Continue blood-product resuscitation and prepare for definitive haemorrhage control.”
+
+This structure helps the team understand the reasoning behind decisions.
+
+### Re-Prioritisation Statements
+
+Useful phrases include:
+
+> “Our priority has changed.”
+
+> “Stop that task for now.”
+
+> “We are moving to the next priority.”
+
+> “The patient is deteriorating; return to the primary survey.”
+
+> “We are no longer stable for CT.”
+
+These statements create a shared change in direction.
+
+### Communication Around Blood Products
+
+Blood-product administration requires particularly clear communication.
+
+The team should know:
+
+* What is being administered
+* How much has been administered
+* What is currently running
+* What is expected next
+* Whether the major haemorrhage protocol remains active
+
+Useful call-out:
+
+> “Four units of red cells and four units of plasma have been administered. Two units of red cells are currently running.”
+
+This creates a shared understanding.
+
+### Communicating With the Blood Bank
+
+The leader should avoid assuming that the blood bank knows the current clinical situation.
+
+Relevant information may include:
+
+* Patient identification
+* Major haemorrhage activation
+* Estimated ongoing blood loss
+* Current requirements
+* Urgency
+* Special transfusion requirements when relevant
+
+The designated team member should communicate this information and confirm receipt.
+
+### Communication With Surgery
+
+The surgical team needs concise clinical information.
+
+A useful format:
+
+> **Mechanism → physiology → suspected injury → interventions → response → current requirement**
+
+Example:
+
+> “High-speed blunt trauma. Persistent systolic pressure around 70 despite blood products. FAST positive. No major external haemorrhage. We have given four units of red cells and four units of plasma. The patient remains unstable. We need definitive haemorrhage control.”
+
+This is more useful than a lengthy chronological narrative.
+
+### Communication With Anaesthesia
+
+Important information includes:
+
+* Current airway status
+* Oxygenation
+* Ventilation
+* Haemodynamics
+* Suspected injuries
+* Cervical spine concerns
+* Anticipated procedures
+* Current blood-product resuscitation
+
+The leader should communicate when priorities change.
+
+### Communication With Radiology
+
+Before imaging, communicate:
+
+* Patient stability
+* Suspected injuries
+* Immediate clinical question
+* Required imaging
+* Whether contrast is required
+* Whether the patient can safely undergo imaging
+
+For unstable patients, the team should not allow a routine imaging pathway to override immediate life-saving management.
+
+### Communication During CT
+
+The trauma team leader should maintain situational awareness.
+
+CT may reveal:
+
+* Unexpected haemorrhage
+* Expanding haematoma
+* Major vascular injury
+* Intracranial injury
+* Spinal injury
+* Thoracic injury
+
+A major finding should be communicated immediately.
+
+> “CT demonstrates active intra-abdominal bleeding. We are not returning to the resuscitation room; we are proceeding directly to theatre.”
+
+### Communication With the Patient
+
+Even during major trauma, communication with the patient matters.
+
+When possible, explain:
+
+> “You have been involved in a serious accident. We are assessing you for internal injuries and treating the problems that could threaten your life.”
+
+If the patient is conscious, avoid discussing them as though they are absent.
+
+The patient should be treated with dignity.
+
+### Communication With Family
+
+Family communication should be:
+
+* Honest
+* Clear
+* Compassionate
+* Appropriate to the situation
+
+Avoid premature reassurance.
+
+Instead of:
+
+> “Everything will be fine.”
+
+say:
+
+> “They are seriously injured. The team is currently treating the most immediate threats, and we will update you as soon as we know more.”
+
+### Practical Communication Phrases
+
+Useful phrases for the trauma team leader include:
+
+##### To establish control
+
+> “Let's pause for a moment.”
+
+> “I need everyone's attention.”
+
+> “One conversation at a time.”
+
+##### To establish priorities
+
+> “Our immediate priority is haemorrhage control.”
+
+> “Return to the primary survey.”
+
+##### To assign tasks
+
+> “Dr Smith, assess the airway.”
+
+> “Nurse two, activate the major haemorrhage protocol.”
+
+##### To confirm
+
+> “Repeat that back to me.”
+
+> “Confirm when complete.”
+
+##### To encourage speaking up
+
+> “Does anyone see a problem with this plan?”
+
+> “Is there anything I have missed?”
+
+> “If anyone is concerned, say so now.”
+
+##### To change direction
+
+> “The situation has changed.”
+
+> “We are stopping the current plan.”
+
+> “The patient is no longer stable for CT.”
+
+##### To maintain situational awareness
+
+> “Give me the latest observations.”
+
+> “What has been given so far?”
+
+> “What are we waiting for?”
+
+### The Three-Level Communication Model
+
+The trauma leader can think about communication at three levels.
+
+##### Level 1 — Patient
+
+What is happening physiologically?
+
+##### Level 2 — Task
+
+What needs to happen next?
+
+##### Level 3 — Team
+
+Who is doing it, and has it been completed?
+
+A leader who manages all three levels is more likely to maintain control of the resuscitation.
+
+### The End-of-Resuscitation Brief
+
+Before leaving the resuscitation room, the leader should briefly summarise:
+
+> “We have a 34-year-old male following high-speed trauma. Major injuries include suspected intra-abdominal haemorrhage and left femoral injury. He remains haemodynamically unstable despite blood-product resuscitation. Airway is currently maintained. The patient is going directly to theatre for definitive haemorrhage control. Anaesthesia and surgery are accompanying him. Ongoing blood products will continue during transfer.”
+
+This provides a shared final mental model.
+
 ### Practical Communication Algorithm
 
 A simple trauma-team communication algorithm is:
@@ -1755,6 +2102,139 @@ If the concern is justified:
 > "Agreed. We are not going to CT. We will continue resuscitation and obtain definitive haemorrhage control."
 
 The communication system has therefore prevented a potentially dangerous plan from continuing unchallenged.
+
+---
+
+### Case-Based Discussion 1 — Missed Instruction
+
+A patient arrives with massive external haemorrhage.
+
+The leader says:
+
+> “Someone apply pressure to the wound.”
+
+Nobody responds.
+
+Two minutes later the wound is still bleeding.
+
+##### Questions
+
+1. What went wrong?
+2. How could the instruction have been phrased?
+3. How should completion have been confirmed?
+
+##### Suggested answer
+
+The instruction lacked task ownership.
+
+Better:
+
+> “Nurse Ahmed, apply direct pressure to the wound now and tell me when bleeding is controlled.”
+
+Response:
+
+> “Pressure applied.”
+
+Later:
+
+> “Bleeding controlled.”
+
+### Case-Based Discussion 2 — Speaking Up
+
+During resuscitation, the anaesthetic assistant says:
+
+> “The oxygen saturation is falling.”
+
+The team leader is discussing the CT findings with the surgeon.
+
+The leader ignores the comment.
+
+The saturation falls further.
+
+##### Questions
+
+1. What communication failure occurred?
+2. What should the leader have done?
+3. How can the team culture be improved?
+
+##### Suggested answer
+
+The leader failed to acknowledge a safety-critical call-out.
+
+The appropriate response would be:
+
+> “Thank you. What is the current saturation?”
+
+Then immediately reassess the airway and breathing.
+
+Team members should be encouraged to communicate deterioration immediately.
+
+### Case-Based Discussion 3 — Competing Priorities
+
+A patient has:
+
+* Severe traumatic brain injury
+* Hypotension
+* Suspected abdominal haemorrhage
+* Worsening oxygenation
+
+The team begins discussing CT.
+
+##### Leader response
+
+The leader should stop the discussion and establish immediate priorities.
+
+> “The patient is unstable. CT is not our immediate priority. Return to the primary survey. Airway, oxygenation and haemorrhage control first.”
+
+The exact sequence of interventions will depend on the patient's physiology and injuries, but the communication principle remains the same:
+
+**Do not allow a downstream plan to distract from an immediate life threat.**
+
+### Case-Based Discussion 4 — Communication Breakdown
+
+Three team members believe that the major haemorrhage protocol has been activated.
+
+It has not.
+
+##### Why did this happen?
+
+Likely causes include:
+
+* Ambiguous instruction
+* No named individual
+* No closed-loop confirmation
+* Assumption that another team member had completed the task
+
+##### Correct approach
+
+> “Nurse two, activate the major haemorrhage protocol now.”
+
+> “Activating now.”
+
+> “Confirm when active.”
+
+> “Protocol active.”
+
+> “Confirmed.”
+
+### Case-Based Discussion 5 — The Quiet Team Member
+
+A junior doctor appears concerned but does not speak.
+
+The leader notices.
+
+A useful approach is:
+
+> “Dr Ahmed, what are you concerned about?”
+
+This invites contribution without undermining the individual.
+
+The leader should actively seek input when:
+
+* The diagnosis is uncertain
+* The patient is deteriorating
+* The team appears confused
+* A major decision is being made
 
 ---
 

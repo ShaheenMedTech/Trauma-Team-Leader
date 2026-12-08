@@ -1,4 +1,4 @@
-# Chapter 26 — Debriefing and Team Reflection
+# Chapter 28 — Debriefing and Team Reflection
 > **A trauma resuscitation does not end when the patient leaves the resuscitation room.**
 >
 > The team must also learn from what happened.

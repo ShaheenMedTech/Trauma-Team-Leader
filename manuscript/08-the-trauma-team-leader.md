@@ -660,6 +660,275 @@ This creates a continuous leadership loop:
 
 ---
 
+### What Is a Mental Model?
+
+A mental model is an organised internal representation of:
+
+- The patient
+- The mechanism of injury
+- The current physiological state
+- The injuries that may be present
+- The interventions already performed
+- The response to those interventions
+- The uncertainties that remain
+- The likely next events
+- The decisions that may soon be required
+
+In trauma, the mental model is continuously evolving.
+
+It is not a fixed diagnosis.
+
+It is a **working representation of the patient and the resuscitation**.
+
+A useful mental model allows the leader to answer:
+
+> "What is happening to this patient right now?"
+
+and:
+
+> "What is most likely to happen next?"
+
+and:
+
+> "What do we need to do about it?"
+
+### The Leader's Mental Model Is Not the Same as a Diagnosis
+
+A diagnosis describes a disease or injury.
+
+A mental model is broader.
+
+For example:
+
+> "Pelvic fracture"
+
+is a diagnosis.
+
+A more useful trauma leadership mental model might be:
+
+> "Blunt polytrauma with suspected pelvic haemorrhage, hypotension despite initial resuscitation, possible left thoracic injury, and ongoing occult haemorrhage. The immediate priority is haemorrhage control while excluding immediately reversible thoracic compromise."
+
+The second statement contains:
+
+- Mechanism
+- Current physiology
+- Probable injury
+- Response to treatment
+- Uncertainty
+- Priority
+- Immediate direction
+
+That is much more useful to a team leader.
+
+### Build the Model From Multiple Layers
+
+A practical trauma mental model can be constructed using several layers.
+
+#### Layer 1 — Mechanism
+
+Ask:
+
+- What happened?
+- How much energy was involved?
+- What direction did the force travel?
+- Was there intrusion?
+- Was there ejection?
+- Was there a fall?
+- Was there a crush mechanism?
+- Was there a blast?
+- Was there penetrating trauma?
+- Was there a delay before treatment?
+
+Mechanism provides the initial map of possible injury.
+
+It does not provide the diagnosis.
+
+---
+
+#### Layer 2 — Physiology
+
+Ask:
+
+- Is the patient maintaining the airway?
+- Is oxygenation adequate?
+- Is ventilation adequate?
+- Is there shock?
+- Is the patient conscious?
+- Is the neurological state deteriorating?
+- Is the temperature falling?
+- Is the patient responding to treatment?
+
+Physiology tells the leader how threatened the patient is.
+
+---
+
+#### Layer 3 — Anatomy
+
+Ask:
+
+- What injuries are already identified?
+- What injuries are strongly suspected?
+- What injuries have not yet been excluded?
+- Which anatomical injuries could explain the physiology?
+
+The leader should constantly connect anatomy with physiology.
+
+For example:
+
+> Hypotension + pelvic fracture + ongoing blood loss
+
+is more meaningful than simply:
+
+> Pelvic fracture.
+
+---
+
+#### Layer 4 — Interventions
+
+Ask:
+
+- What has already been done?
+- What was the indication?
+- Did it work?
+- Is it still working?
+- What complications may have been introduced?
+
+Every intervention changes the state of the patient.
+
+---
+
+#### Layer 5 — Trajectory
+
+Ask:
+
+> Is the patient getting better, worse, or staying the same?
+
+This is one of the most important questions in trauma leadership.
+
+A single blood pressure reading is less informative than the trajectory:
+
+> 82 → 76 → 68 systolic despite ongoing resuscitation.
+
+That trajectory should change the leader's mental model.
+
+### The "Now, Next, Later" Model
+
+A simple practical framework is:
+
+#### NOW
+
+What must be addressed immediately?
+
+Examples:
+
+- Airway obstruction
+- Massive external haemorrhage
+- Tension pneumothorax
+- Profound shock
+
+#### NEXT
+
+What is likely to require action within the next few minutes?
+
+Examples:
+
+- Blood product administration
+- Pelvic haemorrhage control
+- Chest tube placement
+- Intubation
+- Transfer to operating theatre
+- Additional imaging required for decision-making
+
+#### LATER
+
+What can safely wait until immediate threats are controlled?
+
+Examples:
+
+- Detailed secondary survey
+- Minor wounds
+- Definitive fracture management
+- Complete documentation
+- Non-urgent imaging
+
+This framework is particularly useful when the room becomes cognitively overloaded.
+
+### A Practical Mental Model Template
+
+A trauma team leader can mentally organise the case as:
+
+##### Patient
+
+Who is the patient?
+
+##### Mechanism
+
+What happened?
+
+##### Physiology
+
+How sick is the patient?
+
+##### Anatomy
+
+What injuries are known or suspected?
+
+##### Threats
+
+What can kill the patient now?
+
+##### Interventions
+
+What has been done?
+
+##### Response
+
+Did it work?
+
+##### Uncertainty
+
+What remains unexplained?
+
+##### Next action
+
+What must happen now?
+
+##### Next decision
+
+What decision is approaching?
+
+##### Destination
+
+Where does the patient need to go?
+
+This template can be used repeatedly.
+
+### The Five-Line Trauma Model
+
+When cognitive load is high, reduce the situation to five lines:
+
+1. **Mechanism**
+2. **Physiology**
+3. **Major injuries**
+4. **Immediate threats**
+5. **Next destination**
+
+For example:
+
+> **Mechanism:** High-energy blunt trauma.
+
+> **Physiology:** Persistent haemorrhagic shock.
+
+> **Major injuries:** Pelvic fracture and suspected thoracic injury.
+
+> **Immediate threats:** Ongoing haemorrhage and potential respiratory deterioration.
+
+> **Destination:** Definitive haemorrhage control.
+
+This can restore orientation when the room becomes chaotic.
+
+---
+
 ## Role of the Trauma Team Leader
 
 ### The Leader's First Task: Establish Control

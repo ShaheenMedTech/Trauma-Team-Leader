@@ -438,7 +438,7 @@ Each scenario contains:
 
 - **For novice teams:** remove the deterioration triggers and focus on briefing, roles and closed-loop communication.
 - **For experienced teams:** add a confederate who brings wrong information, an equipment failure, or a delay in blood products.
-- **For in-situ simulation:** use the department's real equipment, phones and activation process to identify latent safety threats; record them for the governance process (Chapter 28).
+- **For in-situ simulation:** use the department's real equipment, phones and activation process to identify latent safety threats; record them for the governance process (Chapter 30).
 - **For tabletop exercises:** read the pre-alert, ask the leader to deliver the briefing (Appendix C), then reveal each progression on a card.
 
-> **[AUTHOR CHECK]** Consider whether the book needs a scenario on penetrating trauma (stab wound to the torso, direct to theatre) or on traumatic cardiac arrest. Neither has its own chapter, but both are referred to in Chapters 7 and 27.
+> **[AUTHOR CHECK]** Consider whether the book needs a scenario on penetrating trauma (stab wound to the torso, direct to theatre) or on traumatic cardiac arrest. Both are now covered in Chapter 33 (Rare and High-Risk Scenarios) and referred to in Chapters 7 and 29.

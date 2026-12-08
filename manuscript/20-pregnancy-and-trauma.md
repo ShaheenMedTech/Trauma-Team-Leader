@@ -1127,6 +1127,112 @@ This can be summarised as:
 
 ---
 
+### Pregnancy and Trauma: Leadership Principles
+
+Pregnancy creates a particularly important leadership challenge because there may be two patients whose outcomes are interconnected.
+
+The leader must avoid two dangerous extremes:
+
+##### Extreme 1
+
+Focusing entirely on the fetus while neglecting maternal resuscitation.
+
+##### Extreme 2
+
+Treating pregnancy as irrelevant to the trauma assessment.
+
+The central principle is:
+
+> **Maternal resuscitation is the foundation of fetal resuscitation.**
+
+The leader should therefore protect the mother's airway, oxygenation, circulation, and haemorrhage control while ensuring that pregnancy-specific considerations are addressed in parallel.
+
+### Early Identification of Pregnancy
+
+Pregnancy status should be established early when relevant.
+
+The team should determine, where possible:
+
+- whether the patient is pregnant;
+- gestational age;
+- relevant obstetric history;
+- known complications;
+- fetal considerations;
+- obstetric care provider.
+
+This information should be communicated clearly.
+
+The leader should also recognise that patients may not know or may not be able to communicate gestational age.
+
+The team should use available information rather than delaying life-saving treatment.
+
+### Early Specialist Involvement in Pregnancy Trauma
+
+Significant trauma during pregnancy may require early involvement of appropriate specialists.
+
+Depending on the situation, this may include:
+
+- obstetrics;
+- anaesthesia;
+- neonatology;
+- surgery;
+- radiology;
+- transfusion services;
+- intensive care.
+
+The leader should avoid the mindset:
+
+> "We will call them if the patient deteriorates."
+
+A better approach is:
+
+> **Call early when the trajectory suggests they may be required.**
+
+Specialist involvement should not mean loss of leadership.
+
+The trauma team leader remains responsible for coordinating the overall resuscitation until leadership is formally transferred.
+
+### The Two-Patient Mental Model
+
+A useful mental model is:
+
+##### Patient A: Mother
+
+Immediate trauma priorities.
+
+##### Patient B: Fetus
+
+Pregnancy-specific assessment and monitoring appropriate to gestation and clinical circumstances.
+
+The leader should ask:
+
+> "What does the mother need now?"
+
+and:
+
+> "What additional assessment or intervention does the pregnancy require?"
+
+These questions should occur in parallel.
+
+### Do Not Delay Maternal Life-Saving Treatment
+
+The leader must actively prevent delays caused by attempts to complete pregnancy-specific assessment before addressing maternal threats.
+
+For example:
+
+- catastrophic haemorrhage remains catastrophic haemorrhage;
+- airway compromise remains airway compromise;
+- tension physiology remains immediately life-threatening;
+- shock requires immediate treatment.
+
+The leader should be explicit:
+
+> "Continue maternal resuscitation. Obstetric assessment is occurring in parallel."
+
+This sentence can prevent dangerous task competition.
+
+---
+
 ## Team Communication
 
 *[Author note: this section is to be written.]*
@@ -1279,6 +1385,30 @@ The patient is subsequently transferred to definitive management.
 The key leadership decision was not simply identifying that the patient was pregnant.
 
 It was recognising that pregnancy changes the context of trauma without changing the fundamental hierarchy of resuscitation.
+
+---
+
+### Scenario: Unstable Pregnant Trauma Patient
+
+A pregnant patient arrives after high-energy trauma with hypotension and abdominal tenderness.
+
+The leader should immediately establish:
+
+- trauma team structure;
+- haemorrhage management;
+- airway and breathing;
+- vascular access;
+- blood-product preparation;
+- gestational information;
+- obstetric involvement;
+- surgical involvement;
+- definitive destination.
+
+The leader should prevent the team from becoming distracted by fetal assessment while maternal instability remains unresolved.
+
+The mental model is:
+
+> **Resuscitate the mother aggressively while managing pregnancy-specific needs in parallel.**
 
 ---
 
