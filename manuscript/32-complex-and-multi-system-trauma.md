@@ -1,4 +1,4 @@
-# Chapter 30 — Leading Complex and Multi-System Trauma
+# Chapter 32 — Leading Complex and Multi-System Trauma
 
 ---
 

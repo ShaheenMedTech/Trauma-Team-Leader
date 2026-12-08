@@ -6,7 +6,7 @@ This cognitive aid summarises the leadership behaviours described in the book on
 
 It is designed to be glanced at, not read. The Trauma Team Leader, or a designated team member, can use it to check that nothing important has been missed at each phase of the resuscitation.
 
-> **[AUTHOR CHECK]** The single-page layout and the grouping into five phases below are an editorial arrangement of material from Chapters 2, 7, 9, 10, 22, 23, 24, 25 and 29. Consider whether a second "reader" (for example, the scribe) should read the aid aloud at defined points, as some departments do with checklists.
+> **[AUTHOR CHECK]** The single-page layout and the grouping into five phases below are an editorial arrangement of material from Chapters 2, 7, 9, 10, 24, 25, 26, 27 and 31. Consider whether a second "reader" (for example, the scribe) should read the aid aloud at defined points, as some departments do with checklists.
 
 ---
 
@@ -18,7 +18,7 @@ It is designed to be glanced at, not read. The Trauma Team Leader, or a designat
 
 > **Hands off. Eyes up.**
 
-*(Chapter 27)*
+*(Chapter 29)*
 
 ---
 
@@ -74,13 +74,13 @@ It is designed to be glanced at, not read. The Trauma Team Leader, or a designat
 4. What is going to happen in the next five to ten minutes?
 5. What is the definitive destination, and is it ready?
 
-*(Chapters 23 and 24)*
+*(Chapters 25 and 26)*
 
 ### Give a situation report
 
 > **What happened → what has been done → what is still wrong → what needs to happen next**
 
-*(Chapter 22)*
+*(Chapter 24)*
 
 ### Giving instructions
 
@@ -103,7 +103,7 @@ It is designed to be glanced at, not read. The Trauma Team Leader, or a designat
 5. What alternative diagnosis would explain the deterioration?
 6. What immediate intervention is required?
 
-*(Chapter 29)*
+*(Chapter 31)*
 
 ---
 
@@ -129,4 +129,4 @@ If any of these are true, stop and reassess:
 - An unstable patient is about to go to CT without a clear reason.
 - Someone has raised a concern and it has not been acknowledged.
 
-> **[AUTHOR CHECK]** The "Red Flags" list is assembled from the Common Errors sections of Chapters 3, 10, 13 and 27 rather than taken from a single list in the text.
+> **[AUTHOR CHECK]** The "Red Flags" list is assembled from the Common Errors sections of Chapters 3, 10, 13 and 29 rather than taken from a single list in the text.

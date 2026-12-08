@@ -2,7 +2,7 @@
 
 ## A Practical Guide to Major Trauma Resuscitation
 
-_Updated 2026-12-07 to match the 32 chapters in `manuscript/`. Part headings
+_Updated 2026-12-08 to match the 36 chapters in `manuscript/`. Part headings
 are the planning grouping from FINAL-STRUCTURE.md; they are not yet in the
 chapter files._
 
@@ -62,41 +62,49 @@ chapter files._
 
 ## Chapter 20 — Pregnancy and Trauma
 
+## Chapter 21 — Older, Frail and Other Special Populations
+
 
 # Part VI — Leadership Skills During Resuscitation
 
-## Chapter 21 — Prioritisation and Delegation
+## Chapter 22 — Prioritisation and Delegation
 
-## Chapter 22 — Communication and Closed-Loop Communication
+## Chapter 23 — Decision-Making Under Pressure
 
-## Chapter 23 — Situational Awareness
+## Chapter 24 — Communication and Closed-Loop Communication
 
-## Chapter 24 — Anticipating the Next Problem
+## Chapter 25 — Situational Awareness
 
-## Chapter 25 — Managing the Team During Crisis
+## Chapter 26 — Anticipating the Next Problem
+
+## Chapter 27 — Managing the Team During Crisis
 
 
 # Part VII — Human Factors, Safety and Learning
 
-## Chapter 26 — Debriefing and Team Reflection
+## Chapter 28 — Debriefing and Team Reflection
 
-## Chapter 27 — Team Performance and Human Factors
+## Chapter 29 — Team Performance and Human Factors
 
-## Chapter 28 — Error Management, Safety and Clinical Governance
+## Chapter 30 — Error Management, Safety and Clinical Governance
 
 
 # Part VIII — Beyond the Resuscitation Room
 
-## Chapter 29 — Handover and Transfer
+## Chapter 31 — Handover and Transfer
 
-## Chapter 30 — Leading Complex and Multi-System Trauma
+## Chapter 32 — Leading Complex and Multi-System Trauma
 
-## Chapter 31 — Leading in Resource-Limited and Constrained Environments
+## Chapter 33 — Leading the Trauma Team in Rare and High-Risk Scenarios
 
-## Chapter 32 — Leading the Trauma Team in Uncertain and Evolving Situations
+## Chapter 34 — Leading in Resource-Limited and Constrained Environments
+
+## Chapter 35 — Leading the Trauma Team in Uncertain and Evolving Situations
+
+## Chapter 36 — Leading the Trauma Team in Mass-Casualty and Disaster Incidents
 
 
-# Appendices (drafts in progress, not yet in the repository)
+# Appendices (first drafts in `manuscript/appendices/`)
 
 ## Appendix A — Trauma Team Leader Cognitive Aid
 

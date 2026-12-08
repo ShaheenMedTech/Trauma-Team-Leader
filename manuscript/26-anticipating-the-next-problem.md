@@ -1,4 +1,4 @@
-# Chapter 24 — Anticipating the Next Problem
+# Chapter 26 — Anticipating the Next Problem
 
 ---
 

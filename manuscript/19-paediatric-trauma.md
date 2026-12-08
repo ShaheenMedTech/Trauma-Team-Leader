@@ -907,6 +907,142 @@ The Trauma Team Leader should:
 
 ---
 
+### Paediatric Trauma: Leadership Principles
+
+Children introduce several leadership challenges.
+
+The trauma team may encounter:
+
+- unfamiliar normal vital signs;
+- age-dependent physiology;
+- small anatomy;
+- weight-dependent medication and equipment;
+- limited physiological reserve;
+- difficulty obtaining vascular access;
+- difficulty assessing neurological status;
+- communication challenges;
+- the presence of parents or carers;
+- safeguarding concerns.
+
+The leader does not need to memorise every paediatric calculation personally.
+
+The leader must ensure that the team has a reliable method for obtaining and applying the correct information.
+
+---
+
+#### Weight and Age Must Become Visible Information
+
+One of the earliest questions should be:
+
+> **What is the child's age and estimated weight?**
+
+If actual weight is unavailable, the team should use the locally accepted method for estimating weight.
+
+The information should be made visible.
+
+For example:
+
+- age;
+- estimated weight;
+- appropriate equipment sizes;
+- medication reference;
+- blood-product considerations.
+
+The leader should avoid having multiple clinicians independently calculate doses under pressure.
+
+A safer approach is:
+
+> **One calculation, independently checked, clearly communicated.**
+
+---
+
+#### Paediatric Airway Leadership
+
+The paediatric airway can deteriorate rapidly.
+
+The leader should therefore ensure:
+
+- appropriate equipment is immediately available;
+- experienced airway personnel are identified;
+- backup equipment is prepared;
+- oxygenation is prioritised;
+- the team anticipates deterioration;
+- failed-airway planning is explicit.
+
+A useful leadership question is:
+
+> **If the first airway plan fails, what is our second plan?**
+
+The answer should be known before the first attempt begins.
+
+---
+
+#### Vascular Access and Circulation
+
+Obtaining vascular access may be difficult.
+
+The leader should prevent repeated unsuccessful attempts from consuming time.
+
+A clear escalation plan should be established.
+
+For example:
+
+> "One experienced attempt, then escalate according to our paediatric access pathway."
+
+The exact number of attempts should follow local policy and clinical circumstances.
+
+The leadership principle is more important than the number:
+
+> **Do not allow procedural persistence to become a substitute for escalation.**
+
+---
+
+#### The Child Who Looks Well
+
+Children may compensate for significant physiological disturbance.
+
+Therefore, the leader should avoid false reassurance from apparently acceptable observations.
+
+Instead, consider:
+
+- mechanism;
+- trend;
+- work of breathing;
+- perfusion;
+- mental state;
+- response to intervention;
+- physiological trajectory.
+
+A child who is initially compensated may deteriorate quickly.
+
+The leader should therefore maintain a low threshold for reassessment.
+
+### Safeguarding Is Part of Trauma Leadership
+
+In paediatric trauma, the leader must remain alert to the possibility that the injury mechanism may not be straightforward.
+
+This does not mean assuming abuse.
+
+It means recognising when the history, examination, developmental stage, or injury pattern requires further consideration.
+
+The leader should ensure that:
+
+- concerns are communicated appropriately;
+- documentation is accurate;
+- relevant safeguarding pathways are followed;
+- the child remains protected;
+- premature conclusions are avoided.
+
+The leader should use neutral language.
+
+For example:
+
+> "There is an inconsistency between the reported mechanism and the clinical findings. Please document the findings clearly and involve the appropriate safeguarding team."
+
+This is safer than accusation or dismissal.
+
+---
+
 ## Team Communication
 
 ### Communication With Children
@@ -950,6 +1086,38 @@ Parents and carers may provide important information regarding:
 They may also help calm the child.
 
 However, the need for immediate resuscitation should take priority when the child is critically unwell.
+
+---
+
+### Communicating With Children and Families
+
+The trauma team leader must manage two communication systems simultaneously:
+
+1. the clinical team;
+2. the child and family.
+
+The presence of distressed parents can create additional noise.
+
+However, parents may also provide critical information.
+
+They may know:
+
+- baseline behaviour;
+- medical history;
+- medications;
+- allergies;
+- previous procedures;
+- developmental status;
+- recent events;
+- changes in consciousness or behaviour.
+
+The leader should therefore avoid automatically excluding them.
+
+A useful approach is to delegate information gathering:
+
+> "One clinician stay with the parent and obtain the key history while the resuscitation continues."
+
+This converts a potential distraction into a useful information source.
 
 ---
 
@@ -1056,6 +1224,26 @@ The child should be kept warm and reassessed frequently.
 Further imaging should be guided by the clinical questions and the child's physiological stability.
 
 The overall objective is to identify life-threatening injury early while preventing secondary physiological deterioration.
+
+---
+
+### Scenario: Severely Injured Child
+
+A child arrives after a high-energy mechanism with altered consciousness and poor perfusion.
+
+The leader should ensure:
+
+- paediatric airway expertise;
+- appropriate equipment;
+- weight-based information;
+- vascular access strategy;
+- haemorrhage assessment;
+- neurological assessment;
+- temperature control;
+- safeguarding awareness;
+- early definitive planning.
+
+The leader should avoid allowing repeated procedural attempts to consume time.
 
 ---
 

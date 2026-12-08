@@ -1,4 +1,4 @@
-# Chapter 31 — Leading in Resource-Limited and Constrained Environments
+# Chapter 34 — Leading in Resource-Limited and Constrained Environments
 
 ---
 

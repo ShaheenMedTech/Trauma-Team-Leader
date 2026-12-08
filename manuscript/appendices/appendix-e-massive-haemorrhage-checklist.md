@@ -4,7 +4,7 @@
 
 This checklist supports the Trauma Team Leader during major traumatic haemorrhage.
 
-It is based on Chapter 13 (Circulation and Haemorrhage), Chapter 16 (Pelvic and Genitourinary Trauma) and Chapter 24 (Anticipating the Next Problem).
+It is based on Chapter 13 (Circulation and Haemorrhage), Chapter 16 (Pelvic and Genitourinary Trauma) and Chapter 26 (Anticipating the Next Problem).
 
 It does **not** replace the local major haemorrhage protocol. Blood component choice, ratios, doses and laboratory triggers must follow local policy. Complete the **[Local]** fields for your institution before use.
 

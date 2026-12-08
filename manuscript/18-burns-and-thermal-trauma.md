@@ -903,6 +903,50 @@ The Trauma Team Leader should:
 
 ---
 
+### Major Burns and High-Risk Trauma
+
+Patients with extensive burns or complex thermal injury may require particularly strong leadership because several physiological threats evolve simultaneously.
+
+Potential challenges include:
+
+- airway injury;
+- respiratory deterioration;
+- fluid loss;
+- hypothermia;
+- pain;
+- altered anatomy;
+- difficulty obtaining access;
+- extensive wounds;
+- transfer requirements;
+- specialist referral.
+
+The leader should ensure that the team does not focus on the visible injury while missing less obvious life threats.
+
+A useful question is:
+
+> **What is the burn making us notice, and what might it be making us miss?**
+
+### Airway Concerns in Thermal Injury
+
+Airway deterioration may occur over time.
+
+The leader should therefore distinguish between:
+
+- the airway that is adequate now;
+- the airway that is likely to remain adequate.
+
+The relevant question is not simply:
+
+> "Is the airway open?"
+
+but:
+
+> **"Is the airway safe for the next phase of this patient's care?"**
+
+If deterioration is anticipated, early specialist airway planning may be safer than waiting until access becomes difficult.
+
+---
+
 ## Team Communication
 
 *[Author note: this section is to be written.]*
@@ -1001,6 +1045,26 @@ At the same time, the patient should continue to receive systematic trauma asses
 The immediate objective is not simply to treat the visible burn.
 
 It is to prevent a potentially reversible injury from becoming a fatal airway, respiratory, toxicological, or circulatory problem.
+
+---
+
+### Scenario: Major Burn With Airway Concern
+
+A patient arrives after an enclosed-space fire with facial burns and respiratory symptoms.
+
+The leader should anticipate:
+
+- progressive airway compromise;
+- oxygenation and ventilation problems;
+- specialist airway support;
+- appropriate equipment;
+- transfer requirements;
+- thermal injury management;
+- definitive burn-centre involvement where appropriate.
+
+The key leadership principle is anticipation.
+
+> **The safest airway is often the one planned before it becomes difficult.**
 
 ---
 

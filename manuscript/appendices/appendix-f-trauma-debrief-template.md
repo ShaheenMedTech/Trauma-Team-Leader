@@ -4,15 +4,15 @@
 
 This appendix provides templates for the hot debrief immediately after a resuscitation and for a later cold debrief.
 
-It is based on Chapter 26 (Debriefing and Team Reflection), Chapter 27 (Team Performance and Human Factors) and Chapter 28 (Error Management, Safety and Clinical Governance).
+It is based on Chapter 28 (Debriefing and Team Reflection), Chapter 29 (Team Performance and Human Factors) and Chapter 30 (Error Management, Safety and Clinical Governance).
 
-> **Debriefing is about performance, not blame. A good outcome does not prove good performance, and a poor outcome does not prove poor performance.** *(Chapter 26)*
+> **Debriefing is about performance, not blame. A good outcome does not prove good performance, and a poor outcome does not prove poor performance.** *(Chapter 28)*
 
 ---
 
 ## Part 1 — The Hot Debrief (5 to 10 minutes)
 
-> **[AUTHOR CHECK]** The "5 to 10 minutes" duration is a suggestion. Chapter 26 describes the hot debrief as brief but does not give a time.
+> **[AUTHOR CHECK]** The "5 to 10 minutes" duration is a suggestion. Chapter 28 describes the hot debrief as brief but does not give a time.
 
 ### Before you start
 
@@ -50,7 +50,7 @@ It is based on Chapter 26 (Debriefing and Team Reflection), Chapter 27 (Team Per
 - [ ] Wellbeing follow-up offered **[Local — staff support contact]**
 - [ ] Need for a cold debrief or formal review considered
 
-*(Chapter 26, Sections 26.6 to 26.12)*
+*(Chapter 28, Sections 28.6 to 28.12)*
 
 ---
 
@@ -66,7 +66,7 @@ Held later, with time to reconstruct events and involve the wider system.
 4. **Why did this happen?**
 5. **What will we change?**
 
-*(Chapter 26, Section 26.13)*
+*(Chapter 28, Section 28.13)*
 
 ### Reconstruct the timeline
 
@@ -84,7 +84,7 @@ Held later, with time to reconstruct events and involve the wider system.
 | | Left the resuscitation room | | |
 | | Definitive haemorrhage control | | |
 
-*(Chapter 26, Sections 26.35 and 26.36)*
+*(Chapter 28, Sections 28.35 and 28.36)*
 
 ---
 
@@ -117,7 +117,7 @@ Use only the prompts relevant to the case.
 - **Imaging:** Was CT used appropriately, and did it delay definitive care?
 - **Theatre and transfer:** Was the destination ready? Was handover effective?
 
-*(Chapter 26, Sections 26.18 to 26.34)*
+*(Chapter 28, Sections 28.18 to 28.34)*
 
 ---
 
@@ -128,7 +128,7 @@ Use only the prompts relevant to the case.
 - [ ] Actions tracked to completion
 - [ ] Positive practice recognised, not only problems
 
-*(Chapter 28)*
+*(Chapter 30)*
 
 ---
 
@@ -142,4 +142,4 @@ Use only the prompts relevant to the case.
 - Focus on systems and behaviours, not individuals.
 - End with clear, owned actions.
 
-*(Chapter 26, Sections 26.14 to 26.17)*
+*(Chapter 28, Sections 28.14 to 28.17)*
