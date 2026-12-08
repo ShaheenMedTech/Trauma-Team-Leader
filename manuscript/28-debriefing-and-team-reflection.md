@@ -5,18 +5,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
 
 ### Introduction
@@ -269,22 +257,7 @@ This may reveal that:
 
 ### Fixation
 
-Fixation occurs when attention becomes excessively focused on one problem.
-
-Examples include:
-
-- focusing on the airway while haemorrhage continues,
-- repeatedly attempting intravenous access while other routes are available,
-- focusing on an abnormal imaging finding while the patient deteriorates,
-- or continuing a procedure despite changing priorities.
-
-A debrief should ask:
-
-> "Did we become too focused on one problem?"
-
-If so:
-
-> "What could have helped us step back earlier?"
+A debrief should ask whether the team became too focused on one problem, such as the airway while haemorrhage continued or repeated IV attempts while other routes were available, and what could have helped it step back earlier.
 
 ### Loss of Situational Awareness
 
@@ -759,24 +732,7 @@ It also demonstrates that leadership does not require pretending to be infallibl
 
 ### Psychological Safety
 
-Effective debriefing requires psychological safety.
-
-Team members should feel able to say:
-
-- "I was not sure what was happening."
-- "I did not understand the instruction."
-- "I thought someone else had done it."
-- "I was worried about the airway."
-- "I did not know who was leading."
-- "I wanted to speak but could not get the leader's attention."
-- "The equipment was not available."
-- "I think we missed something."
-
-These statements can reveal important problems.
-
-If team members fear humiliation or punishment, they are less likely to disclose them.
-
-Therefore:
+A debrief works only if team members can say things like "I did not understand the instruction", "I thought someone else had done it" or "I wanted to speak but could not get the leader's attention" without fear of humiliation (see Chapter 29).
 
 > **A debrief must be challenging without being threatening.**
 
@@ -802,64 +758,19 @@ This can identify hidden communication failures.
 
 ### Closed-Loop Communication During Debrief
 
-The same communication principles used during resuscitation should be applied to the debrief.
-
-If the leader assigns an action:
-
-> "Sarah, please review whether the blood-warmer was functioning."
-
-Sarah should confirm:
-
-> "I'll check it."
-
-Later:
-
-> "The blood-warmer was functioning, but the tubing was not available."
-
-The team has now completed a communication loop.
+Actions agreed at the debrief need an owner and a reported outcome, just as tasks do during resuscitation. For example, "Sarah, please review whether the blood warmer was functioning" should end with Sarah reporting what she found.
 
 ### The Importance of Speaking Up
-
-Every team member should be able to raise a concern.
 
 A debrief should ask:
 
 > "Did anyone have a concern that they felt unable to raise?"
 
-This is particularly important if the team encountered:
-
-- rapidly changing physiology,
-- airway difficulty,
-- unexpected bleeding,
-- medication errors,
-- equipment problems,
-- or uncertainty about the plan.
-
-The leader should reinforce:
-
 > **Speaking up is a clinical responsibility, not a challenge to authority.**
 
 ### The Two-Challenge Principle
 
-If a team member identifies a significant safety concern and it is not acknowledged, escalation should be possible.
-
-A practical approach is:
-
-#### First challenge
-
-Clearly state the concern.
-
-> "I'm concerned the patient is becoming unstable."
-
-#### Second challenge
-
-If the concern is not addressed:
-
-> "I need the team to stop for a moment. I think we need to reassess the patient now."
-
-The precise institutional escalation process may vary.
-
-The underlying principle remains:
+The debrief should check whether any concern had to be raised twice, or was dropped after one attempt (see the two-challenge principle in Chapter 27).
 
 > **Important safety concerns should not disappear because the hierarchy is strong.**
 
@@ -893,18 +804,6 @@ Possible explanations may include:
 - or the instruction was never closed-loop confirmed.
 
 The goal is to identify the barrier.
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
----
-
-## Key Takeaways
-
-*[Author note: this section is to be written.]*
 
 ---
 

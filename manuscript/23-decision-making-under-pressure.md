@@ -47,7 +47,6 @@ The leader does not have all the answers.
 
 The leader must still decide.
 
-
 ---
 
 ## Learning Objectives
@@ -73,7 +72,6 @@ By the end of this chapter, the reader should be able to:
     certainty is available.
 14. Maintain flexibility when the patient's trajectory changes.
 15. Apply a practical decision-making framework to the trauma resuscitation room.
-
 
 ---
 
@@ -766,7 +764,6 @@ The team should review:
 
 The purpose is learning, not blame.
 
-
 ---
 
 ## Practical Approach
@@ -933,39 +930,7 @@ Anticipation reduces the time between recognition and intervention.
 
 ### The Next Five Minutes
 
-At any point, the leader should be able to answer:
-
-> "What are the three most important things that need to happen in the next
-> five minutes?"
-
-This forces prioritisation.
-
-For example:
-
-1. Continue blood-product resuscitation.
-2. Obtain definitive haemorrhage-control plan.
-3. Prepare for immediate transfer to theatre.
-
-The exact priorities depend on the patient.
-
-### The Next Thirty Minutes
-
-The leader should also maintain a broader horizon.
-
-Ask:
-
-> "Where does this patient need to be in 30 minutes?"
-
-Potential destinations include:
-
-- CT,
-- operating theatre,
-- interventional radiology,
-- ICU,
-- another trauma centre,
-- or another definitive treatment area.
-
-This prevents the team from becoming trapped in the immediate task.
+Decision-making needs two horizons. At any point the leader should be able to name the three most important things for the next five minutes, and say where the patient needs to be in thirty minutes (CT, theatre, interventional radiology, ICU or another centre). This keeps the team from becoming trapped in the immediate task. Chapter 26 develops these time horizons.
 
 ### Immediate Plan and Definitive Plan
 
@@ -1280,22 +1245,6 @@ The leader must determine which threat is:
 1. most immediate,
 2. most reversible,
 3. most time-sensitive.
-
-### Parallel Processing
-
-Major trauma should not always be managed sequentially.
-
-Different team members can simultaneously:
-
-- establish vascular access,
-- control external bleeding,
-- prepare blood products,
-- assess the airway,
-- obtain monitoring,
-- perform ultrasound,
-- and contact definitive services.
-
-The leader coordinates these parallel processes.
 
 ### Avoiding Serial Thinking
 
@@ -1763,7 +1712,6 @@ Before transferring the patient, ask:
 - Who is receiving the patient?
 - What is the contingency plan?
 
-
 ---
 
 ## Role of the Trauma Team Leader
@@ -1906,7 +1854,6 @@ The leader should actively use:
 
 The leader's role is to integrate these inputs into a coherent plan.
 
-
 ---
 
 ## Team Communication
@@ -2036,7 +1983,6 @@ The leader should actively invite observations from:
 - pre-hospital staff,
 - and other team members.
 
-
 ---
 
 ## Common Pitfalls
@@ -2098,7 +2044,6 @@ This produces a more useful review than simply asking:
 #### 14. Failing to anticipate deterioration
 
 #### 15. Confusing a good outcome with a good decision
-
 
 ---
 
@@ -2355,7 +2300,6 @@ The patient's condition is dynamic.
 
 The trauma leader must be dynamic as well.
 
-
 ---
 
 ## Key Takeaways
@@ -2423,28 +2367,6 @@ Establish definitive destination.
 
 State the contingency plan.
 
-### Final Leadership Principle
-
-The trauma team leader is not expected to predict the future.
-
-The leader is expected to:
-
-- recognise danger,
-- make timely decisions,
-- communicate clearly,
-- use the team's information,
-- reassess continuously,
-- anticipate deterioration,
-- and change direction when the evidence changes.
-
-The safest trauma leader is not the person who is always certain.
-
-It is the person who can act decisively while remaining willing to reconsider.
-
-> **Decide. Act. Reassess. Adapt.**
-
-That cycle is at the heart of effective trauma leadership.
-
 ### Chapter Summary
 
 The trauma team leader works in an environment where:
@@ -2475,7 +2397,6 @@ important.
 > **The best trauma decision is not necessarily the most certain decision.
 > It is the decision that best protects the patient with the information
 > available at that moment — followed by continuous reassessment.**
-
 
 ---
 

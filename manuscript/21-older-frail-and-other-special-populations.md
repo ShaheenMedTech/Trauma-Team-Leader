@@ -4,20 +4,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
-
----
-
 ## Key Concepts
 
 ### Introduction
@@ -344,7 +330,6 @@ The leader should identify:
 - the available information;
 - the time-critical decision.
 
-
 ---
 
 ## Practical Approach
@@ -432,7 +417,6 @@ Throughout the resuscitation, ask:
 
 These questions maintain leadership without requiring the leader to personally perform every task.
 
-
 ---
 
 ## Role of the Trauma Team Leader
@@ -480,7 +464,6 @@ Such decisions should involve appropriate senior clinicians and relevant informa
 
 The leader should communicate decisions clearly to the team.
 
-
 ---
 
 ## Team Communication
@@ -521,14 +504,6 @@ Important clinical information should not depend solely on informal translation 
 The principle is:
 
 > **Communication access is part of clinical safety.**
-
-
----
-
-## Common Pitfalls
-
-*[Author note: this section is to be written.]*
-
 
 ---
 
@@ -605,7 +580,6 @@ If necessary:
 > "We will address the immediate life threat first and revisit the specialist recommendation once the patient is stabilised."
 
 This is an application of prioritisation, not a rejection of specialist expertise.
-
 
 ---
 
@@ -699,18 +673,6 @@ Look for deterioration and new information.
 
 Move the patient safely to definitive care.
 
-### Final Mental Model
-
-The leader does not need to know everything about every special population.
-
-The leader needs to recognise when the patient requires a different level of preparation and coordination.
-
-The most useful mental model is:
-
-> **Same structure. Different physiology. Earlier anticipation. Stronger coordination.**
-
-The trauma team leader should remain the person who sees the whole patient when everyone else is necessarily focused on part of the problem.
-
 ### Final Take-Home Messages
 
 Special-population trauma is not primarily a test of how much specialist knowledge the trauma leader personally possesses.
@@ -745,7 +707,6 @@ The strongest leader makes the specialists work together around one patient, one
 And above all:
 
 > **Lead the system, protect the priorities, anticipate the next problem, and never lose sight of the whole patient.**
-
 
 ---
 

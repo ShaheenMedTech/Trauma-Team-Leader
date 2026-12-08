@@ -947,12 +947,6 @@ If deterioration is anticipated, early specialist airway planning may be safer t
 
 ---
 
-## Team Communication
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Common Pitfalls
 
 ### Common Cognitive Errors

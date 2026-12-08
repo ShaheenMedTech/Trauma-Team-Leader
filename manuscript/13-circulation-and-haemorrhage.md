@@ -599,12 +599,6 @@ Diagnostic precision remains important, but it must be balanced against the time
 
 ---
 
-## Team Communication
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Common Pitfalls
 
 ### Common Leadership Errors
@@ -672,12 +666,6 @@ A deteriorating patient may require theatre, interventional radiology, critical 
 **Better approach:**
 
 Mobilise the next level of care before the patient reaches physiological collapse.
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
 
 ---
 

@@ -534,12 +534,6 @@ The key question remains:
 
 ---
 
-## Role of the Trauma Team Leader
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Team Communication
 
 ### Coordinating the Team
@@ -608,12 +602,6 @@ The response must be assessed.
 A patient who is currently compensating may deteriorate rapidly.
 
 The team should prepare for the next likely problem rather than waiting for it to occur.
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
 
 ---
 

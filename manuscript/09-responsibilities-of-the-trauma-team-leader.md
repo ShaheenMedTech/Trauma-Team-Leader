@@ -313,41 +313,7 @@ The leader should delegate routine tasks and retain responsibility for:
 
 ### Continually Reassess the Patient
 
-Trauma management is not a linear checklist.
-
-The patient must be reassessed repeatedly.
-
-After every major intervention, ask:
-
-> Did the patient's physiology improve?
-
-Examples:
-
-After haemorrhage control:
-
-- Has blood pressure improved?
-- Has heart rate changed?
-- Is perfusion improving?
-
-After airway intervention:
-
-- Is oxygenation adequate?
-- Is ventilation adequate?
-- Is the tube position confirmed?
-- Has haemodynamic deterioration occurred?
-
-After chest decompression:
-
-- Has respiratory distress improved?
-- Has oxygenation improved?
-- Has ventilation improved?
-- Is there persistent shock?
-
-After blood products:
-
-- Is haemodynamic status improving?
-- Is bleeding controlled?
-- Is ongoing transfusion required?
+After every major intervention the leader is responsible for checking that physiology has actually improved. Chapter 10 lists what to reassess after airway intervention, chest decompression, haemorrhage control and blood products.
 
 ### Recognise Treatment Failure
 
@@ -411,44 +377,7 @@ The leader must continually determine:
 
 ### Anticipate the Next Problem
 
-Strong trauma leadership is anticipatory.
-
-The leader should think one or two steps ahead.
-
-For example:
-
-If the patient is receiving massive transfusion:
-
-Anticipate:
-
-- Hypothermia
-- Hypocalcaemia
-- Coagulopathy
-- Potassium abnormalities
-- Blood product requirements
-- Ongoing haemorrhage
-- Need for definitive haemorrhage control
-
-If the patient requires emergency intubation:
-
-Anticipate:
-
-- Peri-intubation hypotension
-- Difficult airway
-- Cervical spine considerations
-- Ventilation requirements
-- Sedation
-- Post-intubation monitoring
-
-If the patient is going to CT:
-
-Anticipate:
-
-- Physiological deterioration
-- Monitoring requirements
-- Blood availability
-- Escort personnel
-- Need for immediate return to the resuscitation area
+The leader should think one or two steps ahead: massive transfusion brings hypothermia, hypocalcaemia and coagulopathy; emergency intubation brings peri-intubation hypotension; a trip to CT brings the risk of deterioration away from the resuscitation room. Chapter 26 sets out how to anticipate the next problem.
 
 ### Know When to Escalate
 
@@ -534,33 +463,7 @@ The leader must therefore integrate imaging into the resuscitation strategy rath
 
 ### Coordinate Transfer of Care
 
-A transfer is a high-risk period.
-
-The leader should ensure:
-
-- Airway security
-- Adequate ventilation
-- Appropriate monitoring
-- Vascular access
-- Blood products if required
-- Analgesia and sedation
-- Immobilisation where appropriate
-- Documentation
-- Imaging availability
-- Escort by appropriate personnel
-- Receiving team awareness
-
-Before departure, the leader should communicate:
-
-- Mechanism
-- Major injuries
-- Current physiology
-- Interventions
-- Response
-- Outstanding problems
-- Current treatment
-- Anticipated deterioration
-- Required next steps
+A transfer is a high-risk period. The leader is responsible for ensuring that the patient, equipment, escort and receiving team are ready before departure, and that the handover conveys anticipated deterioration and next steps. Chapter 31 provides the pre-transfer checklist and handover structure.
 
 ### Maintain Documentation Awareness
 
@@ -1148,24 +1051,7 @@ This is particularly important in smaller trauma teams.
 
 ### Leadership Handover
 
-If leadership must change during a resuscitation, the transition should be explicit.
-
-The outgoing leader should state:
-
-- Current physiology
-- Major injuries
-- Treatment completed
-- Response
-- Current concerns
-- Pending investigations
-- Planned destination
-- Immediate next actions
-
-For example:
-
-> "The patient remains hypotensive despite blood products. Pelvic injury is suspected and FAST is positive. The airway is secured. We are preparing for definitive haemorrhage control. The trauma surgeon is present and the operating theatre is being contacted."
-
-The incoming leader should acknowledge the transfer of responsibility.
+If leadership must change during a resuscitation, the transition should be explicit, as described in Chapter 8. The outgoing leader summarises physiology, injuries, treatment and response, concerns and next actions, and the incoming leader acknowledges the transfer of responsibility.
 
 ---
 
@@ -1173,51 +1059,13 @@ The incoming leader should acknowledge the transfer of responsibility.
 
 ### Establish Closed-Loop Communication
 
-Important instructions should be acknowledged.
-
-Leader:
-
-> "Administer one unit of packed red cells now."
-
-Team member:
-
-> "One unit packed red cells now."
-
-Leader:
-
-> "Confirmed."
-
-This provides a closed communication loop.
-
-For critical tasks, the leader should ideally receive confirmation of completion.
-
-For example:
-
-> "Prepare the patient for CT."
-
-The team member should subsequently report:
-
-> "CT is ready."
-
-The leader can then incorporate that information into the next decision.
+For every critical task the leader should receive both acknowledgement and confirmation of completion (for example, "CT is ready"), and then build that information into the next decision. Chapter 24 describes the technique.
 
 ### Maintain a Shared Mental Model
 
-All important team members should understand:
-
-- What is happening.
-- What the major problem is.
-- What has been done.
-- What is being done.
-- What will happen next.
-
-A shared mental model reduces contradictory actions.
-
-For example:
+Keeping the team's shared mental model (Chapter 25) current is one of the leader's duties. For example:
 
 > "This patient remains hypotensive despite blood products and pelvic stabilisation. We suspect ongoing pelvic or intra-abdominal haemorrhage. We are continuing haemorrhage control while preparing for definitive intervention. CT will only occur if physiology permits."
-
-This statement provides a common framework.
 
 ### The Leader Must Protect Team Communication
 
@@ -1271,19 +1119,7 @@ This restores the shared mental model.
 
 ### Encourage Speaking Up
 
-Every team member should be able to raise a safety concern.
-
-For example:
-
-> "Doctor, the blood pressure is falling."
-
-The leader should respond:
-
-> "Thank you. Confirm the current blood pressure."
-
-Then act on the information.
-
-A team in which junior staff are afraid to speak is an unsafe trauma team.
+When a team member reports "The blood pressure is falling", the leader should thank them, confirm the finding and act on it. A team in which junior staff are afraid to speak is an unsafe trauma team (see Chapter 29).
 
 ### Resolve Conflicting Opinions
 

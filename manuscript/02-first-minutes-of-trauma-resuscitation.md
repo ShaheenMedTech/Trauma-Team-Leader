@@ -80,17 +80,7 @@ Changes in physiology, examination findings, or response to treatment should tri
 
 ### Parallel Processing
 
-Major trauma frequently requires several actions to occur simultaneously.
-
-While one clinician assesses the airway, another may assess breathing, another may establish vascular access, and another may prepare blood products or obtain additional information.
-
-Parallel processing should remain coordinated.
-
-It should not become uncontrolled activity.
-
-The Trauma Team Leader must maintain a clear hierarchy of priorities while ensuring that important tasks have identifiable owners.
-
-Parallel processing should therefore increase the speed of appropriate care without obscuring who is responsible for each critical action.
+Parallel processing (Chapter 1) should remain coordinated, not become uncontrolled activity. The leader keeps a clear order of priorities and makes sure every critical task has an identifiable owner.
 
 ### Anticipation
 
@@ -237,15 +227,7 @@ It is an essential part of managing a changing clinical situation.
 
 ### Anticipate the Next Problem
 
-The leader should continuously consider what is likely to happen next.
-
-If the patient has suspected major haemorrhage, blood products and definitive haemorrhage-control resources may need to be prepared before cardiovascular collapse occurs.
-
-If the airway is becoming progressively compromised, advanced airway equipment and appropriate expertise may need to be brought to the bedside before deterioration becomes critical.
-
-If the patient is likely to require operative or interventional management, the relevant team should be activated early enough to avoid preventable delay.
-
-Anticipation converts a reactive resuscitation into a proactive one.
+Even in the first minutes, blood products, advanced airway expertise and operative or interventional teams may need to be prepared before collapse occurs. Anticipation (Chapter 26) converts a reactive resuscitation into a proactive one.
 
 ### Plan Definitive Care
 
@@ -269,22 +251,11 @@ Definitive care should be planned while resuscitation continues.
 
 ### Maintain a Shared Mental Model
 
-As the resuscitation progresses, the leader should periodically summarise the situation to the team.
-
-A concise summary may include:
-
-- the major suspected problems;
-- the patient's current physiological state;
-- interventions already performed;
-- response to those interventions;
-- unresolved threats;
-- and the next intended step.
-
-For example:
+As the resuscitation progresses, the leader should periodically summarise the main problems, current physiology, interventions and response, unresolved threats and the next step:
 
 > **"We have ongoing circulatory compromise with suspected torso haemorrhage. The airway is currently maintained. Blood is being given, we are reassessing the response, and we are preparing for definitive haemorrhage control."**
 
-A shared mental model helps the team understand not only what is happening, but also what is expected to happen next.
+Chapter 25 describes the shared mental model.
 
 ### Practical Mental Model
 
@@ -295,30 +266,6 @@ The first minutes can be summarised as:
 This is not a rigid sequence.
 
 Several steps occur simultaneously, and the cycle may need to restart whenever the patient's condition changes.
-
----
-
-## Role of the Trauma Team Leader
-
-*[Author note: this section is to be written.]*
-
----
-
-## Team Communication
-
-*[Author note: this section is to be written.]*
-
----
-
-## Common Pitfalls
-
-*[Author note: this section is to be written.]*
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
 
 ---
 

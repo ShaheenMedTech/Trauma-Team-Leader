@@ -17,7 +17,13 @@ The governing rule is:
 
 The chapters were placed and renumbered but not de-duplicated, and the
 archived material brought back on 8 December 2026 was inserted word for word.
-Every overlap below is still open.
+On 8 December 2026 a first trimming pass was made: the within-chapter
+repeats listed in Part B (chapters 8, 19, 20, 24, 30, 31) were merged, and
+repeated generic sections on closed-loop communication, speaking up,
+shared mental models, anticipation, reassessment, cognitive bias,
+escalation, handover, the two-challenge principle and parallel processing
+were cut to short applied paragraphs that cross-refer to the canonical
+chapter. Clinical chapters' injury-specific sections were left in place.
 
 ---
 

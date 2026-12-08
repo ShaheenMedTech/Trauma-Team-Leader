@@ -648,11 +648,15 @@ Depending on the patient, additional involvement may include:
 - intensive care;
 - and blood bank services.
 
-The Trauma Team Leader should identify these requirements early.
+The Trauma Team Leader should identify these requirements early and avoid the mindset:
 
-The presence of multiple specialties should not result in diffusion of responsibility.
+> "We will call them if the patient deteriorates."
 
-One clinician must remain clearly responsible for overall trauma leadership.
+A better approach is:
+
+> **Call early when the trajectory suggests they may be required.**
+
+The presence of multiple specialties should not result in diffusion of responsibility. The trauma team leader remains responsible for coordinating the overall resuscitation until leadership is formally transferred.
 
 ### Maternal and Fetal Priorities
 
@@ -689,6 +693,12 @@ Do not delay life-saving treatment for:
 - complete obstetric history;
 - non-essential laboratory testing;
 - or routine fetal assessment.
+
+Catastrophic haemorrhage remains catastrophic haemorrhage, airway compromise remains airway compromise, and tension physiology remains immediately life-threatening. The leader should be explicit:
+
+> "Continue maternal resuscitation. Obstetric assessment is occurring in parallel."
+
+This sentence can prevent dangerous task competition.
 
 ### Maternal Cardiac Arrest
 
@@ -1147,54 +1157,7 @@ The central principle is:
 
 The leader should therefore protect the mother's airway, oxygenation, circulation, and haemorrhage control while ensuring that pregnancy-specific considerations are addressed in parallel.
 
-### Early Identification of Pregnancy
-
-Pregnancy status should be established early when relevant.
-
-The team should determine, where possible:
-
-- whether the patient is pregnant;
-- gestational age;
-- relevant obstetric history;
-- known complications;
-- fetal considerations;
-- obstetric care provider.
-
-This information should be communicated clearly.
-
-The leader should also recognise that patients may not know or may not be able to communicate gestational age.
-
-The team should use available information rather than delaying life-saving treatment.
-
-### Early Specialist Involvement in Pregnancy Trauma
-
-Significant trauma during pregnancy may require early involvement of appropriate specialists.
-
-Depending on the situation, this may include:
-
-- obstetrics;
-- anaesthesia;
-- neonatology;
-- surgery;
-- radiology;
-- transfusion services;
-- intensive care.
-
-The leader should avoid the mindset:
-
-> "We will call them if the patient deteriorates."
-
-A better approach is:
-
-> **Call early when the trajectory suggests they may be required.**
-
-Specialist involvement should not mean loss of leadership.
-
-The trauma team leader remains responsible for coordinating the overall resuscitation until leadership is formally transferred.
-
-### The Two-Patient Mental Model
-
-A useful mental model is:
+A useful mental model is to hold two patients in mind:
 
 ##### Patient A: Mother
 
@@ -1214,28 +1177,24 @@ and:
 
 These questions should occur in parallel.
 
-### Do Not Delay Maternal Life-Saving Treatment
+### Early Identification of Pregnancy
 
-The leader must actively prevent delays caused by attempts to complete pregnancy-specific assessment before addressing maternal threats.
+Pregnancy status should be established early when relevant.
 
-For example:
+The team should determine, where possible:
 
-- catastrophic haemorrhage remains catastrophic haemorrhage;
-- airway compromise remains airway compromise;
-- tension physiology remains immediately life-threatening;
-- shock requires immediate treatment.
+- whether the patient is pregnant;
+- gestational age;
+- relevant obstetric history;
+- known complications;
+- fetal considerations;
+- obstetric care provider.
 
-The leader should be explicit:
+This information should be communicated clearly.
 
-> "Continue maternal resuscitation. Obstetric assessment is occurring in parallel."
+The leader should also recognise that patients may not know or may not be able to communicate gestational age.
 
-This sentence can prevent dangerous task competition.
-
----
-
-## Team Communication
-
-*[Author note: this section is to be written.]*
+The team should use available information rather than delaying life-saving treatment.
 
 ---
 

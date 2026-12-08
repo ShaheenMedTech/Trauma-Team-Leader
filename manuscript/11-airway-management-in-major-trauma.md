@@ -584,12 +584,6 @@ The airway plan should therefore remain integrated with the entire resuscitation
 
 ---
 
-## Team Communication
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Common Pitfalls
 
 ### Common Errors
@@ -629,12 +623,6 @@ Placement must be assessed and objectively confirmed where appropriate.
 A primary airway strategy should always have a defined response to failure.
 
 The leader should establish this before the first attempt whenever possible.
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
 
 ---
 

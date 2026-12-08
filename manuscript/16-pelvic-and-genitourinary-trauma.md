@@ -692,19 +692,6 @@ It has changed the team's understanding of the injury pattern and influenced the
 
 > **Do not repeatedly manipulate the pelvis, do not anchor on the pelvic fracture as the only source of shock, and do not allow diagnostic investigation to delay definitive haemorrhage control.**
 
-### Final Take-Home Principles
-
-1. Significant pelvic injury may cause life-threatening internal haemorrhage without obvious external bleeding.
-2. Mechanism, physiology, examination, and trajectory must be interpreted together.
-3. Avoid repeated manual manipulation of a potentially unstable pelvis.
-4. Pelvic stabilisation may be an important early intervention when major pelvic injury is suspected.
-5. Persistent instability requires continued assessment for ongoing haemorrhage and other sources of shock.
-6. Perineal and genital examination may reveal important associated injuries.
-7. Blood at the urethral meatus should raise concern for urethral injury.
-8. Suspected urethral injury should influence the approach to urinary catheterisation.
-9. Imaging should answer a clinical question and should not unnecessarily delay definitive treatment.
-10. The Trauma Team Leader must continuously link temporary resuscitation with the pathway to definitive haemorrhage control.
-
 ### Summary
 
 Pelvic trauma requires the Trauma Team Leader to think beyond the obvious fracture.

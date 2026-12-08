@@ -568,12 +568,6 @@ The leader should also consider whether transfer to another area may expose the 
 
 ---
 
-## Team Communication
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Common Pitfalls
 
 ### Common Leadership Errors
@@ -644,12 +638,6 @@ Manage exposure, warming and haemorrhage simultaneously according to priority.
 
 ---
 
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Takeaways
 
 ### Clinical Pearl
@@ -659,24 +647,6 @@ Manage exposure, warming and haemorrhage simultaneously according to priority.
 ### Leadership Pearl
 
 > **The best Trauma Team Leader exposes the patient enough to find the injuries, while protecting the patient from the consequences of being exposed.**
-
-### Final Takeaway
-
-Exposure completes the physical assessment of the trauma patient, but it must be performed deliberately.
-
-The patient should be exposed sufficiently to identify important injuries while simultaneously protecting against environmental heat loss.
-
-Temperature should be treated as part of the patient's physiological trajectory, particularly in major haemorrhage, prolonged resuscitation, cold environments, burns, and other situations associated with significant heat loss.
-
-The Trauma Team Leader should continuously connect:
-
-> **Exposure + Environment + Temperature + Overall Physiology**
-
-The goal is not simply to expose the patient.
-
-It is to:
-
-> **Expose → Identify → Protect → Warm → Reassess**
 
 ### Summary
 

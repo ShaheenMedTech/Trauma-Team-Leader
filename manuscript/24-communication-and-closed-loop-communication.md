@@ -388,23 +388,9 @@ The goal is:
 
 ### The Shared Mental Model
 
-A high-performing trauma team should have a shared understanding of:
-
-- The patient's current condition
-- The major threats
-- What has already been done
-- What is being done now
-- What needs to happen next
-- What could go wrong
-- What the destination is
-
-The leader creates and maintains this shared mental model.
-
-A useful periodic summary is:
+Communication is how the leader creates and maintains the team's shared mental model (Chapter 25). A periodic summary takes seconds:
 
 > "Current situation: ongoing haemorrhagic shock. Airway secured. Chest currently stable. Pelvic haemorrhage remains the leading concern. Blood is running. We are preparing for definitive haemorrhage control."
-
-This takes seconds but can significantly improve team alignment.
 
 ### Communication and Team Trust
 
@@ -719,7 +705,7 @@ This prevents team members from continuing with an outdated plan.
 
 ### The Leader's Periodic Update
 
-During prolonged resuscitation, the leader should periodically pause and summarise.
+During prolonged resuscitation and at important transition points, the leader should briefly pause the team and summarise (for example, "Pause for a ten-second update"). This resets the team's shared mental model.
 
 A practical structure is:
 
@@ -917,15 +903,11 @@ The leader should explicitly communicate:
 
 > "We are transferring to theatre for definitive haemorrhage control."
 
-### Handover as a Communication Event
+Before leaving, a brief end-of-resuscitation summary gives the team and the receiving clinicians a shared final mental model:
 
-Handover should not be treated as a simple recitation of facts.
+> “We have a 34-year-old male following high-speed trauma. Major injuries include suspected intra-abdominal haemorrhage and left femoral injury. He remains haemodynamically unstable despite blood-product resuscitation. Airway is currently maintained. The patient is going directly to theatre for definitive haemorrhage control. Anaesthesia and surgery are accompanying him. Ongoing blood products will continue during transfer.”
 
-The receiving team needs to understand:
-
-> **What happened → what has been done → what is still wrong → what needs to happen next**
-
-The leader should ensure that critical information is transferred accurately.
+The structure of the handover itself is covered in Chapter 31.
 
 ### Communication and Documentation
 
@@ -986,44 +968,6 @@ Therefore, the leader should:
 A simple communication architecture is:
 
 > **Priority → instruction → confirmation → result**
-
-### The Communication Pause
-
-At important transition points, the leader can briefly pause the team.
-
-For example:
-
-> "Pause for a ten-second update."
-
-Then:
-
-> "Airway secured. Ventilation adequate. Still hypotensive. External bleeding controlled. Blood running. Main concern remains internal haemorrhage. Next step is definitive haemorrhage control."
-
-This can reset the team's shared mental model.
-
-### The One-Minute Team Update
-
-A useful structure during prolonged resuscitation is:
-
-#### 1. Current state
-
-> "Patient remains unstable."
-
-#### 2. Main threats
-
-> "Ongoing haemorrhage is the leading concern."
-
-#### 3. Completed interventions
-
-> "Airway secured, pelvic binder applied, blood products running."
-
-#### 4. Outstanding actions
-
-> "Definitive haemorrhage control is pending."
-
-#### 5. Next decision
-
-> "We are proceeding to theatre."
 
 ### Communication and Situational Awareness
 
@@ -1260,20 +1204,7 @@ Before imaging, communicate:
 
 For unstable patients, the team should not allow a routine imaging pathway to override immediate life-saving management.
 
-### Communication During CT
-
-The trauma team leader should maintain situational awareness.
-
-CT may reveal:
-
-* Unexpected haemorrhage
-* Expanding haematoma
-* Major vascular injury
-* Intracranial injury
-* Spinal injury
-* Thoracic injury
-
-A major finding should be communicated immediately.
+During CT, the leader should maintain situational awareness. A major finding, such as active haemorrhage, an expanding haematoma, or a major vascular, intracranial, spinal or thoracic injury, should be communicated immediately:
 
 > “CT demonstrates active intra-abdominal bleeding. We are not returning to the resuscitation room; we are proceeding directly to theatre.”
 
@@ -1380,14 +1311,6 @@ Who is doing it, and has it been completed?
 
 A leader who manages all three levels is more likely to maintain control of the resuscitation.
 
-### The End-of-Resuscitation Brief
-
-Before leaving the resuscitation room, the leader should briefly summarise:
-
-> “We have a 34-year-old male following high-speed trauma. Major injuries include suspected intra-abdominal haemorrhage and left femoral injury. He remains haemodynamically unstable despite blood-product resuscitation. Airway is currently maintained. The patient is going directly to theatre for definitive haemorrhage control. Anaesthesia and surgery are accompanying him. Ongoing blood products will continue during transfer.”
-
-This provides a shared final mental model.
-
 ### Practical Communication Algorithm
 
 A simple trauma-team communication algorithm is:
@@ -1488,23 +1411,6 @@ Communicate the new situation.
 This creates a continuous cycle:
 
 > **Observe → communicate → act → confirm → reassess → communicate again**
-
-### Final Practical Checklist
-
-Before moving on from a major problem, the trauma leader should ask:
-
-- What did we find?
-- Has the team heard it?
-- What does it mean?
-- What is the immediate priority?
-- Who is doing what?
-- Has the instruction been acknowledged?
-- Has the intervention been completed?
-- What was the response?
-- Does the plan need to change?
-- Does the whole team know the new plan?
-
----
 
 ## Role of the Trauma Team Leader
 
@@ -1691,106 +1597,6 @@ This converts challenge into useful information.
 
 ## Common Pitfalls
 
-### Pitfall 1 — Giving instructions to the room
-
-> "Someone get blood."
-
-#### Correction
-
-Name the person.
-
----
-
-### Pitfall 2 — Assuming completion
-
-> "Give the medication."
-
-Then moving on.
-
-#### Correction
-
-Require confirmation.
-
----
-
-### Pitfall 3 — Speaking too quickly
-
-Rapid speech may reduce comprehension.
-
-#### Correction
-
-Use short, clear statements.
-
----
-
-### Pitfall 4 — Excessive discussion
-
-Long conversations can obscure urgent information.
-
-#### Correction
-
-Prioritise actionable information.
-
----
-
-### Pitfall 5 — Failure to announce deterioration
-
-The team may continue following an outdated plan.
-
-#### Correction
-
-Call out major physiological changes.
-
----
-
-### Pitfall 6 — Ignoring challenge
-
-This suppresses useful information.
-
-#### Correction
-
-Ask:
-
-> "What are you seeing?"
-
----
-
-### Pitfall 7 — No periodic summary
-
-The team gradually develops different understandings of the situation.
-
-#### Correction
-
-Use brief communication pauses.
-
----
-
-### Pitfall 8 — Communication dominated by hierarchy
-
-Junior staff may stop speaking.
-
-#### Correction
-
-Explicitly invite concerns.
-
----
-
-### Pitfall 9 — Vague language
-
-Words such as:
-
-> "Soon."
-
-> "Maybe."
-
-> "Someone."
-
-create ambiguity.
-
-#### Correction
-
-Use specific actions and responsibilities.
-
 ### Communication Failure: The Unnamed Task
 
 #### Example
@@ -1924,6 +1730,24 @@ The leader should actively reduce this barrier.
 For example:
 
 > "If you see deterioration, interrupt me."
+
+### Communication Failure: Delivery and Language
+
+Rapid speech, vague words such as "soon", "maybe" or "someone", and ignoring a team member's challenge all create avoidable ambiguity.
+
+#### Correction
+
+Use short, clear statements with specific actions and named responsibilities, and respond to challenge by asking:
+
+> "What are you seeing?"
+
+### Communication Failure: No Periodic Summary
+
+Without periodic summaries, the team gradually develops different understandings of the situation.
+
+#### Correction
+
+Use brief communication pauses to restate the current state, the main threat and the next step.
 
 ---
 
@@ -2105,71 +1929,7 @@ The communication system has therefore prevented a potentially dangerous plan fr
 
 ---
 
-### Case-Based Discussion 1 — Missed Instruction
-
-A patient arrives with massive external haemorrhage.
-
-The leader says:
-
-> “Someone apply pressure to the wound.”
-
-Nobody responds.
-
-Two minutes later the wound is still bleeding.
-
-##### Questions
-
-1. What went wrong?
-2. How could the instruction have been phrased?
-3. How should completion have been confirmed?
-
-##### Suggested answer
-
-The instruction lacked task ownership.
-
-Better:
-
-> “Nurse Ahmed, apply direct pressure to the wound now and tell me when bleeding is controlled.”
-
-Response:
-
-> “Pressure applied.”
-
-Later:
-
-> “Bleeding controlled.”
-
-### Case-Based Discussion 2 — Speaking Up
-
-During resuscitation, the anaesthetic assistant says:
-
-> “The oxygen saturation is falling.”
-
-The team leader is discussing the CT findings with the surgeon.
-
-The leader ignores the comment.
-
-The saturation falls further.
-
-##### Questions
-
-1. What communication failure occurred?
-2. What should the leader have done?
-3. How can the team culture be improved?
-
-##### Suggested answer
-
-The leader failed to acknowledge a safety-critical call-out.
-
-The appropriate response would be:
-
-> “Thank you. What is the current saturation?”
-
-Then immediately reassess the airway and breathing.
-
-Team members should be encouraged to communicate deterioration immediately.
-
-### Case-Based Discussion 3 — Competing Priorities
+### Case-Based Discussion — Competing Priorities
 
 A patient has:
 
@@ -2190,34 +1950,7 @@ The exact sequence of interventions will depend on the patient's physiology and 
 
 **Do not allow a downstream plan to distract from an immediate life threat.**
 
-### Case-Based Discussion 4 — Communication Breakdown
-
-Three team members believe that the major haemorrhage protocol has been activated.
-
-It has not.
-
-##### Why did this happen?
-
-Likely causes include:
-
-* Ambiguous instruction
-* No named individual
-* No closed-loop confirmation
-* Assumption that another team member had completed the task
-
-##### Correct approach
-
-> “Nurse two, activate the major haemorrhage protocol now.”
-
-> “Activating now.”
-
-> “Confirm when active.”
-
-> “Protocol active.”
-
-> “Confirmed.”
-
-### Case-Based Discussion 5 — The Quiet Team Member
+### Case-Based Discussion — The Quiet Team Member
 
 A junior doctor appears concerned but does not speak.
 

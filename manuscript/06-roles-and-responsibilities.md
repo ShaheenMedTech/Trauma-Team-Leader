@@ -191,34 +191,6 @@ The trauma team leader:
 
 The leader must avoid becoming trapped at Level 1.
 
-### Parallel Processing
-
-A major advantage of trauma teams is the ability to perform tasks simultaneously.
-
-For example:
-
-While:
-
-- Airway is assessed,
-
-another clinician can:
-
-- Assess breathing,
-
-while another:
-
-- Establishes vascular access,
-
-while nursing staff:
-
-- Prepare blood products,
-
-and the leader:
-
-- Coordinates the overall resuscitation.
-
-The leader should actively use this parallel capacity.
-
 ### Avoiding Sequential Thinking
 
 A poorly coordinated team may work sequentially:
@@ -1116,28 +1088,7 @@ It is to ensure that the right tasks are performed at the right time.
 
 ### Closed-Loop Task Allocation
 
-When a task is assigned, the recipient should acknowledge it.
-
-Leader:
-
-> "Ahmed, activate the major haemorrhage protocol."
-
-Team member:
-
-> "Activating the major haemorrhage protocol."
-
-Later:
-
-> "Major haemorrhage protocol activated. Blood is on the way."
-
-This creates a closed communication loop.
-
-It confirms:
-
-1. The instruction was heard.
-2. The instruction was understood.
-3. The task was performed.
-4. The leader receives confirmation.
+When a task is assigned, the recipient should acknowledge it and later report completion, so the leader knows the instruction was heard, understood and performed (see Chapter 24).
 
 ### Communication Between Roles
 
@@ -1189,19 +1140,7 @@ A useful statement during the briefing is:
 
 ### Psychological Safety
 
-Effective trauma teams require an environment where appropriate challenge is accepted.
-
-A junior clinician should be able to say:
-
-> "I am concerned this patient has a tension pneumothorax."
-
-without fear of inappropriate criticism.
-
-The leader should respond to concerns professionally and rapidly.
-
-This does not mean that every suggestion must be accepted.
-
-It means that clinically relevant concerns should be heard and evaluated.
+A junior clinician should be able to say "I am concerned this patient has a tension pneumothorax" without fear of criticism. Not every suggestion must be accepted, but every clinically relevant concern should be heard and evaluated (see Chapter 29).
 
 ### The Leader Should Name the Problem
 

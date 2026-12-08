@@ -690,27 +690,7 @@ This creates a shared mental model.
 
 ### Closed-Loop Communication During the Survey
 
-Commands should be directed to a specific person whenever possible.
-
-Weak:
-
-> "Someone get another IV."
-
-Better:
-
-> "Dr Ahmed, obtain a second large-bore IV."
-
-Then:
-
-> "Second IV being obtained."
-
-And finally:
-
-> "Second IV secured."
-
-The leader should acknowledge completion and continue.
-
-This reduces ambiguity.
+Survey tasks should be given to a named person ("Dr Ahmed, obtain a second large-bore IV"), acknowledged, and reported when complete, so that the leader can move on without assuming. See Chapter 24.
 
 ### The Leader Should Ask for Findings, Not Just Actions
 
@@ -731,24 +711,6 @@ Similarly:
 > "What is the current GCS?"
 
 The leader needs information, not merely confirmation that a task occurred.
-
----
-
-## Common Pitfalls
-
-*[Author note: this section is to be written.]*
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
----
-
-## Key Takeaways
-
-*[Author note: this section is to be written.]*
 
 ---
 

@@ -198,7 +198,7 @@ Status: OPEN
 | Task | Status |
 |---|---|
 | Finish Chapters 2, 4, 10 and 28, which end mid-chapter | OPEN |
-| Write the 66 blueprint sections still marked "this section is to be written" (in 26 chapters) | OPEN |
+| The 66 empty blueprint sections ("this section is to be written") were removed on 8 December 2026 to shorten the book; chapters now omit blueprint sections they do not have | DONE |
 | References for Chs 21, 33 and 36; check Ch 23's list | OPEN |
 | Review the 18 [AUTHOR CHECK] items in the appendices | OPEN |
 | Update section references in the appendices (chapters no longer number their sections) | OPEN |

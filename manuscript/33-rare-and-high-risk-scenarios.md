@@ -2,20 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
-
----
-
 ## Key Concepts
 
 ### Introduction
@@ -278,29 +264,7 @@ This preserves both specialist autonomy and team coordination.
 
 ### When the Leader Should Transfer Leadership
 
-There are situations in which leadership should appropriately be transferred.
-
-Examples include:
-
-- a specialist team taking definitive procedural control;
-- transfer to a surgical environment;
-- transfer to another institution;
-- a paediatric specialist team assuming care;
-- or a consultant-level transition according to local policy.
-
-The transition should be explicit.
-
-The leader should communicate:
-
-- current condition;
-- major injuries;
-- interventions;
-- unresolved threats;
-- response to treatment;
-- pending investigations;
-- and immediate concerns.
-
-Leadership should never disappear accidentally.
+In rare scenarios leadership often passes to a specialist team taking procedural control, to a surgical environment, to another institution or to a paediatric team. The transition should be explicit and accompanied by a structured handover (Chapters 8 and 31). Leadership should never disappear accidentally.
 
 ### Use the Primary Survey as the Anchor
 
@@ -360,7 +324,6 @@ Use a repeated cycle:
 Then repeat.
 
 This prevents the team from becoming attached to the first diagnosis.
-
 
 ---
 
@@ -896,20 +859,7 @@ The worst situation is recognising the need for transfer only after the patient 
 
 ### Transfer Is an Active Intervention
 
-Transfer should not be viewed as administrative movement.
-
-It is a clinical intervention.
-
-The leader must ensure that:
-
-- the patient is appropriately stabilised;
-- airway and breathing are secure;
-- haemorrhage control is adequate;
-- monitoring is appropriate;
-- medications and blood products are available as required;
-- equipment accompanies the patient;
-- receiving clinicians understand the case;
-- and deterioration contingencies are understood.
+Transfer is a clinical intervention, not administrative movement. The patient, equipment, escort and receiving clinicians must be ready, and deterioration contingencies understood, before the patient leaves (see Chapter 31).
 
 ### The Leader's Briefing
 
@@ -1123,7 +1073,6 @@ If not:
 > "What is our next strategy?"
 
 This is particularly important in airway management, haemorrhage control, and resuscitation.
-
 
 ---
 
@@ -1394,30 +1343,6 @@ When the patient deteriorates:
 
 This sequence restores shared awareness.
 
-### The Leader's Transfer Script
-
-Before transfer:
-
-> "Let's confirm the transfer plan."
-
-> "Current diagnosis and major injuries?"
-
-> "Current physiology?"
-
-> "What interventions have been performed?"
-
-> "What remains uncontrolled?"
-
-> "What could deteriorate during transport?"
-
-> "Who is receiving the patient?"
-
-> "Is the receiving team aware of the current condition?"
-
-> "Do we have the equipment and personnel required?"
-
-Only then should the patient leave.
-
 ### The Leader's Final Mental Model
 
 In a rare and high-risk trauma scenario, the leader should repeatedly think:
@@ -1439,7 +1364,6 @@ In a rare and high-risk trauma scenario, the leader should repeatedly think:
 > **Where does the patient need to go?**
 
 These questions provide a stable framework even when the case is unfamiliar.
-
 
 ---
 
@@ -1488,32 +1412,11 @@ This converts disagreement into clinical information.
 
 ### Psychological Safety
 
-Team members must be able to speak up.
-
-A high-performing leader makes it acceptable to say:
-
-- "I am concerned."
-- "I do not think this is working."
-- "The patient is getting worse."
-- "I think we are missing something."
-- "I need help."
-- "Can we reassess?"
-
-The leader should never punish appropriate escalation.
+In rare, high-risk cases the leader must make it acceptable to say "I do not think this is working", "I think we are missing something" or "I need help", and must never punish appropriate escalation. See Chapter 29.
 
 ### The Two-Challenge Principle
 
-If a team member identifies a serious safety concern and it is not acknowledged, they should be encouraged to raise it again clearly.
-
-For example:
-
-> "I am concerned the bleeding is not controlled."
-
-If ignored:
-
-> "I need to escalate this concern. I do not think the bleeding is controlled."
-
-The leader should respond explicitly.
+If a concern is ignored, the team member should raise it again ("I need to escalate this concern. I do not think the bleeding is controlled"), and the leader should respond explicitly. See Chapter 27.
 
 ### Communicating the Rare Case
 
@@ -1586,59 +1489,13 @@ Avoid:
 - multiple instructions to one person;
 - and unnecessary discussion during immediate threats.
 
-
 ---
 
 ## Common Pitfalls
 
-### Avoiding Diagnostic Anchoring
-
-Anchoring occurs when the team becomes attached to an initial explanation.
-
-Examples:
-
-> "It is probably neurogenic shock."
-
-> "The hypotension is probably from the analgesia."
-
-> "The patient is confused because of intoxication."
-
-> "The chest findings are probably just contusions."
-
-The leader should challenge assumptions when the physiology does not fit.
-
-A useful question is:
-
-> **"What else could explain this deterioration?"**
-
 ### Avoiding Premature Closure
 
-Premature closure occurs when the team stops searching after finding one plausible diagnosis.
-
-The leader should ask:
-
-> "What have we not explained?"
-
-For example:
-
-A patient has a pelvic fracture.
-
-But:
-
-- Why is the airway deteriorating?
-- Why is the oxygen requirement increasing?
-- Why is the blood pressure continuing to fall?
-- Why is the abdomen becoming distended?
-
-One diagnosis does not exclude another.
-
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
+In rare and complex cases the leader should ask "What have we not explained?" A pelvic fracture does not explain a deteriorating airway, a rising oxygen requirement or a distending abdomen. One diagnosis does not exclude another.
 
 ---
 
@@ -1726,38 +1583,6 @@ The most important principles of leading rare and high-risk trauma are:
 19. Learn from rare cases systematically.
 20. Keep the patient—not the diagnosis—at the centre of the resuscitation.
 
-### The Central Leadership Principle
-
-Rare trauma is not primarily a test of how many unusual diagnoses the leader can name.
-
-It is a test of whether the leader can maintain a reliable system when uncertainty is high.
-
-The strongest trauma leader does not need to know every possible rare injury.
-
-They need to know:
-
-- how to recognise deterioration;
-- how to prioritise;
-- how to mobilise expertise;
-- how to communicate;
-- how to anticipate failure;
-- how to adapt;
-- and how to keep the team focused on the patient's immediate needs.
-
-The leader's greatest value is not knowing everything.
-
-It is ensuring that the team collectively sees what matters.
-
-> **When the scenario is rare, make the leadership more structured.**
->
-> **When the physiology is unstable, make the priorities simpler.**
->
-> **When uncertainty increases, communicate more clearly.**
->
-> **When the first plan fails, adapt early.**
->
-> **When the case becomes complex, return to fundamentals.**
-
 ### Closing Perspective
 
 The trauma team will occasionally encounter cases for which no one in the room has a complete mental script.
@@ -1779,7 +1604,6 @@ The rare case should therefore not cause the team to abandon its fundamentals.
 It should make those fundamentals more visible.
 
 > **Structured leadership turns an unfamiliar trauma into a manageable sequence of decisions.**
-
 
 ---
 

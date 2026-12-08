@@ -951,12 +951,6 @@ The goal is to avoid discovering the next requirement only after deterioration o
 
 ---
 
-## Team Communication
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Common Pitfalls
 
 ### Common Cognitive Errors
@@ -1169,28 +1163,6 @@ The case illustrates several principles:
 ### Leadership Pearl
 
 > **The Trauma Team Leader should know the patient's neurological baseline, the current neurological state, and the direction of travel at all times.**
-
-### Final Takeaway
-
-The disability assessment is a rapid, structured neurological assessment performed within the wider trauma resuscitation.
-
-Its value lies not in producing a single number but in recognising clinically important change.
-
-The Trauma Team Leader should continuously integrate:
-
-> **Neurological examination + physiology + mechanism + treatment + trajectory**
-
-A patient with traumatic brain injury is particularly vulnerable to secondary physiological insults.
-
-The leader must therefore protect oxygenation and perfusion while simultaneously identifying the cause of neurological abnormality and planning definitive management.
-
-When the neurological state changes, the response should be immediate and structured:
-
-> **Recognise → Reassess <C>ABCDE → Correct reversible threats → Identify cause → Escalate → Reassess**
-
-The purpose of the disability assessment is ultimately simple:
-
-> **Recognise neurological deterioration early enough to change the patient's outcome.**
 
 ### Summary
 

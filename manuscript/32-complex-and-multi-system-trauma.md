@@ -2,18 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
 
 ### Purpose
@@ -419,31 +407,7 @@ The leader must therefore integrate competing physiological priorities.
 
 ### Parallel Processing
 
-Complex trauma cannot be managed effectively by a purely sequential model.
-
-The team may need to perform simultaneously:
-
-- airway assessment
-- oxygenation
-- haemorrhage control
-- vascular access
-- blood sampling
-- blood product preparation
-- pelvic stabilisation
-- chest decompression
-- neurological assessment
-- exposure
-- warming
-- imaging preparation
-- specialist activation
-
-The leader coordinates these streams.
-
-The question is not:
-
-> "What do we do next?"
-
-It is often:
+In complex trauma, airway, haemorrhage control, access, pelvic stabilisation, chest decompression, warming, imaging preparation and specialist activation may all be needed at once. The question is often not "What do we do next?" but:
 
 > **"What needs to happen simultaneously?"**
 
@@ -469,45 +433,7 @@ It is **deliberate cognitive control**.
 
 ### Reassessment After Every Major Intervention
 
-Every major intervention should trigger reassessment.
-
-Examples:
-
-After chest decompression:
-
-- respiratory effort
-- oxygenation
-- chest movement
-- haemodynamics
-
-After blood products:
-
-- blood pressure
-- heart rate
-- perfusion
-- ongoing bleeding
-- temperature
-- laboratory markers
-
-After intubation:
-
-- oxygenation
-- ventilation
-- tube position
-- haemodynamics
-- neurological status
-
-After pelvic stabilisation:
-
-- haemodynamic response
-- ongoing blood loss
-- need for definitive haemorrhage control
-
-Never assume:
-
-> "The intervention worked."
-
-Ask:
+Every major intervention, including pelvic stabilisation, should trigger reassessment (Chapter 10). Ask:
 
 > **"What changed after the intervention?"**
 
@@ -825,26 +751,7 @@ Leadership includes the ability to abandon an ineffective strategy.
 
 ### Transfer of the Critically Injured Patient
 
-A complex trauma transfer is itself a high-risk procedure.
-
-Before transfer, confirm:
-
-- airway secured if required
-- ventilation adequate
-- haemorrhage controlled as far as possible
-- blood products available
-- monitoring established
-- medications available
-- analgesia/sedation addressed
-- drains secured
-- lines secured
-- documentation complete
-- receiving team informed
-- destination confirmed
-
-The leader should not assume that transfer is merely a transport problem.
-
-It is a continuation of resuscitation.
+A complex trauma transfer is a high-risk procedure and a continuation of resuscitation, not a transport problem. Use the pre-transfer checklist in Chapter 31.
 
 ### The Three-Level Trauma Plan
 
@@ -1070,23 +977,7 @@ The destination should be anticipated early.
 
 ### Anticipatory Leadership
 
-In complex trauma, waiting for deterioration is often too late.
-
-If the leader believes the patient is likely to deteriorate, preparations should begin early.
-
-Examples:
-
-- activate blood products
-- prepare airway equipment
-- notify theatre
-- contact specialist teams
-- prepare warming measures
-- arrange transfer
-- prepare additional vascular access
-- alert radiology
-- prepare for massive haemorrhage
-
-The principle is:
+In complex trauma, waiting for deterioration is often too late. If deterioration is likely, blood, airway equipment, theatre, specialists, warming and transfer should be prepared early (see Chapter 26).
 
 > **Prepare before the physiological crash.**
 
@@ -1236,24 +1127,7 @@ Clear decisions prevent drift.
 
 ### Closed-Loop Communication in Complex Trauma
 
-Every critical instruction should ideally follow:
-
-1. instruction
-2. acknowledgement
-3. action
-4. confirmation
-
-Example:
-
-> "Prepare the massive haemorrhage protocol."
-
-> "Massive haemorrhage protocol activated."
-
-Later:
-
-> "Blood is ready."
-
-This allows the leader to maintain an accurate mental model of what has actually happened.
+In complex trauma, closed-loop communication (Chapter 24) keeps the leader's picture of what has actually happened accurate when many tasks run at once.
 
 ### Control the Information Flow
 
@@ -1321,45 +1195,7 @@ This creates a shared mental model.
 
 ### Handover in Complex Trauma
 
-The receiving team needs a concise but complete picture.
-
-A useful structure includes:
-
-#### Patient
-
-Age, sex and relevant background.
-
-#### Mechanism
-
-How the injury occurred.
-
-#### Injuries
-
-Known major injuries.
-
-#### Physiology
-
-Current and worst physiological state.
-
-#### Interventions
-
-What has been done.
-
-#### Response
-
-How the patient responded.
-
-#### Blood products
-
-What has been administered and what remains available.
-
-#### Outstanding threats
-
-What remains uncontrolled or uncertain.
-
-#### Plan
-
-What is expected to happen next.
+In complex trauma the handover (Chapter 31) should include the worst physiological state as well as the current one, the blood products given and still available, and what remains uncontrolled or uncertain.
 
 ### The "What Are You Worried About?" Question
 
@@ -1458,32 +1294,7 @@ The leader should deliberately ask:
 
 ### Avoiding Anchoring
 
-Anchoring occurs when the team commits prematurely to one explanation.
-
-Examples:
-
-> "The hypotension is from the pelvic fracture."
-
-But the patient may also have:
-
-- chest haemorrhage
-- abdominal haemorrhage
-- cardiac injury
-- tension pneumothorax
-
-Or:
-
-> "The reduced consciousness is the head injury."
-
-But the patient may also have:
-
-- hypoxia
-- hypotension
-- hypoglycaemia
-- intoxication
-- seizures
-
-The leader should periodically challenge the working diagnosis.
+In multi-system trauma, the first explanation is rarely the only one. "The hypotension is from the pelvic fracture" may hide chest, abdominal or cardiac bleeding or tension pneumothorax; "the reduced consciousness is the head injury" may hide hypoxia, hypotension or hypoglycaemia. The leader should periodically challenge the working diagnosis (see Chapter 29).
 
 ### Avoiding Premature Closure
 
@@ -1706,32 +1517,6 @@ Then make the decision explicit.
 
 ## Key Takeaways
 
-### The Final Leadership Summary
-
-The leader of a complex trauma team should continually perform five functions:
-
-#### 1. See
-
-Understand the whole patient.
-
-#### 2. Prioritise
-
-Identify what matters most now.
-
-#### 3. Coordinate
-
-Make multiple actions occur together.
-
-#### 4. Anticipate
-
-Prepare for the next deterioration.
-
-#### 5. Reassess
-
-Determine whether the strategy is working.
-
-This cycle continues until the patient reaches definitive care.
-
 ### Key Principles
 
 > **Treat physiology before becoming distracted by anatomy.**
@@ -1761,32 +1546,6 @@ This cycle continues until the patient reaches definitive care.
 > **A plan must change when the patient's condition changes.**
 
 > **The leader must always know the next destination.**
-
-### The Trauma Team Leader's Final Mental Model
-
-When faced with a complex trauma patient, think:
-
-> **What is happening?**
-
-> **What is killing the patient?**
-
-> **What can I reverse immediately?**
-
-> **What needs to happen in parallel?**
-
-> **What am I missing?**
-
-> **Is the patient responding?**
-
-> **What is likely to happen next?**
-
-> **What definitive treatment is required?**
-
-> **Where does this patient need to go?**
-
-> **Does everyone know the plan?**
-
-Then repeat.
 
 ### Conclusion
 

@@ -246,151 +246,11 @@ The leader therefore contributes to patient care even when not personally perfor
 
 ### Leadership During the Primary Survey
 
-The Trauma Team Leader should coordinate the primary survey rather than personally perform every component.
-
-A structured approach provides the framework.
-
-#### Catastrophic Haemorrhage
-
-The leader asks:
-
-- Is there catastrophic external bleeding?
-- Is direct pressure effective?
-- Is a tourniquet required?
-- Is pelvic haemorrhage possible?
-- Is there evidence of major internal haemorrhage?
-- Has blood been requested or activated?
-
-The leader should simultaneously consider definitive haemorrhage control.
-
----
-
-#### Airway
-
-The leader should ensure that airway assessment is occurring and that deterioration is anticipated.
-
-Questions include:
-
-- Is the airway patent?
-- Is the patient protecting it?
-- Is there facial or neck trauma?
-- Is there contamination?
-- Is airway intervention likely to be required?
-- Is cervical spine protection being appropriately maintained?
-- Is the team prepared for a difficult airway?
-
-The leader should not unnecessarily interfere with the airway operator.
-
-Instead, the leader should maintain oversight of the patient's physiology and the next steps.
-
----
-
-#### Breathing
-
-The leader should ensure that life-threatening thoracic injuries are actively considered.
-
-Questions include:
-
-- Is oxygenation adequate?
-- Is ventilation adequate?
-- Are there signs of tension pneumothorax?
-- Is there an open chest wound?
-- Is massive haemothorax possible?
-- Is chest injury affecting haemodynamics?
-
-If an intervention is required, the leader should ensure that it happens promptly and that the response is assessed.
-
----
-
-#### Circulation
-
-The leader integrates:
-
-- Blood pressure.
-- Heart rate.
-- Peripheral perfusion.
-- Mental status.
-- External haemorrhage.
-- Suspected internal bleeding.
-- Blood loss.
-- Response to resuscitation.
-
-The leader must continuously ask:
-
-> "Is this patient bleeding?"
-
-And:
-
-> "Where is the bleeding?"
-
-And:
-
-> "What are we doing about it?"
-
----
-
-#### Disability
-
-The leader ensures assessment of:
-
-- Consciousness.
-- Pupils.
-- Glucose where appropriate.
-- Focal neurological abnormalities.
-- Seizures.
-- Evidence of traumatic brain injury.
-
-The leader must avoid allowing neurological assessment to distract the team from uncontrolled haemorrhage or other immediately reversible threats.
-
----
-
-#### Exposure and Environmental Control
-
-The patient must be adequately exposed to identify injuries.
-
-At the same time:
-
-> Exposure must not become unnecessary heat loss.
-
-The leader ensures that the patient is examined systematically while maintaining appropriate warming measures.
+The Trauma Team Leader should coordinate the primary survey rather than personally perform every component. At each step of the <C>ABCDE sequence the leader ensures that the assessment is happening, that the next intervention is anticipated, and that the response is checked, without interfering unnecessarily with the clinician performing the task. Chapter 10 sets out how the leader leads each step.
 
 ### The Leader Must Continuously Reassess
 
-Trauma resuscitation is dynamic.
-
-A patient's condition can change within minutes.
-
-Therefore, the leader should repeatedly ask:
-
-> "What has changed?"
-
-A useful cycle is:
-
-**Assess → Intervene → Reassess → Reprioritise**
-
-This cycle should continue throughout the resuscitation.
-
-For example:
-
-A patient arrives hypotensive.
-
-The team identifies external haemorrhage and applies direct pressure.
-
-The blood pressure remains low.
-
-The leader must not simply move on because the initial intervention was performed.
-
-The question becomes:
-
-> "Did it work?"
-
-If not:
-
-> "Why not?"
-
-And then:
-
-> "What is the next most important action?"
+Trauma resuscitation is dynamic, so the leader should repeatedly ask "What has changed?" and follow the cycle **Assess → Intervene → Reassess → Reprioritise**. An intervention that has been performed has not necessarily worked: "Did it work? If not, why not? What is the next most important action?" Chapter 10 describes reassessment after each intervention.
 
 ### The Leader Must Think in Parallel
 
@@ -491,35 +351,7 @@ The leader should intervene when necessary, but should otherwise allow competent
 
 ### The Leader Should Anticipate the Next Problem
 
-Reactive leadership is often insufficient in major trauma.
-
-The leader should continuously think one step ahead.
-
-If the patient is receiving blood rapidly:
-
-> What will we need next?
-
-If the airway is deteriorating:
-
-> Are we prepared for definitive airway management?
-
-If the patient remains hypotensive:
-
-> Where is the bleeding?
-
-If a pelvic injury is suspected:
-
-> Is haemorrhage control being addressed?
-
-If the patient is stabilising:
-
-> Is CT appropriate?
-
-If the patient is deteriorating:
-
-> What is the definitive intervention?
-
-This is anticipation.
+Reactive leadership is often insufficient in major trauma. The leader should keep asking what will be needed next: if the patient remains hypotensive, where is the bleeding; if the patient is deteriorating, what is the definitive intervention. Chapter 26 covers anticipation in detail.
 
 ### Maintaining the Big Picture
 
@@ -626,6 +458,38 @@ not simply:
 
 > "What is the number?"
 
+### What Is a Mental Model?
+
+A mental model is an organised internal representation of:
+
+- The patient
+- The mechanism of injury
+- The current physiological state
+- The injuries that may be present
+- The interventions already performed
+- The response to those interventions
+- The uncertainties that remain
+- The likely next events
+- The decisions that may soon be required
+
+In trauma, the mental model is continuously evolving.
+
+It is not a fixed diagnosis.
+
+It is a **working representation of the patient and the resuscitation**.
+
+A useful mental model allows the leader to answer:
+
+> "What is happening to this patient right now?"
+
+and:
+
+> "What is most likely to happen next?"
+
+and:
+
+> "What do we need to do about it?"
+
 ### A Practical Mental Model for the Trauma Team Leader
 
 During the resuscitation, repeatedly ask:
@@ -659,38 +523,6 @@ This creates a continuous leadership loop:
 **Identify → Prioritise → Delegate → Intervene → Reassess → Reprioritise → Escalate → Disposition**
 
 ---
-
-### What Is a Mental Model?
-
-A mental model is an organised internal representation of:
-
-- The patient
-- The mechanism of injury
-- The current physiological state
-- The injuries that may be present
-- The interventions already performed
-- The response to those interventions
-- The uncertainties that remain
-- The likely next events
-- The decisions that may soon be required
-
-In trauma, the mental model is continuously evolving.
-
-It is not a fixed diagnosis.
-
-It is a **working representation of the patient and the resuscitation**.
-
-A useful mental model allows the leader to answer:
-
-> "What is happening to this patient right now?"
-
-and:
-
-> "What is most likely to happen next?"
-
-and:
-
-> "What do we need to do about it?"
 
 ### The Leader's Mental Model Is Not the Same as a Diagnosis
 
@@ -852,56 +684,6 @@ Examples:
 - Non-urgent imaging
 
 This framework is particularly useful when the room becomes cognitively overloaded.
-
-### A Practical Mental Model Template
-
-A trauma team leader can mentally organise the case as:
-
-##### Patient
-
-Who is the patient?
-
-##### Mechanism
-
-What happened?
-
-##### Physiology
-
-How sick is the patient?
-
-##### Anatomy
-
-What injuries are known or suspected?
-
-##### Threats
-
-What can kill the patient now?
-
-##### Interventions
-
-What has been done?
-
-##### Response
-
-Did it work?
-
-##### Uncertainty
-
-What remains unexplained?
-
-##### Next action
-
-What must happen now?
-
-##### Next decision
-
-What decision is approaching?
-
-##### Destination
-
-Where does the patient need to go?
-
-This template can be used repeatedly.
 
 ### The Five-Line Trauma Model
 
@@ -1177,27 +959,7 @@ without fear of being dismissed.
 
 ### Psychological Safety
 
-Trauma teams operate under significant time pressure.
-
-Hierarchical behaviour can discourage junior staff from speaking up.
-
-The leader should actively encourage important concerns to be voiced.
-
-For example:
-
-> "If anyone sees something I have missed, say it immediately."
-
-This simple statement establishes permission to challenge.
-
-If a nurse notices worsening blood loss, the team should hear it.
-
-If an anaesthetist identifies a deteriorating airway, the leader should know.
-
-If a junior doctor notices a new neurological deficit, it should be communicated.
-
-The leader does not need to be the person who notices every problem.
-
-The leader needs to ensure that problems are noticed and acted upon.
+The leader does not need to be the person who notices every problem, but must ensure that problems are noticed and acted upon. A simple statement such as "If anyone sees something I have missed, say it immediately" gives the team permission to challenge. Chapter 29 covers speaking up and psychological safety.
 
 ### Communication With the Team
 
@@ -1221,37 +983,7 @@ The team should understand:
 
 ### Closed-Loop Communication
 
-Important instructions should be acknowledged.
-
-Example:
-
-**Leader:**
-
-> "Give one unit of emergency blood."
-
-**Team member:**
-
-> "One unit of emergency blood."
-
-**Team member later:**
-
-> "One unit given."
-
-**Leader:**
-
-> "Acknowledged."
-
-This reduces the risk that critical instructions are misunderstood or forgotten.
-
-Closed-loop communication is particularly important for:
-
-- Blood products.
-- Medication.
-- Airway interventions.
-- Major procedures.
-- Time-critical imaging.
-- Calls to theatre.
-- Activation of major haemorrhage systems.
+Important instructions should be acknowledged and their completion reported, particularly for blood products, medication, airway interventions, major procedures, time-critical imaging, calls to theatre and activation of major haemorrhage systems. Chapter 24 explains closed-loop communication in full.
 
 ---
 

@@ -912,12 +912,6 @@ The leader should determine whether the next step is:
 
 ---
 
-## Role of the Trauma Team Leader
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Team Communication
 
 ### Communication Within the Trauma Team

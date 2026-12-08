@@ -2,20 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
-
----
-
 ## Key Concepts
 
 ### Introduction
@@ -374,7 +360,6 @@ The leader should therefore ask:
 > "Am I adding more value by doing this procedure, or by coordinating the people who can do it?"
 
 Delegation becomes more important as the number of patients increases.
-
 
 ---
 
@@ -1139,7 +1124,6 @@ After a major incident, the team should reconcile:
 
 A patient should not disappear operationally simply because the immediate crisis has ended.
 
-
 ---
 
 ## Role of the Trauma Team Leader
@@ -1515,7 +1499,6 @@ At regular intervals ask:
 
 These questions are simple enough to use under extreme pressure.
 
-
 ---
 
 ## Team Communication
@@ -1654,27 +1637,7 @@ Protect the clinical team from unnecessary interruption.
 
 ### Psychological Safety During Disaster Response
 
-Mass-casualty incidents increase cognitive and emotional load.
-
-Team members may:
-
-- fear making mistakes
-- hesitate to challenge senior clinicians
-- become overwhelmed
-- experience tunnel vision
-- or become emotionally attached to individual patients.
-
-The leader should explicitly create permission to speak.
-
-For example:
-
-> "If you see a safety problem, say it immediately."
-
-or:
-
-> "Anyone can stop the process if they believe there is an immediate threat to patient safety."
-
-This is a core Human Factors intervention.
+Mass-casualty incidents increase fear of error, hesitation to challenge seniors and tunnel vision. The leader should say explicitly: "Anyone can stop the process if they believe there is an immediate threat to patient safety." Chapter 29 covers psychological safety in general.
 
 ### Encourage Challenge-Response
 
@@ -1764,58 +1727,13 @@ This improves situational awareness.
 
 > "The immediate response is stabilising. We are now moving toward transfer, reconciliation, and recovery."
 
-
 ---
 
 ## Common Pitfalls
 
 ### Cognitive Bias During Mass-Casualty Events
 
-The leader should remain alert to common cognitive errors.
-
-#### Anchoring
-
-Becoming fixed on the initial diagnosis.
-
-#### Confirmation bias
-
-Looking only for evidence supporting the current plan.
-
-#### Availability bias
-
-Overestimating a diagnosis because it is memorable.
-
-#### Premature closure
-
-Stopping assessment too early.
-
-#### Action bias
-
-Doing something simply because action feels preferable to waiting.
-
-#### Omission bias
-
-Failing to act because the intervention feels risky.
-
-#### Framing effect
-
-Allowing the way information is presented to influence prioritisation.
-
-#### Normalcy bias
-
-Assuming the situation is less serious than it actually is.
-
-#### Authority bias
-
-Accepting a senior person's conclusion without adequate challenge.
-
-The leader should periodically ask:
-
-> "What else could explain this?"
-
-and:
-
-> "What information would change our current plan?"
+The cognitive biases described in Chapters 29 and 30 all operate during mass-casualty events. Two are particularly relevant here: **normalcy bias**, assuming the situation is less serious than it is, and **authority bias**, accepting a senior person's conclusion without adequate challenge. The leader should periodically ask: "What information would change our current plan?"
 
 ### Common Leadership Failures
 
@@ -1937,45 +1855,9 @@ Individual effort cannot compensate for system failure.
 
 Build resilient teams and systems.
 
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
-
 ---
 
 ## Key Takeaways
-
-### The Final Leadership Principle
-
-Mass-casualty trauma leadership is not about controlling every detail.
-
-It is about creating a system in which the right things happen in the right order.
-
-The leader must:
-
-- establish command
-- create clarity
-- prioritise patients
-- allocate resources
-- protect capacity
-- anticipate deterioration
-- coordinate teams
-- communicate clearly
-- encourage challenge
-- recognise limitations
-- escalate early
-- protect staff
-- and continuously reassess.
-
-The leader should remain calm enough to think while everyone else is busy acting.
-
-The goal is not to make every decision personally.
-
-The goal is to ensure that the team makes the **right decisions at the right time**.
 
 ### Final Take-Home Messages
 
@@ -2066,7 +1948,6 @@ The best disaster leaders do not simply manage the patients in front of them.
 They manage the **system that will care for the patients who are already here, the patients who are deteriorating, and the patients who have not yet arrived.**
 
 > **In a major incident, leadership means preserving the ability to keep caring for patients when the system is under maximum strain.**
-
 
 ---
 
