@@ -70,6 +70,8 @@ The sequence then proceeds through:
 - **D — Disability**
 - **E — Exposure and environmental control**
 
+The 11th edition of ATLS (2025) writes the same sequence as **xABCDE**, where "x" stands for exsanguinating external haemorrhage. The <C>ABCDE notation used in this book, which originated in military practice, describes the same priority: control catastrophic bleeding first.
+
 The sequence provides structure, but it should not create rigid thinking.
 
 If a life-threatening problem is identified at any stage, the team should intervene immediately.
