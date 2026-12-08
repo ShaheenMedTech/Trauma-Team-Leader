@@ -711,7 +711,7 @@ The key concept is:
 
 Resuscitative hysterotomy should be considered in a pregnant patient with traumatic cardiac arrest when the gestational age is sufficient for the gravid uterus to contribute significantly to aortocaval compression.
 
-The current EAST guideline conditionally recommends resuscitative hysterotomy as soon as possible in traumatic arrest with a viable pregnancy at approximately 20 weeks' gestation or greater.
+The 2025 EAST guideline conditionally recommends resuscitative hysterotomy as soon as possible in pregnant patients at an estimated gestational age of 20 weeks or greater who are undergoing resuscitative thoracotomy for traumatic cardiac arrest.
 
 The procedure should not be delayed while waiting for:
 
