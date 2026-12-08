@@ -2,18 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
 
 ### Introduction
@@ -1500,12 +1488,6 @@ and:
 Improvement is reassuring.
 
 It is not permission to stop thinking.
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
 
 ---
 

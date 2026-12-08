@@ -246,113 +246,7 @@ The leader therefore contributes to patient care even when not personally perfor
 
 ### Leadership During the Primary Survey
 
-The Trauma Team Leader should coordinate the primary survey rather than personally perform every component.
-
-A structured approach provides the framework.
-
-#### Catastrophic Haemorrhage
-
-The leader asks:
-
-- Is there catastrophic external bleeding?
-- Is direct pressure effective?
-- Is a tourniquet required?
-- Is pelvic haemorrhage possible?
-- Is there evidence of major internal haemorrhage?
-- Has blood been requested or activated?
-
-The leader should simultaneously consider definitive haemorrhage control.
-
----
-
-#### Airway
-
-The leader should ensure that airway assessment is occurring and that deterioration is anticipated.
-
-Questions include:
-
-- Is the airway patent?
-- Is the patient protecting it?
-- Is there facial or neck trauma?
-- Is there contamination?
-- Is airway intervention likely to be required?
-- Is cervical spine protection being appropriately maintained?
-- Is the team prepared for a difficult airway?
-
-The leader should not unnecessarily interfere with the airway operator.
-
-Instead, the leader should maintain oversight of the patient's physiology and the next steps.
-
----
-
-#### Breathing
-
-The leader should ensure that life-threatening thoracic injuries are actively considered.
-
-Questions include:
-
-- Is oxygenation adequate?
-- Is ventilation adequate?
-- Are there signs of tension pneumothorax?
-- Is there an open chest wound?
-- Is massive haemothorax possible?
-- Is chest injury affecting haemodynamics?
-
-If an intervention is required, the leader should ensure that it happens promptly and that the response is assessed.
-
----
-
-#### Circulation
-
-The leader integrates:
-
-- Blood pressure.
-- Heart rate.
-- Peripheral perfusion.
-- Mental status.
-- External haemorrhage.
-- Suspected internal bleeding.
-- Blood loss.
-- Response to resuscitation.
-
-The leader must continuously ask:
-
-> "Is this patient bleeding?"
-
-And:
-
-> "Where is the bleeding?"
-
-And:
-
-> "What are we doing about it?"
-
----
-
-#### Disability
-
-The leader ensures assessment of:
-
-- Consciousness.
-- Pupils.
-- Glucose where appropriate.
-- Focal neurological abnormalities.
-- Seizures.
-- Evidence of traumatic brain injury.
-
-The leader must avoid allowing neurological assessment to distract the team from uncontrolled haemorrhage or other immediately reversible threats.
-
----
-
-#### Exposure and Environmental Control
-
-The patient must be adequately exposed to identify injuries.
-
-At the same time:
-
-> Exposure must not become unnecessary heat loss.
-
-The leader ensures that the patient is examined systematically while maintaining appropriate warming measures.
+The Trauma Team Leader should coordinate the primary survey rather than personally perform every component. At each step of the <C>ABCDE sequence the leader ensures that the assessment is happening, that the next intervention is anticipated, and that the response is checked, without interfering unnecessarily with the clinician performing the task. Chapter 10 sets out how the leader leads each step.
 
 ### The Leader Must Continuously Reassess
 
@@ -626,6 +520,38 @@ not simply:
 
 > "What is the number?"
 
+### What Is a Mental Model?
+
+A mental model is an organised internal representation of:
+
+- The patient
+- The mechanism of injury
+- The current physiological state
+- The injuries that may be present
+- The interventions already performed
+- The response to those interventions
+- The uncertainties that remain
+- The likely next events
+- The decisions that may soon be required
+
+In trauma, the mental model is continuously evolving.
+
+It is not a fixed diagnosis.
+
+It is a **working representation of the patient and the resuscitation**.
+
+A useful mental model allows the leader to answer:
+
+> "What is happening to this patient right now?"
+
+and:
+
+> "What is most likely to happen next?"
+
+and:
+
+> "What do we need to do about it?"
+
 ### A Practical Mental Model for the Trauma Team Leader
 
 During the resuscitation, repeatedly ask:
@@ -659,38 +585,6 @@ This creates a continuous leadership loop:
 **Identify → Prioritise → Delegate → Intervene → Reassess → Reprioritise → Escalate → Disposition**
 
 ---
-
-### What Is a Mental Model?
-
-A mental model is an organised internal representation of:
-
-- The patient
-- The mechanism of injury
-- The current physiological state
-- The injuries that may be present
-- The interventions already performed
-- The response to those interventions
-- The uncertainties that remain
-- The likely next events
-- The decisions that may soon be required
-
-In trauma, the mental model is continuously evolving.
-
-It is not a fixed diagnosis.
-
-It is a **working representation of the patient and the resuscitation**.
-
-A useful mental model allows the leader to answer:
-
-> "What is happening to this patient right now?"
-
-and:
-
-> "What is most likely to happen next?"
-
-and:
-
-> "What do we need to do about it?"
 
 ### The Leader's Mental Model Is Not the Same as a Diagnosis
 
@@ -852,56 +746,6 @@ Examples:
 - Non-urgent imaging
 
 This framework is particularly useful when the room becomes cognitively overloaded.
-
-### A Practical Mental Model Template
-
-A trauma team leader can mentally organise the case as:
-
-##### Patient
-
-Who is the patient?
-
-##### Mechanism
-
-What happened?
-
-##### Physiology
-
-How sick is the patient?
-
-##### Anatomy
-
-What injuries are known or suspected?
-
-##### Threats
-
-What can kill the patient now?
-
-##### Interventions
-
-What has been done?
-
-##### Response
-
-Did it work?
-
-##### Uncertainty
-
-What remains unexplained?
-
-##### Next action
-
-What must happen now?
-
-##### Next decision
-
-What decision is approaching?
-
-##### Destination
-
-Where does the patient need to go?
-
-This template can be used repeatedly.
 
 ### The Five-Line Trauma Model
 

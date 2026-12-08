@@ -2,18 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
 
 ### Purpose
@@ -1706,32 +1694,6 @@ Then make the decision explicit.
 
 ## Key Takeaways
 
-### The Final Leadership Summary
-
-The leader of a complex trauma team should continually perform five functions:
-
-#### 1. See
-
-Understand the whole patient.
-
-#### 2. Prioritise
-
-Identify what matters most now.
-
-#### 3. Coordinate
-
-Make multiple actions occur together.
-
-#### 4. Anticipate
-
-Prepare for the next deterioration.
-
-#### 5. Reassess
-
-Determine whether the strategy is working.
-
-This cycle continues until the patient reaches definitive care.
-
 ### Key Principles
 
 > **Treat physiology before becoming distracted by anatomy.**
@@ -1761,32 +1723,6 @@ This cycle continues until the patient reaches definitive care.
 > **A plan must change when the patient's condition changes.**
 
 > **The leader must always know the next destination.**
-
-### The Trauma Team Leader's Final Mental Model
-
-When faced with a complex trauma patient, think:
-
-> **What is happening?**
-
-> **What is killing the patient?**
-
-> **What can I reverse immediately?**
-
-> **What needs to happen in parallel?**
-
-> **What am I missing?**
-
-> **Is the patient responding?**
-
-> **What is likely to happen next?**
-
-> **What definitive treatment is required?**
-
-> **Where does this patient need to go?**
-
-> **Does everyone know the plan?**
-
-Then repeat.
 
 ### Conclusion
 

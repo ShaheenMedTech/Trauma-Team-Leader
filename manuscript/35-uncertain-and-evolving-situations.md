@@ -2,18 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
 
 ### Introduction
@@ -1736,18 +1724,6 @@ The leader should still:
 - monitor trends;
 - communicate clearly;
 - arrange escalation.
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
----
-
-## Key Takeaways
-
-*[Author note: this section is to be written.]*
 
 ---
 

@@ -5,18 +5,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
 
 ### Introduction
@@ -893,18 +881,6 @@ Possible explanations may include:
 - or the instruction was never closed-loop confirmed.
 
 The goal is to identify the barrier.
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
----
-
-## Key Takeaways
-
-*[Author note: this section is to be written.]*
 
 ---
 

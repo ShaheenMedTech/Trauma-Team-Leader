@@ -298,30 +298,6 @@ Several steps occur simultaneously, and the cycle may need to restart whenever t
 
 ---
 
-## Role of the Trauma Team Leader
-
-*[Author note: this section is to be written.]*
-
----
-
-## Team Communication
-
-*[Author note: this section is to be written.]*
-
----
-
-## Common Pitfalls
-
-*[Author note: this section is to be written.]*
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Takeaways
 
 ### Clinical Pearl

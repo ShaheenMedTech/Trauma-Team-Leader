@@ -261,12 +261,6 @@ This creates a cycle of active reassessment rather than passive observation.
 
 ---
 
-## Practical Approach
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Role of the Trauma Team Leader
 
 ### The Role of the Trauma Team Leader
@@ -295,12 +289,6 @@ The detailed responsibilities of the trauma team leader are developed throughout
 
 ---
 
-## Team Communication
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Common Pitfalls
 
 ### Common Cognitive Traps
@@ -322,12 +310,6 @@ The solution is not to eliminate uncertainty.
 Uncertainty is inherent in major trauma.
 
 The solution is to maintain structured reassessment, clear communication, and a willingness to revise the working assessment.
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
 
 ---
 

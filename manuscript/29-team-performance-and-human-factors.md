@@ -2,18 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
 
 ### Team Performance and Human Factors in Trauma Leadership
@@ -2720,12 +2708,6 @@ Then:
 
 ---
 
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Takeaways
 
 1. **Technical competence alone does not guarantee effective trauma team performance.**
@@ -2790,116 +2772,6 @@ A high-performance team is one in which:
 - and the team continuously reassesses the patient.
 
 The team is resilient because it can recover.
-
-### The Leader's Final Mental Model
-
-Throughout the resuscitation, the leader should maintain five simultaneous perspectives:
-
-#### 1. Patient
-
-> What is happening to the patient?
-
-#### 2. Team
-
-> How is the team performing?
-
-#### 3. Information
-
-> What do we know, and what are we missing?
-
-#### 4. Resources
-
-> What do we need now and next?
-
-#### 5. Future
-
-> What is likely to happen next?
-
-If the leader loses one of these perspectives, team performance may deteriorate.
-
-### The Practical Rule
-
-When the room becomes busy:
-
-> Slow the thinking, not the treatment.
-
-When the room becomes noisy:
-
-> Simplify the communication.
-
-When the team becomes overloaded:
-
-> Redistribute the work.
-
-When the diagnosis becomes uncertain:
-
-> Reassess the patient.
-
-When someone raises a concern:
-
-> Listen.
-
-When a procedure fails:
-
-> Move to the next strategy.
-
-When the leader becomes overloaded:
-
-> Ask for help.
-
-When the plan changes:
-
-> Tell the team.
-
-When the patient stabilises:
-
-> Prepare for the next phase.
-
-When the patient leaves the room:
-
-> Reflect and learn.
-
-### Final Principle
-
-Human factors is not an additional topic added to trauma leadership.
-
-It is the way trauma leadership works in the real world.
-
-The trauma leader is managing a patient.
-
-At the same time, the leader is managing:
-
-- attention
-- information
-- people
-- workload
-- resources
-- communication
-- uncertainty
-- stress
-- and time.
-
-The leader must therefore remain clinically engaged without becoming task-fixated.
-
-They must be decisive without becoming authoritarian.
-
-They must invite challenge without losing control.
-
-They must delegate without abandoning responsibility.
-
-They must acknowledge uncertainty without becoming paralysed.
-
-And they must continuously adapt as the patient and team change.
-
-The most important question is not:
-
-> "Can I perform this task?"
-
-It is:
-
-> "What does the patient need the team to achieve next, and how do I make that happen safely?"
-
-That is the essence of human factors in trauma team leadership.
 
 ### Chapter Summary
 

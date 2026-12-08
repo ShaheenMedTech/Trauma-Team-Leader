@@ -735,7 +735,18 @@ The leader should avoid premature accusations while ensuring appropriate safegua
 
 When safeguarding concerns arise, the priority is the child's immediate safety.
 
-Appropriate senior, safeguarding, paediatric, and social-care pathways should be activated according to local policy.
+This does not mean assuming abuse. The leader should ensure that:
+
+- concerns are communicated appropriately, in neutral language;
+- documentation is accurate;
+- appropriate senior, safeguarding, paediatric, and social-care pathways are activated according to local policy;
+- premature conclusions are avoided.
+
+For example:
+
+> "There is an inconsistency between the reported mechanism and the clinical findings. Please document the findings clearly and involve the appropriate safeguarding team."
+
+This is safer than accusation or dismissal.
 
 ### Pain Management
 
@@ -1017,32 +1028,6 @@ A child who is initially compensated may deteriorate quickly.
 
 The leader should therefore maintain a low threshold for reassessment.
 
-### Safeguarding Is Part of Trauma Leadership
-
-In paediatric trauma, the leader must remain alert to the possibility that the injury mechanism may not be straightforward.
-
-This does not mean assuming abuse.
-
-It means recognising when the history, examination, developmental stage, or injury pattern requires further consideration.
-
-The leader should ensure that:
-
-- concerns are communicated appropriately;
-- documentation is accurate;
-- relevant safeguarding pathways are followed;
-- the child remains protected;
-- premature conclusions are avoided.
-
-The leader should use neutral language.
-
-For example:
-
-> "There is an inconsistency between the reported mechanism and the clinical findings. Please document the findings clearly and involve the appropriate safeguarding team."
-
-This is safer than accusation or dismissal.
-
----
-
 ## Team Communication
 
 ### Communication With Children
@@ -1074,33 +1059,12 @@ The leader should therefore distinguish between:
 
 ### Communication With Parents and Carers
 
-Parents and carers may provide important information regarding:
-
-- baseline behaviour;
-- medical history;
-- medications;
-- allergies;
-- developmental status;
-- and the mechanism.
-
-They may also help calm the child.
-
-However, the need for immediate resuscitation should take priority when the child is critically unwell.
-
----
-
-### Communicating With Children and Families
-
 The trauma team leader must manage two communication systems simultaneously:
 
 1. the clinical team;
 2. the child and family.
 
-The presence of distressed parents can create additional noise.
-
-However, parents may also provide critical information.
-
-They may know:
+Distressed parents can add noise, but they may also provide critical information about:
 
 - baseline behaviour;
 - medical history;
@@ -1108,10 +1072,10 @@ They may know:
 - allergies;
 - previous procedures;
 - developmental status;
-- recent events;
+- recent events and the mechanism;
 - changes in consciousness or behaviour.
 
-The leader should therefore avoid automatically excluding them.
+They may also help calm the child. The leader should therefore avoid automatically excluding them, while ensuring that immediate resuscitation takes priority when the child is critically unwell.
 
 A useful approach is to delegate information gathering:
 

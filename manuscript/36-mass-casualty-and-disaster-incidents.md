@@ -2,20 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
-
----
-
 ## Key Concepts
 
 ### Introduction
@@ -374,7 +360,6 @@ The leader should therefore ask:
 > "Am I adding more value by doing this procedure, or by coordinating the people who can do it?"
 
 Delegation becomes more important as the number of patients increases.
-
 
 ---
 
@@ -1139,7 +1124,6 @@ After a major incident, the team should reconcile:
 
 A patient should not disappear operationally simply because the immediate crisis has ended.
 
-
 ---
 
 ## Role of the Trauma Team Leader
@@ -1515,7 +1499,6 @@ At regular intervals ask:
 
 These questions are simple enough to use under extreme pressure.
 
-
 ---
 
 ## Team Communication
@@ -1764,7 +1747,6 @@ This improves situational awareness.
 
 > "The immediate response is stabilising. We are now moving toward transfer, reconciliation, and recovery."
 
-
 ---
 
 ## Common Pitfalls
@@ -1937,45 +1919,9 @@ Individual effort cannot compensate for system failure.
 
 Build resilient teams and systems.
 
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
-
 ---
 
 ## Key Takeaways
-
-### The Final Leadership Principle
-
-Mass-casualty trauma leadership is not about controlling every detail.
-
-It is about creating a system in which the right things happen in the right order.
-
-The leader must:
-
-- establish command
-- create clarity
-- prioritise patients
-- allocate resources
-- protect capacity
-- anticipate deterioration
-- coordinate teams
-- communicate clearly
-- encourage challenge
-- recognise limitations
-- escalate early
-- protect staff
-- and continuously reassess.
-
-The leader should remain calm enough to think while everyone else is busy acting.
-
-The goal is not to make every decision personally.
-
-The goal is to ensure that the team makes the **right decisions at the right time**.
 
 ### Final Take-Home Messages
 
@@ -2066,7 +2012,6 @@ The best disaster leaders do not simply manage the patients in front of them.
 They manage the **system that will care for the patients who are already here, the patients who are deteriorating, and the patients who have not yet arrived.**
 
 > **In a major incident, leadership means preserving the ability to keep caring for patients when the system is under maximum strain.**
-
 
 ---
 

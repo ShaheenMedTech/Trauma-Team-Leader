@@ -734,24 +734,6 @@ The leader needs information, not merely confirmation that a task occurred.
 
 ---
 
-## Common Pitfalls
-
-*[Author note: this section is to be written.]*
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
----
-
-## Key Takeaways
-
-*[Author note: this section is to be written.]*
-
----
-
 ## References
 
 1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.

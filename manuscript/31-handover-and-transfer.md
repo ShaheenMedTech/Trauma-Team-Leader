@@ -2,31 +2,7 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
-
-### Handover, Transfer, Complex Trauma, and Resource Constraints in Trauma Leadership
-
-> Safe trauma leadership requires more than managing an individual clinical problem. The leader must maintain control across transitions, coordinate complex and competing threats, anticipate deterioration, and adapt safely when resources are constrained.
-
-This chapter integrates three closely related leadership domains:
-
-- handover and transfer of the critically injured patient
-- leadership of complex and multi-system trauma
-- leadership when resources, staffing, expertise, equipment, or infrastructure are constrained
-
-The central principle is continuity of clinical ownership: the trauma team leader must maintain situational awareness, communicate clearly, anticipate the next threat, and ensure that responsibility is transferred safely.
 
 ### Introduction
 
@@ -485,19 +461,13 @@ It should mean:
 
 > **Can this patient safely survive the transition?**
 
-### The CT Handover
-
-Before imaging, the radiology team should understand the relevant clinical question.
-
-For example:
+The radiology team should also understand the clinical question. For example:
 
 > "This patient has significant blunt abdominal trauma, persistent tachycardia despite resuscitation, and concern for intra-abdominal haemorrhage."
 
 This is more useful than:
 
 > "Polytrauma for CT."
-
-The clinical question helps the receiving team interpret the examination appropriately.
 
 ### Handover to the Operating Theatre
 
@@ -588,55 +558,7 @@ The leader should ensure that the patient can safely reach the procedural area.
 
 ### The Pre-Transfer Pause
 
-Before leaving the resuscitation area, perform a deliberate pause.
-
-Ask:
-
-#### Patient
-
-* Is the patient sufficiently stabilised for the intended transfer?
-* What remains immediately life-threatening?
-
-#### Airway
-
-* Is the airway secure?
-* Is the airway equipment available?
-
-#### Breathing
-
-* Is oxygen adequate?
-* Is ventilation appropriate?
-* Are chest drains functioning?
-
-#### Circulation
-
-* Are vascular accesses secure?
-* Are infusions running?
-* Is blood available if needed?
-
-#### Monitoring
-
-* Is continuous monitoring available?
-* Is the equipment functioning?
-
-#### Medication
-
-* Are analgesia, sedation and vasoactive drugs sufficient for the journey?
-
-#### Equipment
-
-* Is emergency equipment available?
-
-#### Team
-
-* Who is leading?
-* Who is responsible for airway?
-* Who is responsible for circulation?
-* Who is responsible for monitoring?
-
-#### Destination
-
-* Is the receiving team ready?
+Before leaving the resuscitation area, perform a deliberate pause using the pre-transfer checklist later in this chapter. Two questions should be answered aloud: what remains immediately life-threatening, and who is leading and responsible for airway, circulation and monitoring during the journey.
 
 ### Do Not Transfer to an Unprepared Destination
 
@@ -1260,6 +1182,7 @@ Before leaving the resuscitation area:
 * [ ] Defibrillation capability where required
 * [ ] Spare batteries
 * [ ] Infusion equipment
+* [ ] Analgesia, sedation and vasoactive drugs sufficient for the journey
 
 #### Communication
 
@@ -1269,6 +1192,7 @@ Before leaving the resuscitation area:
 * [ ] Major risks communicated
 * [ ] Pending tasks identified
 * [ ] Responsibility identified
+* [ ] Transfer team roles assigned (leader, airway, circulation, monitoring)
 
 ### The Receiving Team Checklist
 
@@ -1385,56 +1309,6 @@ When time is limited, use:
 
 This structure is short enough for urgent situations but comprehensive enough to preserve the essential clinical picture.
 
-### A Complete Transfer Checklist
-
-#### Before leaving
-
-##### Patient
-
-* [ ] Identity confirmed
-* [ ] Major injuries identified
-* [ ] Current physiology reviewed
-* [ ] Immediate threats addressed
-* [ ] Destination appropriate
-
-##### Airway
-
-* [ ] Airway secure
-* [ ] Difficult airway communicated
-* [ ] Ventilation adequate
-* [ ] Oxygen supply sufficient
-* [ ] Backup equipment available
-
-##### Breathing
-
-* [ ] Chest pathology addressed
-* [ ] Chest drains functioning
-* [ ] Ventilation monitored
-
-##### Circulation
-
-* [ ] IV access secure
-* [ ] Blood products available if needed
-* [ ] Infusions secured
-* [ ] Haemorrhage plan established
-
-##### Monitoring
-
-* [ ] ECG
-* [ ] BP
-* [ ] SpO₂
-* [ ] Capnography where appropriate
-* [ ] Additional monitoring as required
-
-##### Communication
-
-* [ ] Receiving team contacted
-* [ ] Clinical question communicated
-* [ ] Handover prepared
-* [ ] Major concerns highlighted
-* [ ] Pending tasks identified
-* [ ] Responsibility identified
-
 ### Destination-Specific Handover Checklist
 
 #### CT
@@ -1513,38 +1387,6 @@ This may mean:
 * airway support;
 * improved monitoring;
 * or reconsidering the destination.
-
-### Final Leadership Checklist
-
-Before completing a trauma handover, the leader should be able to say:
-
-> **I know who the patient is.**
-
-> **I know what happened.**
-
-> **I know what is injured.**
-
-> **I know how the patient is changing.**
-
-> **I know what we have done.**
-
-> **I know whether it worked.**
-
-> **I know what remains dangerous.**
-
-> **I know what needs to happen next.**
-
-> **I know what could go wrong.**
-
-> **I know what we will do if it happens.**
-
-> **I know who is responsible now.**
-
-And, critically:
-
-> **The receiving team knows these things too.**
-
----
 
 ## Role of the Trauma Team Leader
 

@@ -47,7 +47,6 @@ The leader does not have all the answers.
 
 The leader must still decide.
 
-
 ---
 
 ## Learning Objectives
@@ -73,7 +72,6 @@ By the end of this chapter, the reader should be able to:
     certainty is available.
 14. Maintain flexibility when the patient's trajectory changes.
 15. Apply a practical decision-making framework to the trauma resuscitation room.
-
 
 ---
 
@@ -765,7 +763,6 @@ The team should review:
 - and opportunities for improvement.
 
 The purpose is learning, not blame.
-
 
 ---
 
@@ -1763,7 +1760,6 @@ Before transferring the patient, ask:
 - Who is receiving the patient?
 - What is the contingency plan?
 
-
 ---
 
 ## Role of the Trauma Team Leader
@@ -1906,7 +1902,6 @@ The leader should actively use:
 
 The leader's role is to integrate these inputs into a coherent plan.
 
-
 ---
 
 ## Team Communication
@@ -2036,7 +2031,6 @@ The leader should actively invite observations from:
 - pre-hospital staff,
 - and other team members.
 
-
 ---
 
 ## Common Pitfalls
@@ -2098,7 +2092,6 @@ This produces a more useful review than simply asking:
 #### 14. Failing to anticipate deterioration
 
 #### 15. Confusing a good outcome with a good decision
-
 
 ---
 
@@ -2355,7 +2348,6 @@ The patient's condition is dynamic.
 
 The trauma leader must be dynamic as well.
 
-
 ---
 
 ## Key Takeaways
@@ -2423,28 +2415,6 @@ Establish definitive destination.
 
 State the contingency plan.
 
-### Final Leadership Principle
-
-The trauma team leader is not expected to predict the future.
-
-The leader is expected to:
-
-- recognise danger,
-- make timely decisions,
-- communicate clearly,
-- use the team's information,
-- reassess continuously,
-- anticipate deterioration,
-- and change direction when the evidence changes.
-
-The safest trauma leader is not the person who is always certain.
-
-It is the person who can act decisively while remaining willing to reconsider.
-
-> **Decide. Act. Reassess. Adapt.**
-
-That cycle is at the heart of effective trauma leadership.
-
 ### Chapter Summary
 
 The trauma team leader works in an environment where:
@@ -2475,7 +2445,6 @@ important.
 > **The best trauma decision is not necessarily the most certain decision.
 > It is the decision that best protects the patient with the information
 > available at that moment — followed by continuous reassessment.**
-
 
 ---
 

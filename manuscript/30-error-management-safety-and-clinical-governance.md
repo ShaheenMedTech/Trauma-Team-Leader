@@ -2,18 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
 
 ### Error Management, Safety, and Clinical Governance in Trauma Leadership
@@ -254,6 +242,12 @@ may lead the team toward a different mental model than:
 "Older patient with unexplained collapse and subsequent fall."
 
 The underlying clinical information may be the same.
+
+#### Action and Omission Bias
+
+Action bias is feeling compelled to intervene even when the intervention may not help. Omission bias is avoiding an intervention because the clinician fears causing harm.
+
+The leader should recognise these patterns in themselves and the team.
 
 ### Safety as a Continuous Process
 
@@ -864,6 +858,8 @@ Useful questions include:
 
 These questions interrupt automatic thinking.
 
+Other useful countermeasures include deliberate reassessment, structured primary and secondary surveys, verbalising uncertainty, inviting challenge, reviewing the response to treatment, using checklists where appropriate, involving senior expertise early, and pausing before irreversible decisions when time permits.
+
 ### Reassessment After Every Major Intervention
 
 A major intervention should be followed by reassessment.
@@ -1076,9 +1072,15 @@ Escalation may involve:
 - specialist teams
 - transfer to a higher-level trauma centre
 
-Escalation is not a sign of failure.
+Escalation should occur when the patient is deteriorating, specialist expertise or a major intervention may be needed, the diagnosis remains uncertain and the consequences are significant, resources are insufficient, or transfer is required. The exact pathway depends on the local system.
 
-Failure occurs when help is required but is not requested.
+A useful principle is:
+
+> Escalate before the situation becomes impossible.
+
+Early escalation creates options. Late escalation creates emergencies.
+
+Escalation is not a sign of failure. Failure occurs when help is required but is not requested.
 
 ### Error During a Procedure
 
@@ -1138,28 +1140,6 @@ Examples include:
 - near miss that could have caused significant harm
 
 The trauma team leader should know the local reporting process.
-
-### Near Misses Matter
-
-A near miss is an event that could have caused harm but did not.
-
-Near misses are valuable safety information.
-
-For example:
-
-A wrong medication is prepared but identified before administration.
-
-The patient is not harmed.
-
-However, the system has revealed a vulnerability.
-
-The correct question is not:
-
-> "Did the patient come to harm?"
-
-It is:
-
-> "Why did the error get this far?"
 
 ### Learning From Error
 
@@ -1225,7 +1205,8 @@ Examples:
 - before transfer to theatre
 - before leaving the resuscitation room
 - before changing the primary treatment strategy
-- after unexpected deterioration
+- before induction of anaesthesia or major surgery
+- after unexpected deterioration or a significant change in the diagnosis or plan
 
 A safety pause may include:
 
@@ -1240,6 +1221,8 @@ A safety pause may include:
 > "What is our immediate priority?"
 
 > "What could go wrong during the next step?"
+
+> "Where is the patient going, and who is responsible?"
 
 This takes little time and can prevent major errors.
 
@@ -1492,31 +1475,6 @@ It can reveal:
 - treatment-response relationships;
 - communication gaps.
 
-### Escalation Should Be Early
-
-A useful principle is:
-
-> Escalate before the situation becomes impossible.
-
-Early escalation creates options.
-
-Late escalation creates emergencies.
-
-For example, contacting:
-
-- the trauma surgeon;
-- anaesthesia;
-- orthopaedics;
-- neurosurgery;
-- interventional radiology;
-- intensive care;
-- blood bank;
-- retrieval services;
-
-may be appropriate before the patient reaches a point of physiological collapse.
-
-The exact escalation pathway depends on the local system.
-
 ### Knowing the Limits of the System
 
 Clinical governance requires awareness of organisational capability.
@@ -1629,52 +1587,6 @@ Follow local incident-reporting procedures.
 #### Step 6 — Support the team
 
 Recognise that clinicians involved in adverse events may also require support.
-
-### Countermeasures Against Cognitive Error
-
-Useful countermeasures include:
-
-- deliberate reassessment;
-- structured primary and secondary surveys;
-- verbalising uncertainty;
-- asking for alternative diagnoses;
-- inviting challenge;
-- reviewing response to treatment;
-- using checklists where appropriate;
-- involving senior expertise early;
-- pausing before irreversible decisions when time permits.
-
-A useful question is:
-
-> "What else could explain this?"
-
-Another is:
-
-> "What would I expect to see if our current diagnosis were wrong?"
-
-### Safety Pauses
-
-A safety pause can be useful before a major transition or irreversible intervention.
-
-Examples:
-
-- before emergency transfer;
-- before leaving the resuscitation area;
-- before major surgery;
-- before induction of anaesthesia;
-- before transferring a critically ill patient;
-- when the diagnosis or plan has changed significantly.
-
-A safety pause does not need to be lengthy.
-
-It should establish:
-
-- current problem;
-- current physiology;
-- immediate priorities;
-- destination;
-- responsible clinicians;
-- outstanding risks.
 
 ### Clinical Governance and Mortality Review
 
@@ -1936,9 +1848,7 @@ When uncertain, seek senior advice.
 
 ### Near Misses Matter
 
-A near miss is an event that could have caused harm but did not.
-
-Near misses are valuable because they reveal system weaknesses without requiring patient harm to occur.
+A near miss is an event that could have caused harm but did not. Near misses are valuable because they reveal system weaknesses without requiring patient harm to occur.
 
 Examples:
 
@@ -1947,6 +1857,14 @@ Examples:
 - incorrect patient identified before procedure;
 - missed injury recognised before transfer;
 - equipment failure identified before use.
+
+The correct question is not:
+
+> "Did the patient come to harm?"
+
+It is:
+
+> "Why did the error get this far?"
 
 A team should not wait for harm before improving the system.
 
@@ -2039,40 +1957,6 @@ And ideally:
 ---
 
 ## Role of the Trauma Team Leader
-
-### The Leader Must Invite Challenge
-
-A strong leader does not simply allow questions.
-
-A strong leader actively invites them.
-
-Examples:
-
-> "Does anyone see a problem with this plan?"
-
-> "What are we missing?"
-
-> "Anaesthesia, are you happy with the airway plan?"
-
-> "Surgery, is there anything that changes your operative decision?"
-
-> "Has anyone noticed a deterioration?"
-
-This is particularly important when the team leader has formed a strong initial diagnosis.
-
-The greater the leader's confidence, the greater the risk of premature closure if contradictory information is ignored.
-
-### The Leader's Response to Being Corrected
-
-A leader will sometimes be wrong.
-
-When corrected, the safest response is:
-
-> "You're right. Let's change the plan."
-
-This demonstrates that patient safety is more important than personal authority.
-
-A leader who admits an error early can prevent the team from following an incorrect plan simply because the leader initially proposed it.
 
 ### Safety and Leadership
 
@@ -2169,27 +2053,13 @@ A leader should be able to say:
 
 > "The patient is not responding as expected. We need to change direction."
 
+When a team member corrects the leader, the safest response is:
+
+> "You're right. Let's change the plan."
+
 Changing a plan is not weakness.
 
 Persisting with an unsafe plan because it was previously announced is weakness.
-
-### Escalation Is a Governance Skill
-
-Failure to escalate is a common source of risk.
-
-Escalation should occur when:
-
-- the patient's condition exceeds the team's capability;
-- specialist expertise is required;
-- the diagnosis remains uncertain and the consequences are significant;
-- the patient is deteriorating;
-- resources are insufficient;
-- transfer is required;
-- a major intervention may be needed.
-
-Escalation is not an admission of failure.
-
-It is recognition of the limits of the current system.
 
 ### Professionalism After an Error
 
@@ -2358,6 +2228,16 @@ Useful phrases include:
 
 These statements should be treated as clinical information, not as challenges to authority.
 
+Other team members often have better access to specific information than the leader: the anaesthetist may recognise deteriorating ventilation, the nurse an unexpected change in vital signs, the radiographer a concerning imaging finding, the blood bank a problem with product availability. The leader should therefore actively invite concerns:
+
+> "What am I missing?"
+
+> "Does anyone see a problem with this plan?"
+
+> "Anaesthesia, are you happy with the airway plan?"
+
+This is particularly important when the leader has formed a strong initial diagnosis. The greater the leader's confidence, the greater the risk of premature closure if contradictory information is ignored.
+
 ### Safety-Critical Information
 
 Certain information should be communicated explicitly.
@@ -2413,40 +2293,6 @@ Independent thinking is particularly useful when:
 - the intervention has failed
 - the leader feels strongly anchored to one explanation
 
-### Safety During Handover
-
-Handover should include:
-
-#### Situation
-
-What is happening now?
-
-#### Background
-
-What happened and what injuries are known or suspected?
-
-#### Assessment
-
-What are the current physiological and clinical findings?
-
-#### Actions
-
-What has been done?
-
-#### Response
-
-How has the patient responded?
-
-#### Risks
-
-What remains dangerous?
-
-#### Plan
-
-What needs to happen next?
-
-A safe handover should clearly identify unfinished tasks.
-
 ### Never Hand Over an Unnamed Problem
 
 Avoid statements such as:
@@ -2482,49 +2328,6 @@ Use:
 > "Give me the concern briefly."
 
 This maintains authority while protecting psychological safety.
-
-### Speaking Up and Psychological Safety
-
-A safe trauma team must allow clinicians to raise concerns.
-
-Any member of the team may recognise something that the leader has missed.
-
-This is particularly important because the leader may be focused on:
-
-- overall priorities;
-- haemorrhage control;
-- airway decisions;
-- operative planning;
-- coordination with specialists;
-- transfer arrangements.
-
-Other team members may have better access to specific information.
-
-For example:
-
-The anaesthetist may recognise deteriorating ventilation.
-
-The nurse may notice an unexpected change in vital signs.
-
-The radiographer may identify a concerning imaging finding.
-
-The junior doctor may notice that a medication has not been administered.
-
-The blood bank may identify a problem with product availability.
-
-The team leader should therefore actively invite concerns.
-
-Useful phrases include:
-
-> "If anyone sees a problem, call it out."
-
-> "Tell me if you think our priority needs to change."
-
-> "What am I missing?"
-
-> "Does anyone have a concern about this plan?"
-
-These statements create permission for challenge.
 
 ### Constructive Challenge
 
@@ -2569,49 +2372,7 @@ This creates a shared mental model.
 
 ### Handover as a Governance Event
 
-Handover is a high-risk transition.
-
-Information can be lost when responsibility moves between teams.
-
-The trauma leader should ensure that the receiving team understands:
-
-- mechanism;
-- injuries;
-- physiological trajectory;
-- major interventions;
-- blood products;
-- procedures;
-- imaging;
-- response;
-- unresolved problems;
-- current priorities;
-- anticipated deterioration;
-- outstanding investigations;
-- definitive plan.
-
-The handover should be structured and interactive.
-
-The receiving clinician should have an opportunity to ask questions.
-
-### Closed-Loop Handover
-
-A useful handover structure is:
-
-> "This is what happened."
-
-> "This is what we found."
-
-> "This is what we did."
-
-> "This is how the patient responded."
-
-> "These are the remaining concerns."
-
-> "This is what needs to happen next."
-
-The receiving clinician should confirm understanding of critical issues.
-
-This reduces the risk that responsibility is transferred without shared understanding.
+Handover is a high-risk transition: information can be lost when responsibility moves between teams. It should be structured and interactive, it should name unfinished tasks and remaining risks, and the receiving clinician should confirm understanding of the critical issues. Chapter 31 sets out the handover structure in full.
 
 ### Transfer of Responsibility
 
@@ -2867,42 +2628,6 @@ A professional response is:
 
 The exact requirements for disclosure and reporting depend on local policy and professional regulation.
 
-### Cognitive Error
-
-Trauma leadership is vulnerable to several cognitive traps.
-
-Examples include:
-
-#### Anchoring
-
-Becoming fixed on the initial diagnosis.
-
-#### Premature closure
-
-Stopping the diagnostic process too early.
-
-#### Confirmation bias
-
-Looking primarily for evidence that supports the existing diagnosis.
-
-#### Availability bias
-
-Overestimating a diagnosis because it was recently encountered.
-
-#### Framing effect
-
-Allowing the way information is presented to influence interpretation.
-
-#### Action bias
-
-Feeling compelled to intervene even when the intervention may not help.
-
-#### Omission bias
-
-Avoiding an intervention because the clinician fears causing harm.
-
-The leader should recognise these patterns in themselves and the team.
-
 ### The Danger of Meaningless Metrics
 
 A metric is useful only if it helps answer a meaningful question.
@@ -2923,12 +2648,6 @@ Good governance measures what matters.
 
 ---
 
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Takeaways
 
 1. Error recognition is a patient-safety responsibility, not an admission of incompetence.
@@ -2946,101 +2665,6 @@ Good governance measures what matters.
 13. A just culture distinguishes human error, at-risk behaviour, and reckless behaviour.
 14. The trauma leader should model transparency, escalation, challenge, and professional behaviour.
 15. Good governance closes the loop between what happened, what was learned, and what changes next.
-
-### Key Principles
-
-1. **Patient safety comes before blame.**
-2. **Errors should be detected as early as possible.**
-3. **Near misses are valuable learning opportunities.**
-4. **Not every error is caused by individual negligence.**
-5. **Systems can make errors more or less likely.**
-6. **Closed-loop communication reduces preventable omissions.**
-7. **The leader should actively invite challenge.**
-8. **Cognitive bias can be reduced by deliberate questioning.**
-9. **Every major intervention should be followed by reassessment.**
-10. **Unexpected deterioration requires reassessment, not automatic repetition.**
-11. **Critical tasks should have clear ownership.**
-12. **Escalation should occur early when capability is exceeded.**
-13. **A leader should be willing to change their mind.**
-14. **Calm correction is safer than public blame.**
-15. **Safety is a continuous process throughout resuscitation.**
-
-### Final Perspective
-
-The safest trauma team is not the team that never makes mistakes.
-
-It is the team that is capable of detecting mistakes early, speaking openly about concerns, correcting problems rapidly, and learning from what happens.
-
-The trauma team leader creates the conditions in which this is possible.
-
-A strong leader therefore asks continuously:
-
-> **What could harm this patient next?**
-
-> **How would we know?**
-
-> **Who is watching for it?**
-
-> **What will we do if it happens?**
-
-The ultimate goal is not perfection.
-
-It is **resilient performance**.
-
-A resilient trauma team can recognise uncertainty, adapt to changing conditions, recover from error, and continue to provide coordinated care under pressure.
-
-The leader's role is to make that resilience possible.
-
-### Final Mental Model
-
-The trauma team leader should hold five governance principles in mind:
-
-#### Protect the patient
-
-Immediate clinical safety comes first.
-
-#### Make responsibility clear
-
-Everyone should know who is doing what and who is leading.
-
-#### Speak up early
-
-Concerns should be raised before they become crises.
-
-#### Learn from what happens
-
-Errors, near misses and difficult cases contain information.
-
-#### Change the system
-
-Learning has value only when it improves future care.
-
-### Final Summary
-
-Clinical governance is not something that happens after the trauma team leaves the resuscitation room.
-
-It is embedded in leadership.
-
-The trauma team leader demonstrates governance by:
-
-- recognising unsafe situations;
-- maintaining clear accountability;
-- encouraging challenge;
-- escalating appropriately;
-- documenting significant decisions;
-- supporting safe handover;
-- recognising incidents and near misses;
-- participating in review;
-- identifying system weaknesses;
-- supporting staff;
-- translating learning into improvement.
-
-The strongest leader is not the person who appears never to make an error.
-
-It is the person who creates a system in which errors are detected early, concerns can be voiced, deterioration is recognised, responsibility is clear, and the team learns continuously.
-
-> **Good trauma leadership protects the patient today.
-> Good clinical governance makes the next patient safer tomorrow.**
 
 ### Chapter Summary
 

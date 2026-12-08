@@ -417,12 +417,6 @@ If the response differs from expectation, the team should reconsider:
 
 ---
 
-## Team Communication
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Common Pitfalls
 
 ### Common Errors During the Primary Survey

@@ -1994,41 +1994,6 @@ Multiple experts do not remove the need for a single coordinating leader.
 20. The goal is not for the leader to do everything.
 21. The goal is for the team to do the right things, in the right order, at the right time.
 
-### Final Perspective
-
-The trauma team leader's greatest contribution is rarely a single technical procedure.
-
-It is the ability to maintain a coherent clinical picture while multiple problems evolve simultaneously.
-
-An effective leader knows:
-
-- what must happen now
-- what can happen in parallel
-- what can wait
-- who should perform each task
-- when to escalate
-- when to change direction
-- when the current strategy is failing
-- when the patient is ready to move beyond the resuscitation room
-
-The leader creates order without slowing the team.
-
-The leader creates urgency without creating panic.
-
-The leader delegates without abandoning responsibility.
-
-The leader reassesses without losing momentum.
-
-Ultimately:
-
-> **Prioritisation determines what matters most.**
->
-> **Delegation determines who makes it happen.**
->
-> **Reassessment determines whether it worked.**
->
-> **Leadership connects all three.**
-
 ### Summary
 
 The trauma team leader manages two simultaneous processes:

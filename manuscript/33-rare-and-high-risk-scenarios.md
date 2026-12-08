@@ -2,20 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
-
----
-
 ## Key Concepts
 
 ### Introduction
@@ -360,7 +346,6 @@ Use a repeated cycle:
 Then repeat.
 
 This prevents the team from becoming attached to the first diagnosis.
-
 
 ---
 
@@ -1124,7 +1109,6 @@ If not:
 
 This is particularly important in airway management, haemorrhage control, and resuscitation.
 
-
 ---
 
 ## Role of the Trauma Team Leader
@@ -1440,7 +1424,6 @@ In a rare and high-risk trauma scenario, the leader should repeatedly think:
 
 These questions provide a stable framework even when the case is unfamiliar.
 
-
 ---
 
 ## Team Communication
@@ -1586,7 +1569,6 @@ Avoid:
 - multiple instructions to one person;
 - and unnecessary discussion during immediate threats.
 
-
 ---
 
 ## Common Pitfalls
@@ -1631,14 +1613,6 @@ But:
 - Why is the abdomen becoming distended?
 
 One diagnosis does not exclude another.
-
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
 
 ---
 
@@ -1726,38 +1700,6 @@ The most important principles of leading rare and high-risk trauma are:
 19. Learn from rare cases systematically.
 20. Keep the patient—not the diagnosis—at the centre of the resuscitation.
 
-### The Central Leadership Principle
-
-Rare trauma is not primarily a test of how many unusual diagnoses the leader can name.
-
-It is a test of whether the leader can maintain a reliable system when uncertainty is high.
-
-The strongest trauma leader does not need to know every possible rare injury.
-
-They need to know:
-
-- how to recognise deterioration;
-- how to prioritise;
-- how to mobilise expertise;
-- how to communicate;
-- how to anticipate failure;
-- how to adapt;
-- and how to keep the team focused on the patient's immediate needs.
-
-The leader's greatest value is not knowing everything.
-
-It is ensuring that the team collectively sees what matters.
-
-> **When the scenario is rare, make the leadership more structured.**
->
-> **When the physiology is unstable, make the priorities simpler.**
->
-> **When uncertainty increases, communicate more clearly.**
->
-> **When the first plan fails, adapt early.**
->
-> **When the case becomes complex, return to fundamentals.**
-
 ### Closing Perspective
 
 The trauma team will occasionally encounter cases for which no one in the room has a complete mental script.
@@ -1779,7 +1721,6 @@ The rare case should therefore not cause the team to abandon its fundamentals.
 It should make those fundamentals more visible.
 
 > **Structured leadership turns an unfamiliar trauma into a manageable sequence of decisions.**
-
 
 ---
 

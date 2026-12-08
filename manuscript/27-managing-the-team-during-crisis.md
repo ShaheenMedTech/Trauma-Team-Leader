@@ -2,18 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
 
 ### Introduction
@@ -1980,12 +1968,6 @@ The team continues resuscitation without progressing to definitive care.
 ##### Correction
 
 Ask what the patient needs next and where it can be delivered.
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
 
 ---
 

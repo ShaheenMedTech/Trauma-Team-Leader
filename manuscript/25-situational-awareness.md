@@ -2,18 +2,6 @@
 
 ---
 
-## Clinical Scenario
-
-*[Author note: this section is to be written.]*
-
----
-
-## Learning Objectives
-
-*[Author note: this section is to be written.]*
-
----
-
 ## Key Concepts
 
 ### Why Situational Awareness Matters
@@ -1762,18 +1750,6 @@ or:
 The leader should ask whether the current state is acceptable rather than simply familiar.
 
 > **Familiar does not mean safe.**
-
----
-
-## Case-Based Discussion
-
-*[Author note: this section is to be written.]*
-
----
-
-## Key Takeaways
-
-*[Author note: this section is to be written.]*
 
 ---
 
