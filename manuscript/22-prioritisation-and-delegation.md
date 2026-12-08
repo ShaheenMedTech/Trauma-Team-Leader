@@ -1559,33 +1559,7 @@ Specific delegation creates ownership.
 
 ### Closed-Loop Delegation
 
-Critical tasks should use closed-loop communication.
-
-The sequence is:
-
-> Instruction → Acknowledgement → Action → Completion confirmation
-
-Example:
-
-**Leader:**
-
-> "Nurse, activate the massive haemorrhage protocol."
-
-**Nurse:**
-
-> "Activating the massive haemorrhage protocol."
-
-**Leader:**
-
-> "Thank you."
-
-Later:
-
-**Nurse:**
-
-> "Massive haemorrhage protocol activated. Blood is being prepared."
-
-This confirms that the instruction was understood and completed.
+Delegated critical tasks should follow the closed loop described in Chapter 24: instruction, acknowledgement, action, completion confirmation.
 
 ### Task Allocation Should Be Visible
 

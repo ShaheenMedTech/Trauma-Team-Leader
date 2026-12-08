@@ -1180,31 +1180,7 @@ The exact handover framework may vary by system.
 
 ### The Shared Mental Model
 
-One of the most important outcomes of the briefing is the creation of a shared mental model.
-
-Every member should understand:
-
-- What is happening
-- What is expected
-- What the priorities are
-- What their role is
-- What the likely next steps are
-
-Without a shared mental model, different clinicians may act on different assumptions.
-
-For example:
-
-The surgeon may expect immediate transfer to theatre.
-
-The emergency physician may expect CT.
-
-The anaesthetist may expect immediate intubation.
-
-The nursing team may be preparing for a major haemorrhage.
-
-All may be reasonable.
-
-But the team must agree on the sequence.
+One of the most important outcomes of the briefing is a shared mental model: everyone knows the priorities, their role and the likely next steps. Without it, the surgeon may expect theatre, the emergency physician CT, the anaesthetist immediate intubation and the nurses a major haemorrhage. Each may be reasonable, but the team must agree on the sequence.
 
 ### The Briefing Should Not Become a Rigid Script
 
@@ -1264,35 +1240,7 @@ This confirms that the instruction was heard and completed.
 
 ### Speaking Up
 
-Every member of the trauma team should be able to raise a concern.
-
-The leader should actively encourage this.
-
-For example:
-
-> "If you see something that concerns you, say it immediately."
-
-This is particularly important when:
-
-- The patient's condition changes
-- A procedure is delayed
-- Equipment is unavailable
-- The planned strategy appears unsafe
-- A team member notices an unexpected finding
-
-The leader should create an environment in which speaking up is expected rather than discouraged.
-
-### Psychological Safety
-
-A high-performing trauma team should allow members to communicate concerns without fear of humiliation or retaliation.
-
-The leader can model this behaviour by saying:
-
-> "If anyone disagrees with the plan or sees a safety issue, speak up."
-
-This is not a sign of weak leadership.
-
-It is a component of safe leadership.
+The briefing is the moment to make speaking up an expectation: "If you see something that concerns you, say it immediately." This is particularly relevant when the patient's condition changes, a procedure is delayed, equipment is unavailable, or the plan appears unsafe. Chapter 29 covers speaking up in detail.
 
 ### Briefing the Team About Expected Problems
 

@@ -930,39 +930,7 @@ Anticipation reduces the time between recognition and intervention.
 
 ### The Next Five Minutes
 
-At any point, the leader should be able to answer:
-
-> "What are the three most important things that need to happen in the next
-> five minutes?"
-
-This forces prioritisation.
-
-For example:
-
-1. Continue blood-product resuscitation.
-2. Obtain definitive haemorrhage-control plan.
-3. Prepare for immediate transfer to theatre.
-
-The exact priorities depend on the patient.
-
-### The Next Thirty Minutes
-
-The leader should also maintain a broader horizon.
-
-Ask:
-
-> "Where does this patient need to be in 30 minutes?"
-
-Potential destinations include:
-
-- CT,
-- operating theatre,
-- interventional radiology,
-- ICU,
-- another trauma centre,
-- or another definitive treatment area.
-
-This prevents the team from becoming trapped in the immediate task.
+Decision-making needs two horizons. At any point the leader should be able to name the three most important things for the next five minutes, and say where the patient needs to be in thirty minutes (CT, theatre, interventional radiology, ICU or another centre). This keeps the team from becoming trapped in the immediate task. Chapter 26 develops these time horizons.
 
 ### Immediate Plan and Definitive Plan
 
@@ -1277,22 +1245,6 @@ The leader must determine which threat is:
 1. most immediate,
 2. most reversible,
 3. most time-sensitive.
-
-### Parallel Processing
-
-Major trauma should not always be managed sequentially.
-
-Different team members can simultaneously:
-
-- establish vascular access,
-- control external bleeding,
-- prepare blood products,
-- assess the airway,
-- obtain monitoring,
-- perform ultrasound,
-- and contact definitive services.
-
-The leader coordinates these parallel processes.
 
 ### Avoiding Serial Thinking
 

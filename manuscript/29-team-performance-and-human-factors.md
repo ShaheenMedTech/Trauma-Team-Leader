@@ -1104,27 +1104,7 @@ into:
 
 ### Escalation
 
-The leader should recognise when the current team does not have sufficient capability.
-
-Escalation may involve:
-
-- senior trauma surgery
-- anaesthesia
-- emergency medicine
-- neurosurgery
-- orthopaedics
-- interventional radiology
-- blood bank
-- operating theatre
-- ICU
-- paediatric specialists
-- or external transfer resources
-
-Escalation should occur early enough to be useful.
-
-Calling for help is not a sign of weak leadership.
-
-Failure to call for help when the situation exceeds team capability is poor leadership.
+Escalation (Chapter 9) is also a human-factors behaviour. Calling for help is not a sign of weak leadership; failing to call when the situation exceeds the team's capability is.
 
 ### Resource Management
 
@@ -1239,26 +1219,6 @@ Instead of:
 say:
 
 > "Sarah, activate massive transfusion."
-
-### Team Handover
-
-When leadership changes, the transfer should be explicit.
-
-The outgoing leader should communicate:
-
-- patient identity
-- mechanism
-- current injuries
-- physiological status
-- interventions completed
-- response to treatment
-- unresolved problems
-- current priorities
-- and anticipated next steps
-
-The incoming leader should confirm understanding.
-
-Leadership should not change silently.
 
 ### Human Factors During Massive Haemorrhage
 
@@ -1642,52 +1602,11 @@ The leader must maintain structured attention.
 
 ### Human Factors During Transfer
 
-Transfer creates another high-risk period.
-
-Before transfer, the leader should confirm:
-
-- airway
-- breathing
-- circulation
-- monitoring
-- access
-- medications
-- blood products
-- documentation
-- imaging
-- receiving team
-- destination
-- and escort requirements
-
-The team should know:
-
-> Where are we going?
-
-> Why are we going?
-
-> Who is responsible?
-
-> What could deteriorate during transfer?
+Before transfer the whole team should be able to answer: Where are we going? Why? Who is responsible? What could deteriorate on the way? Chapter 31 provides the pre-transfer checklist.
 
 ### Human Factors During Handover
 
-Handover is a transfer of situational awareness.
-
-A poor handover can undo excellent resuscitation.
-
-The handover should communicate:
-
-- mechanism
-- injuries
-- physiology
-- interventions
-- response
-- current problems
-- outstanding investigations
-- treatment priorities
-- and anticipated deterioration
-
-The receiving team should have the opportunity to clarify.
+Handover is a transfer of situational awareness, and a poor handover can undo an excellent resuscitation. The receiving team should have the opportunity to clarify (see Chapter 31).
 
 ### The Transition From Resuscitation to Definitive Care
 
@@ -2239,25 +2158,7 @@ This preserves both specialist expertise and team structure.
 
 ### Leadership Transfer
 
-Leadership may need to change.
-
-Reasons include:
-
-- arrival of a more appropriate leader
-- deterioration requiring a different skill set
-- shift change
-- fatigue
-- or transition to definitive care
-
-The transfer should be explicit.
-
-> "I am transferring leadership to Dr Ahmed."
-
-The new leader should acknowledge:
-
-> "I am taking leadership."
-
-The team should know who is now responsible.
+Leadership may need to change because a more appropriate leader arrives, the patient needs a different skill set, or because of shift change or fatigue. The transfer should be explicit ("I am transferring leadership to Dr Ahmed"; "I am taking leadership") so that the team knows who is responsible (see Chapter 8).
 
 ### When the Leader Becomes Overloaded
 
@@ -2435,40 +2336,7 @@ Critical information should not disappear into the room.
 
 ### Shared Mental Model
 
-A shared mental model means that team members have a common understanding of:
-
-- the patient's condition
-- current priorities
-- treatment goals
-- roles
-- expected next steps
-- and major threats
-
-Without a shared mental model, individuals may work against one another.
-
-For example:
-
-The surgeon may think:
-
-> "We are preparing for theatre."
-
-The anaesthetist may think:
-
-> "We are still attempting stabilisation."
-
-The nurse may think:
-
-> "We are waiting for CT."
-
-The team leader may think:
-
-> "We are activating massive haemorrhage."
-
-All four may be acting rationally from their own information.
-
-The system is still unsafe.
-
-The leader must create a shared picture.
+Without a shared mental model, team members acting rationally on their own information can work against one another: the surgeon preparing for theatre, the anaesthetist still stabilising, the nurse waiting for CT. Chapter 25 describes how the leader builds and maintains the shared picture.
 
 ### The Running Summary
 

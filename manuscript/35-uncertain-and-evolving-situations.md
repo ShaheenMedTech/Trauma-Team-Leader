@@ -323,34 +323,7 @@ The patient's physiology should always be interpreted in context.
 
 ### Reassessment After Every Major Intervention
 
-Every major intervention should generate a reassessment.
-
-Examples include:
-
-- airway intervention;
-- intubation;
-- chest decompression;
-- chest drain insertion;
-- haemorrhage control;
-- pelvic stabilisation;
-- blood product administration;
-- major fluid administration;
-- sedation;
-- analgesia;
-- transfer;
-- positioning.
-
-The leader should ask:
-
-> "Did that intervention produce the expected effect?"
-
-If yes:
-
-> "How durable is the improvement?"
-
-If no:
-
-> "What alternative explanation must we consider?"
+Every major intervention should generate a reassessment (Chapter 10). Under uncertainty, add two questions: if it worked, "How durable is the improvement?"; if it did not, "What alternative explanation must we consider?"
 
 ### Failure to Improve Is a Diagnostic Signal
 
@@ -515,25 +488,7 @@ Contingency planning prevents the team from improvising during crisis.
 
 ### Anticipate Deterioration Before It Happens
 
-A strong leader asks:
-
-> "What is the next likely deterioration?"
-
-Potential examples include:
-
-- worsening airway oedema;
-- recurrent bleeding;
-- respiratory fatigue;
-- increasing intracranial pressure;
-- hypothermia;
-- coagulopathy;
-- loss of vascular access;
-- equipment failure;
-- deterioration during transport.
-
-The purpose is not prediction for its own sake.
-
-The purpose is preparation.
+Under uncertainty the leader should still ask "What is the next likely deterioration?" (airway oedema, recurrent bleeding, rising intracranial pressure, loss of access, deterioration in transport). The purpose is preparation, not prediction (see Chapter 26).
 
 ### Multiple Simultaneous Problems
 
@@ -1157,19 +1112,7 @@ ACT AGAIN
 
 ### Escalate Early When the Situation Exceeds the Team
 
-Uncertainty should lower the threshold for seeking appropriate help when:
-
-- the patient is deteriorating;
-- the diagnosis is unclear and potentially life-threatening;
-- advanced airway management may be required;
-- major haemorrhage is suspected;
-- specialist intervention may be needed;
-- resources are insufficient;
-- the team is becoming overwhelmed.
-
-Escalation is not an admission of failure.
-
-It is a safety intervention.
+Uncertainty should lower the threshold for escalation (Chapter 9), especially when the diagnosis is unclear and potentially life-threatening or the team is becoming overwhelmed. Escalation is a safety intervention, not an admission of failure.
 
 ### Maintain Leadership During Diagnostic Uncertainty
 
@@ -1310,29 +1253,7 @@ This creates a shared mental model.
 
 ### Shared Mental Models During Uncertainty
 
-The team should understand:
-
-- what the current problem is;
-- what is suspected;
-- what has already been done;
-- what remains outstanding;
-- what the next decision point is.
-
-Without this, different team members may operate according to different assumptions.
-
-One clinician may think:
-
-> "The patient is going to theatre."
-
-Another may think:
-
-> "We are still deciding whether to scan."
-
-Another may think:
-
-> "The patient is stable."
-
-The leader must eliminate these discrepancies.
+Under uncertainty, team members easily drift into different assumptions ("going to theatre", "still deciding whether to scan", "stable"). The leader must state what is suspected, what is outstanding and when the next decision point is, so that these discrepancies are eliminated (see Chapter 25).
 
 ### Prepare the Team for the Next Problem
 
@@ -1348,19 +1269,7 @@ For example:
 
 ### Encourage Speaking Up
 
-Uncertainty increases the risk of hierarchy-related communication failure.
-
-Junior clinicians and nurses may notice deterioration before the leader does.
-
-The leader should explicitly invite concerns:
-
-> "If anyone sees a change that concerns them, speak up immediately."
-
-When a team member raises a concern, the leader should acknowledge it.
-
-> "Thank you. Let's reassess that now."
-
-This creates psychological safety.
+Uncertainty increases hierarchy-related communication failure, and junior staff may notice deterioration first. When a concern is raised, the leader should acknowledge it and act: "Thank you. Let's reassess that now."
 
 ### Listen for Weak Signals
 
@@ -1532,19 +1441,7 @@ Documentation preserves the clinical narrative and supports continuity of care.
 
 ### Handover During an Evolving Situation
 
-The receiving team should know:
-
-- what happened;
-- what has changed;
-- current physiological state;
-- major injuries;
-- treatment given;
-- response;
-- unresolved uncertainty;
-- immediate risks;
-- contingency plan.
-
-A useful statement is:
+When the diagnosis is still uncertain, the handover should say so, together with what has changed, the immediate risks and the contingency plan:
 
 > "The diagnosis remains uncertain, but our major concern is ongoing haemorrhage. The patient has responded only partially to resuscitation and requires definitive haemorrhage control."
 
@@ -1577,39 +1474,11 @@ The interventions may be temporarily compensating for deterioration.
 
 ### Avoid Anchoring
 
-Anchoring occurs when the team becomes attached to an initial diagnosis or explanation.
-
-Examples include:
-
-- assuming hypotension is caused by medication;
-- assuming altered consciousness is due to alcohol;
-- assuming tachycardia is pain;
-- assuming hypoxia is pulmonary contusion;
-- assuming abdominal pain is minor because the initial examination was reassuring.
-
-The leader should actively challenge the working diagnosis.
-
-Useful questions include:
-
-> "What else could explain this?"
-
-> "What would we expect if our current diagnosis were correct?"
-
-> "What finding would make our current diagnosis less likely?"
-
-> "What dangerous diagnosis have we not excluded?"
+Uncertainty makes anchoring more likely: hypotension blamed on medication, confusion on alcohol, tachycardia on pain. The leader should keep challenging the working diagnosis (Chapter 29), for example: "What finding would make our current diagnosis less likely?" and "What dangerous diagnosis have we not excluded?"
 
 ### Avoid Premature Closure
 
-Premature closure occurs when the team stops searching because an explanation appears satisfactory.
-
-The leader should periodically ask:
-
-> "Have we identified the cause, or have we simply found one abnormality?"
-
-This is particularly important when multiple injuries are possible.
-
-Trauma patients can have more than one explanation for deterioration.
+The leader should periodically ask: "Have we identified the cause, or have we simply found one abnormality?" Trauma patients can have more than one explanation for deterioration.
 
 ### Decision-Making Under Uncertainty
 

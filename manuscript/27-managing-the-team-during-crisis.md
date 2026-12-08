@@ -415,30 +415,7 @@ Has the priority changed?
 
 ### Parallel Processing
 
-An effective trauma team should work in parallel whenever possible.
-
-For example:
-
-While one clinician manages the airway:
-
-- another assesses breathing,
-- another establishes vascular access,
-- another prepares blood products,
-- another obtains relevant history,
-- another performs ultrasound,
-- another contacts the appropriate specialty team.
-
-The leader coordinates these activities.
-
-The leader should avoid converting a parallel system into a sequential one.
-
-A common failure is:
-
-> "Let's finish the airway first, then we'll think about circulation."
-
-In a severely injured patient, this may waste critical time.
-
-The correct approach may be:
+Under pressure, teams tend to convert a parallel system into a sequential one: "Let's finish the airway first, then we'll think about circulation." In a severely injured patient this wastes critical time. The leader should keep the streams running together:
 
 > "Airway is being managed. Continue haemorrhage control and prepare blood simultaneously."
 
@@ -737,34 +714,7 @@ The goal is often:
 
 ### The Handover as Part of Crisis Management
 
-A crisis does not end when the patient leaves the trauma bay.
-
-The leader must ensure continuity of information.
-
-A critical handover should include:
-
-- mechanism,
-- major injuries,
-- current physiological state,
-- airway status,
-- ventilation,
-- circulation,
-- blood products,
-- medications,
-- procedures,
-- response,
-- outstanding concerns,
-- and planned next steps.
-
-The leader should identify the person receiving the handover.
-
-Avoid:
-
-> "This is the trauma patient."
-
-Instead:
-
-> "This is a high-energy blunt trauma patient with ongoing haemorrhagic shock requiring definitive operative control."
+A crisis does not end when the patient leaves the trauma bay. The leader should identify the person receiving the handover and lead with the problem, not the label: not "This is the trauma patient", but "This is a high-energy blunt trauma patient with ongoing haemorrhagic shock requiring definitive operative control." Chapter 31 covers handover structure.
 
 ### Confirm the Receiving Team Understands the Situation
 
@@ -1332,26 +1282,6 @@ The leader may need to add another person.
 
 This is why escalation should occur before complete overload.
 
-### Do Not Wait for Failure Before Escalating
-
-Escalation should be proactive.
-
-Do not wait until:
-
-- the airway is completely lost,
-- blood products are exhausted,
-- the patient arrests,
-- theatre is unavailable,
-- or the team is overwhelmed.
-
-Instead:
-
-> "This patient is deteriorating and may require massive transfusion and operative control. I am escalating now."
-
-Early escalation preserves options.
-
-Late escalation removes them.
-
 ### The Leader's Voice
 
 During crisis, the leader's voice becomes a stabilising element.
@@ -1524,63 +1454,19 @@ Specificity reduces ambiguity.
 
 ### Closed-Loop Communication During Crisis
 
-Closed-loop communication becomes particularly important when cognitive load is high.
-
-The sequence is:
-
-1. Leader gives an instruction.
-2. Recipient acknowledges it.
-3. Recipient performs the task.
-4. Recipient reports completion or the result.
-5. Leader confirms that the information has been received.
-
-Example:
-
-> Leader: "Give 100 micrograms of phenylephrine."
-
-> Nurse: "100 micrograms phenylephrine."
-
-> Nurse: "Given."
-
-> Leader: "Acknowledged."
-
-The same principle applies to major clinical decisions.
+Closed-loop communication (Chapter 24) matters most when cognitive load is highest. In a crisis it should also be applied to major decisions, not only to drugs and tasks:
 
 > Leader: "Prepare the patient for theatre."
-
-> Surgeon: "Preparing for theatre."
-
-> Surgeon: "Theatre is ready."
-
+> Surgeon: "Preparing for theatre." ... "Theatre is ready."
 > Leader: "Understood. We are proceeding."
-
-This creates a shared information loop.
 
 ### Escalation Must Be Explicit
 
-During crisis, teams can lose valuable time because everyone assumes someone else has escalated the problem.
+During crisis, time is lost when everyone assumes someone else has escalated. Escalation should be explicit and proactive, naming who, what and how urgent: "Call the consultant now", "Notify theatre that this is an emergency". Do not wait until the airway is lost, blood products are exhausted or the patient arrests:
 
-The leader should make escalation explicit.
+> "This patient is deteriorating and may require massive transfusion and operative control. I am escalating now."
 
-Examples:
-
-> "Call the consultant now."
-
-> "I need anaesthesia consultant support."
-
-> "Activate the massive transfusion protocol."
-
-> "Notify theatre that this is an emergency."
-
-> "Call vascular surgery."
-
-> "We need senior radiology input now."
-
-The instruction should identify:
-
-- who,
-- what,
-- and the required urgency.
+Early escalation preserves options; late escalation removes them. Chapter 9 covers when to escalate.
 
 ### Managing Noise
 
@@ -1712,30 +1598,7 @@ A strong leader responds:
 
 ### Psychological Safety During Crisis
 
-Team members must feel able to report:
-
-- deterioration,
-- errors,
-- uncertainty,
-- equipment problems,
-- failed interventions,
-- and disagreement.
-
-A culture in which people are afraid to speak creates dangerous silence.
-
-The leader should model this behaviour.
-
-Useful phrases include:
-
-> "If you are worried, tell me."
-
-> "I may miss something; speak up."
-
-> "If this is not working, tell me immediately."
-
-> "We need to know when something has failed."
-
-This improves information flow.
+In a crisis the team must feel able to report deterioration, errors, failed interventions, equipment problems and disagreement. The leader can model this: "I may miss something; speak up. If this is not working, tell me immediately." See Chapter 29.
 
 ### The Importance of Speaking the Change Aloud
 

@@ -388,23 +388,9 @@ The goal is:
 
 ### The Shared Mental Model
 
-A high-performing trauma team should have a shared understanding of:
-
-- The patient's current condition
-- The major threats
-- What has already been done
-- What is being done now
-- What needs to happen next
-- What could go wrong
-- What the destination is
-
-The leader creates and maintains this shared mental model.
-
-A useful periodic summary is:
+Communication is how the leader creates and maintains the team's shared mental model (Chapter 25). A periodic summary takes seconds:
 
 > "Current situation: ongoing haemorrhagic shock. Airway secured. Chest currently stable. Pelvic haemorrhage remains the leading concern. Blood is running. We are preparing for definitive haemorrhage control."
-
-This takes seconds but can significantly improve team alignment.
 
 ### Communication and Team Trust
 

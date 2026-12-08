@@ -510,41 +510,9 @@ What can wait?
 
 This prevents low-priority tasks from competing with life-saving interventions.
 
-### Anticipating the Next Five Minutes
-
-A practical leadership exercise is to ask:
-
-> **"What will we need in the next five minutes?"**
-
-Depending on the patient, this may include:
-
-- blood products
-- additional vascular access
-- airway equipment
-- chest drainage equipment
-- senior surgical support
-- anaesthetic support
-- operating theatre
-- interventional radiology
-- warming equipment
-- transport personnel
-- monitoring equipment
-
-Anticipating resource requirements prevents avoidable delays.
-
 ### Anticipating the Next Decision
 
-The leader should also anticipate decision points.
-
-Examples:
-
-> "If the patient remains unstable after initial haemorrhage control, we will proceed to definitive intervention."
-
-> "If ventilation deteriorates, we will reassess the chest immediately."
-
-> "If the airway cannot be maintained, we will proceed to definitive airway management."
-
-This creates contingency planning.
+The leader should also state decision points in advance, for example: "If the patient remains unstable after initial haemorrhage control, we will proceed to definitive intervention." Chapter 26 develops this "if this, then that" approach.
 
 ### The "If–Then" Model
 
@@ -620,47 +588,15 @@ It is not the resuscitation itself.
 
 ### Situational Awareness During Transfer
 
-Transfer creates particular risks because the team may mentally classify the resuscitation as "finished."
-
-Before transfer, confirm:
-
-- airway
-- breathing
-- circulation
-- monitoring
-- vascular access
-- analgesia and sedation where relevant
-- blood products where required
-- drains and tubes
-- equipment
-- destination
-- receiving team
-- communication of major injuries
-- outstanding investigations
-- outstanding interventions
-
-The patient's risk does not disappear because they leave the resuscitation room.
+Transfer is risky partly because the team may mentally classify the resuscitation as "finished". The patient's risk does not disappear when they leave the resuscitation room; use the pre-transfer checklist in Chapter 31.
 
 ### Situational Awareness and Handover
 
-A good handover transfers the mental model.
-
-It should communicate:
-
-- mechanism
-- major injuries
-- physiological state
-- interventions
-- response
-- ongoing concerns
-- pending investigations
-- definitive plan
-
-For example:
+A good handover transfers the mental model, not a chronological list of events:
 
 > "This is a patient with major blunt trauma and ongoing haemorrhagic shock. Airway and ventilation are currently controlled. Blood products have been started, but the patient remains unstable. The major concern is ongoing internal haemorrhage. Definitive haemorrhage control is now the priority."
 
-This is more useful than simply listing events chronologically.
+Chapter 31 describes handover in full.
 
 ### The Leader's Thirty-Second Mental Reset
 
@@ -766,20 +702,7 @@ This deliberate movement between levels is a core leadership skill.
 
 ### Situational Awareness and Escalation
 
-A leader must recognise when the current team or resources are insufficient.
-
-Escalation may include:
-
-- additional surgical support
-- anaesthesia
-- critical care
-- interventional radiology
-- specialist teams
-- operating theatre
-- blood bank support
-- transfer to a higher-level trauma centre
-
-Escalation should occur early enough to be useful.
+Recognising that the current team or resources are insufficient is part of situational awareness. Escalation (Chapter 9) should occur early enough to be useful.
 
 > **Calling for help is not loss of control. Failing to call for help can be.**
 
@@ -802,19 +725,7 @@ A plan that was safe five minutes ago may become unsafe after deterioration.
 
 ### Reassessment After Every Major Change
 
-Major changes include:
-
-- airway intervention
-- chest intervention
-- major haemorrhage treatment
-- intubation
-- blood product escalation
-- operative decision
-- imaging result
-- sudden physiological deterioration
-- arrival of additional specialists
-
-After a major change:
+Major changes include interventions, imaging results, operative decisions, sudden deterioration and the arrival of additional specialists. After each one:
 
 > **Pause → reassess → update the plan.**
 
@@ -1218,37 +1129,7 @@ These questions maintain information flow.
 
 ### Leadership Handover
 
-If leadership changes, the outgoing leader should provide:
-
-#### Situation
-
-What is happening?
-
-#### Background
-
-What happened and what injuries are suspected?
-
-#### Assessment
-
-What is the current physiological state?
-
-#### Actions
-
-What has been done?
-
-#### Response
-
-What worked and what did not?
-
-#### Risks
-
-What is likely to deteriorate?
-
-#### Plan
-
-What must happen next?
-
-This prevents loss of situational awareness during leadership transition.
+When leadership changes, the outgoing leader should hand over the situation, the risks and the plan, not just the events (see Chapters 8 and 31). This prevents loss of situational awareness during the transition.
 
 ### When the Leader Becomes Part of the Problem
 
@@ -1309,27 +1190,7 @@ A controlled pause may prevent a major error.
 
 ### Closed-Loop Information Sharing
 
-Important information should be acknowledged.
-
-For example:
-
-> "The blood pressure is now 70."
-
-Leader:
-
-> "Thank you. We have ongoing shock."
-
-This confirms that the information has entered the team's shared mental model.
-
-For critical information:
-
-> "The patient remains hypotensive despite transfusion."
-
-Leader:
-
-> "Understood. Ongoing haemorrhagic shock. We are moving toward definitive haemorrhage control."
-
-This is more powerful than simply receiving the number.
+Information, not only instructions, should be acknowledged. When a team member reports "The patient remains hypotensive despite transfusion", the leader should reply with its meaning: "Understood. Ongoing haemorrhagic shock. We are moving toward definitive haemorrhage control." This confirms that the finding has entered the shared picture.
 
 ### Shared Mental Model
 
@@ -1446,19 +1307,7 @@ This creates psychological safety.
 
 ### The Two-Challenge Principle
 
-If a team member identifies a serious safety concern and the concern is not addressed, it should be raised again clearly.
-
-For example:
-
-> "Doctor, I am concerned that the patient is deteriorating."
-
-If the issue remains unresolved:
-
-> "I am still concerned. I think we need to stop and reassess the patient."
-
-The purpose is not confrontation.
-
-The purpose is to prevent important information from being lost.
+If a serious concern is not addressed, it should be raised again clearly (the two-challenge principle, Chapter 27), so that important information is not lost.
 
 ### The Team Brief as a Situational Awareness Tool
 
@@ -1536,27 +1385,7 @@ The antidote is deliberate reassessment.
 
 ### Diagnostic Fixation
 
-Diagnostic fixation occurs when the team becomes committed to an early diagnosis and interprets subsequent information through that diagnosis.
-
-For example:
-
-> "This is just alcohol intoxication."
-
-may become an unsafe assumption in a patient with trauma and reduced consciousness.
-
-Similarly:
-
-> "The hypotension is due to bleeding."
-
-may become problematic if the patient subsequently develops another cause of cardiovascular collapse.
-
-The leader should ask:
-
-> **"What else could explain this?"**
-
-and:
-
-> **"What finding would make our current diagnosis wrong?"**
+Fixation on an early diagnosis ("This is just alcohol intoxication") distorts how every later finding is perceived. Chapter 29 describes fixation, anchoring and premature closure. For situational awareness, the protective questions are: **"What else could explain this?"** and **"What finding would make our current diagnosis wrong?"**
 
 ### Confirmation Bias
 
@@ -1576,20 +1405,7 @@ This protects against premature closure.
 
 ### Premature Closure
 
-Premature closure occurs when the team stops searching for additional explanations after finding one plausible diagnosis.
-
-Trauma patients may have multiple simultaneous life threats.
-
-Finding one injury does not exclude another.
-
-For example:
-
-- a major chest injury does not exclude abdominal haemorrhage
-- a head injury does not exclude hypovolaemia
-- a pelvic fracture does not exclude thoracic injury
-- an obvious limb injury does not explain unexplained shock
-
-The leader must maintain diagnostic breadth while prioritising immediate threats.
+Finding one injury does not exclude another: a chest injury does not exclude abdominal haemorrhage, and an obvious limb injury does not explain unexplained shock. The leader must keep diagnostic breadth while prioritising immediate threats.
 
 ### The "What Are We Missing?" Question
 

@@ -784,43 +784,7 @@ Ask:
 
 ### Closed-Loop Safety
 
-Closed-loop communication is not only a communication technique.
-
-It is a safety mechanism.
-
-A typical loop consists of:
-
-1. instruction
-2. acknowledgement
-3. action
-4. confirmation
-
-Example:
-
-**Leader:**
-"Give 1 gram of tranexamic acid intravenously."
-
-**Clinician:**
-"1 gram tranexamic acid IV."
-
-**Clinician:**
-"Tranexamic acid given."
-
-**Leader:**
-"Confirmed."
-
-This creates multiple opportunities to detect an error.
-
-The same principle should be applied to high-risk tasks such as:
-
-- airway interventions
-- blood administration
-- medication administration
-- chest decompression
-- pelvic binder application
-- transfer to theatre
-- transfer to CT
-- major procedural interventions
+Closed-loop communication (Chapter 24) is also a safety barrier: each step of instruction, acknowledgement, action and confirmation is a chance to detect an error. It should be used for airway interventions, blood and medication administration, chest decompression, pelvic binder application, transfers and major procedures.
 
 ### Read-Back for Critical Information
 
@@ -862,51 +826,7 @@ Other useful countermeasures include deliberate reassessment, structured primary
 
 ### Reassessment After Every Major Intervention
 
-A major intervention should be followed by reassessment.
-
-Examples:
-
-#### Airway intervention
-
-Reassess:
-
-- oxygenation
-- ventilation
-- chest movement
-- tube position where appropriate
-- capnography where available
-- clinical response
-
-#### Chest decompression
-
-Reassess:
-
-- respiratory effort
-- oxygenation
-- chest examination
-- haemodynamic response
-- ongoing evidence of tension physiology
-
-#### Haemorrhage control
-
-Reassess:
-
-- visible bleeding
-- circulation
-- perfusion
-- haemodynamic trend
-- need for definitive haemorrhage control
-
-#### Blood product administration
-
-Reassess:
-
-- physiological response
-- ongoing blood loss
-- transfusion requirements
-- complications
-
-The principle is:
+Every major intervention should be followed by reassessment, as set out in Chapter 10. As a safety principle:
 
 > **Never assume success. Verify it.**
 
@@ -1101,26 +1021,7 @@ The leader should ensure that the team knows:
 
 ### Safety During Transfer
 
-Patient transfer is a high-risk period.
-
-Before transfer, confirm:
-
-- airway
-- oxygen supply
-- monitoring
-- vascular access
-- haemorrhage control
-- analgesia
-- infusions
-- blood products
-- equipment
-- destination
-- receiving team
-- communication of outstanding problems
-
-A patient who is stable in the resuscitation room may deteriorate during transfer.
-
-The leader should anticipate this.
+A patient who is stable in the resuscitation room may deteriorate during transfer. The pre-transfer checklist in Chapter 31 is a safety barrier as well as a clinical tool.
 
 ### Incident Reporting
 

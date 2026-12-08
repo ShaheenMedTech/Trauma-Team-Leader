@@ -250,41 +250,7 @@ The Trauma Team Leader should coordinate the primary survey rather than personal
 
 ### The Leader Must Continuously Reassess
 
-Trauma resuscitation is dynamic.
-
-A patient's condition can change within minutes.
-
-Therefore, the leader should repeatedly ask:
-
-> "What has changed?"
-
-A useful cycle is:
-
-**Assess → Intervene → Reassess → Reprioritise**
-
-This cycle should continue throughout the resuscitation.
-
-For example:
-
-A patient arrives hypotensive.
-
-The team identifies external haemorrhage and applies direct pressure.
-
-The blood pressure remains low.
-
-The leader must not simply move on because the initial intervention was performed.
-
-The question becomes:
-
-> "Did it work?"
-
-If not:
-
-> "Why not?"
-
-And then:
-
-> "What is the next most important action?"
+Trauma resuscitation is dynamic, so the leader should repeatedly ask "What has changed?" and follow the cycle **Assess → Intervene → Reassess → Reprioritise**. An intervention that has been performed has not necessarily worked: "Did it work? If not, why not? What is the next most important action?" Chapter 10 describes reassessment after each intervention.
 
 ### The Leader Must Think in Parallel
 
@@ -385,35 +351,7 @@ The leader should intervene when necessary, but should otherwise allow competent
 
 ### The Leader Should Anticipate the Next Problem
 
-Reactive leadership is often insufficient in major trauma.
-
-The leader should continuously think one step ahead.
-
-If the patient is receiving blood rapidly:
-
-> What will we need next?
-
-If the airway is deteriorating:
-
-> Are we prepared for definitive airway management?
-
-If the patient remains hypotensive:
-
-> Where is the bleeding?
-
-If a pelvic injury is suspected:
-
-> Is haemorrhage control being addressed?
-
-If the patient is stabilising:
-
-> Is CT appropriate?
-
-If the patient is deteriorating:
-
-> What is the definitive intervention?
-
-This is anticipation.
+Reactive leadership is often insufficient in major trauma. The leader should keep asking what will be needed next: if the patient remains hypotensive, where is the bleeding; if the patient is deteriorating, what is the definitive intervention. Chapter 26 covers anticipation in detail.
 
 ### Maintaining the Big Picture
 
@@ -1021,27 +959,7 @@ without fear of being dismissed.
 
 ### Psychological Safety
 
-Trauma teams operate under significant time pressure.
-
-Hierarchical behaviour can discourage junior staff from speaking up.
-
-The leader should actively encourage important concerns to be voiced.
-
-For example:
-
-> "If anyone sees something I have missed, say it immediately."
-
-This simple statement establishes permission to challenge.
-
-If a nurse notices worsening blood loss, the team should hear it.
-
-If an anaesthetist identifies a deteriorating airway, the leader should know.
-
-If a junior doctor notices a new neurological deficit, it should be communicated.
-
-The leader does not need to be the person who notices every problem.
-
-The leader needs to ensure that problems are noticed and acted upon.
+The leader does not need to be the person who notices every problem, but must ensure that problems are noticed and acted upon. A simple statement such as "If anyone sees something I have missed, say it immediately" gives the team permission to challenge. Chapter 29 covers speaking up and psychological safety.
 
 ### Communication With the Team
 
@@ -1065,37 +983,7 @@ The team should understand:
 
 ### Closed-Loop Communication
 
-Important instructions should be acknowledged.
-
-Example:
-
-**Leader:**
-
-> "Give one unit of emergency blood."
-
-**Team member:**
-
-> "One unit of emergency blood."
-
-**Team member later:**
-
-> "One unit given."
-
-**Leader:**
-
-> "Acknowledged."
-
-This reduces the risk that critical instructions are misunderstood or forgotten.
-
-Closed-loop communication is particularly important for:
-
-- Blood products.
-- Medication.
-- Airway interventions.
-- Major procedures.
-- Time-critical imaging.
-- Calls to theatre.
-- Activation of major haemorrhage systems.
+Important instructions should be acknowledged and their completion reported, particularly for blood products, medication, airway interventions, major procedures, time-critical imaging, calls to theatre and activation of major haemorrhage systems. Chapter 24 explains closed-loop communication in full.
 
 ---
 

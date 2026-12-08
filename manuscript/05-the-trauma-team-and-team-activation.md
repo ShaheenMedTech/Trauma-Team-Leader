@@ -1003,34 +1003,7 @@ Ask:
 
 ### Activation and Closed-Loop Communication
 
-Activation commands should be closed-loop.
-
-Instead of:
-
-> "Someone call blood bank."
-
-Use:
-
-> "Sarah, call the blood bank and activate the major haemorrhage pathway."
-
-Then:
-
-> "Blood bank activated."
-
-Then:
-
-> "Confirmed. Thank you."
-
-This creates accountability.
-
-The same principle applies to:
-
-- theatre
-- anaesthesia
-- radiology
-- interventional radiology
-- specialist teams
-- transfer coordination
+Activation calls should be made to a named person and confirmed ("Sarah, call the blood bank and activate the major haemorrhage pathway"; "Blood bank activated"). The same applies to theatre, anaesthesia, radiology, interventional radiology, specialist teams and transfer coordination. Chapter 24 covers closed-loop communication.
 
 ---
 

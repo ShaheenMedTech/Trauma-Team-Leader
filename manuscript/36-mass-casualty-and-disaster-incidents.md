@@ -1637,27 +1637,7 @@ Protect the clinical team from unnecessary interruption.
 
 ### Psychological Safety During Disaster Response
 
-Mass-casualty incidents increase cognitive and emotional load.
-
-Team members may:
-
-- fear making mistakes
-- hesitate to challenge senior clinicians
-- become overwhelmed
-- experience tunnel vision
-- or become emotionally attached to individual patients.
-
-The leader should explicitly create permission to speak.
-
-For example:
-
-> "If you see a safety problem, say it immediately."
-
-or:
-
-> "Anyone can stop the process if they believe there is an immediate threat to patient safety."
-
-This is a core Human Factors intervention.
+Mass-casualty incidents increase fear of error, hesitation to challenge seniors and tunnel vision. The leader should say explicitly: "Anyone can stop the process if they believe there is an immediate threat to patient safety." Chapter 29 covers psychological safety in general.
 
 ### Encourage Challenge-Response
 
@@ -1753,51 +1733,7 @@ This improves situational awareness.
 
 ### Cognitive Bias During Mass-Casualty Events
 
-The leader should remain alert to common cognitive errors.
-
-#### Anchoring
-
-Becoming fixed on the initial diagnosis.
-
-#### Confirmation bias
-
-Looking only for evidence supporting the current plan.
-
-#### Availability bias
-
-Overestimating a diagnosis because it is memorable.
-
-#### Premature closure
-
-Stopping assessment too early.
-
-#### Action bias
-
-Doing something simply because action feels preferable to waiting.
-
-#### Omission bias
-
-Failing to act because the intervention feels risky.
-
-#### Framing effect
-
-Allowing the way information is presented to influence prioritisation.
-
-#### Normalcy bias
-
-Assuming the situation is less serious than it actually is.
-
-#### Authority bias
-
-Accepting a senior person's conclusion without adequate challenge.
-
-The leader should periodically ask:
-
-> "What else could explain this?"
-
-and:
-
-> "What information would change our current plan?"
+The cognitive biases described in Chapters 29 and 30 all operate during mass-casualty events. Two are particularly relevant here: **normalcy bias**, assuming the situation is less serious than it is, and **authority bias**, accepting a senior person's conclusion without adequate challenge. The leader should periodically ask: "What information would change our current plan?"
 
 ### Common Leadership Failures
 

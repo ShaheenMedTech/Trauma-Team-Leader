@@ -1968,26 +1968,7 @@ This reduces ambiguity.
 
 ### Closed-Loop Communication Is Even More Important
 
-In a constrained environment, the leader cannot afford silent assumptions.
-
-The sequence should remain:
-
-1. instruction
-2. acknowledgement
-3. task completion
-4. confirmation
-
-For example:
-
-> Leader: "Start emergency blood."
-
-> Nurse: "Starting emergency blood."
-
-> Leader: "Tell me when it is running."
-
-> Nurse: "Blood is running."
-
-This creates visibility.
+With fewer people, silent assumptions are more dangerous. Critical tasks should still be acknowledged and their completion reported ("Tell me when the blood is running"). See Chapter 24.
 
 ### The Team Should Know the Resource Ceiling
 

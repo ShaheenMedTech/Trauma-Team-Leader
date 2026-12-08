@@ -455,19 +455,7 @@ It does not stop after one decision.
 
 ### The Shared Mental Model
 
-Anticipation is most powerful when the entire team understands what is expected.
-
-A shared mental model means that team members know:
-
-* what is happening
-* what the leader is concerned about
-* what is likely to happen next
-* what each person is doing
-* what the next major decision will be
-
-The team therefore does not need to wait for every instruction.
-
-They can prepare intelligently within their roles.
+Anticipation is most powerful when the team shares it. If everyone knows what the leader is worried about and what the next decision will be, they can prepare within their roles without waiting for each instruction (see Chapter 25).
 
 ### Anticipation Does Not Replace Reassessment
 
@@ -741,28 +729,7 @@ This extends anticipation beyond the resuscitation itself.
 
 ### Anticipating Transfer Problems
 
-Transfer is a high-risk transition.
-
-Before moving the patient, confirm:
-
-* airway security
-* oxygen supply
-* ventilation strategy
-* haemodynamic stability
-* vascular access
-* infusions
-* monitoring
-* analgesia and sedation where appropriate
-* blood products if required
-* drains and tubes
-* equipment
-* receiving team
-* destination
-* communication
-
-The leader should avoid creating a situation where:
-
-> **the patient is moved before the team is ready.**
+Transfer is a high-risk transition. The leader should avoid a situation where **the patient is moved before the team is ready**; Chapter 31 provides the pre-transfer checklist.
 
 ### A Practical Anticipation Matrix
 
@@ -972,30 +939,7 @@ The objective is to make the transition controlled rather than improvised.
 
 ### Anticipation Before Handover
 
-Before handover, the leader should ensure that the receiving team understands:
-
-* mechanism
-* major injuries
-* physiological trajectory
-* interventions
-* response to treatment
-* unresolved problems
-* pending investigations
-* current risks
-* anticipated deterioration
-* next planned steps
-
-A good handover should answer:
-
-> **What has happened?**
-
-> **What have we done?**
-
-> **What is still wrong?**
-
-> **What are we worried about next?**
-
-> **What needs to happen now?**
+A handover should carry the anticipated deterioration forward, not just the history. It should answer: **What is still wrong? What are we worried about next? What needs to happen now?** (see Chapter 31).
 
 ### A Structured Anticipation Pause
 
@@ -1166,23 +1110,11 @@ These phrases make anticipation visible to the whole team.
 
 ### Anticipation and Closed-Loop Communication
 
-Anticipation must be communicated.
-
-It is not sufficient for the leader to think:
-
-> "We may need blood."
-
-The team needs to know what is required.
-
-For example:
+Anticipation must be communicated and assigned, not only thought. "We may need blood" becomes:
 
 > "There is ongoing concern about haemorrhage. Please activate the major haemorrhage protocol and confirm when blood is available."
 
-The receiver should confirm:
-
-> "Major haemorrhage protocol activated. I will confirm when blood arrives."
-
-The leader now knows the task has been understood and assigned.
+The acknowledgement tells the leader that the preparatory task is owned.
 
 ### Make Future Tasks Visible
 
@@ -1226,19 +1158,7 @@ The leader can combine these perspectives into a more complete picture.
 
 ### Encourage Speaking Up
 
-A team member may notice deterioration before the leader.
-
-The leader should create an environment in which concerns can be voiced.
-
-Useful phrases include:
-
-> "Tell me if you see anything changing."
-
-> "Call out any deterioration immediately."
-
-> "If you think we are missing something, say so."
-
-This strengthens situational awareness.
+A team member may see deterioration before the leader does, so the leader should ask for it: "Call out any deterioration immediately."
 
 ### Anticipation as a Team Culture
 

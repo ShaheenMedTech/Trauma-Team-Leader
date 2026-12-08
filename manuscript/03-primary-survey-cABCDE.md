@@ -96,18 +96,7 @@ The primary survey must therefore be repeated whenever the patient's condition c
 
 ### Parallel Processing
 
-The primary survey should be systematic without being unnecessarily sequential.
-
-Different team members may perform different components simultaneously.
-
-For example:
-
-- airway assessment may occur while another clinician assesses breathing;
-- vascular access may be established while the chest is examined;
-- blood samples may be obtained while neurological status is assessed;
-- blood products may be prepared while the team identifies the likely source of haemorrhage.
-
-The Trauma Team Leader coordinates these activities and maintains the overall priority order.
+The primary survey should be systematic without being unnecessarily sequential: airway, breathing, access, samples and blood preparation can proceed at the same time, while the Trauma Team Leader maintains the overall priority order (see Chapter 1).
 
 ### Treat as You Find
 
