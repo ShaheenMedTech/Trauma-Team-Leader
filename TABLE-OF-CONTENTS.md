@@ -2,7 +2,7 @@
 
 ## A Practical Guide to Major Trauma Resuscitation
 
-_Updated 2026-12-07 to match the 30 chapters in `manuscript/`. Part headings
+_Updated 2026-12-07 to match the 32 chapters in `manuscript/`. Part headings
 are the planning grouping from FINAL-STRUCTURE.md; they are not yet in the
 chapter files._
 
@@ -87,13 +87,13 @@ chapter files._
 
 # Part VIII — Beyond the Resuscitation Room
 
-## Chapter 29 — Handover, Transfer, Complex Trauma and Resource Constraints
+## Chapter 29 — Handover and Transfer
 
-- Handover and Transfer
-- Leading Complex and Multi-System Trauma
-- Leading in Resource-Limited and Constrained Environments
+## Chapter 30 — Leading Complex and Multi-System Trauma
 
-## Chapter 30 — Leading the Trauma Team in Uncertain and Evolving Situations
+## Chapter 31 — Leading in Resource-Limited and Constrained Environments
+
+## Chapter 32 — Leading the Trauma Team in Uncertain and Evolving Situations
 
 
 # Appendices (drafts in progress, not yet in the repository)
