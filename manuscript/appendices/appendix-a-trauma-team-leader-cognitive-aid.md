@@ -6,8 +6,6 @@ This cognitive aid summarises the leadership behaviours described in the book on
 
 It is designed to be glanced at, not read. The Trauma Team Leader, or a designated team member, can use it to check that nothing important has been missed at each phase of the resuscitation.
 
-> **[AUTHOR CHECK]** The single-page layout and the grouping into five phases below are an editorial arrangement of material from Chapters 2, 7, 9, 10, 24, 25, 26, 27 and 31. Consider whether a second "reader" (for example, the scribe) should read the aid aloud at defined points, as some departments do with checklists.
-
 ---
 
 ## The Core Loop
@@ -36,12 +34,11 @@ It is designed to be glanced at, not read. The Trauma Team Leader, or a designat
 
 ## 2. Arrival and Handover
 
-- [ ] **Hands-off pre-hospital handover**, unless there is an immediate life threat.
-- [ ] One voice from the pre-hospital team, one listener from the trauma team.
+- [ ] One clinician receives the pre-hospital handover; the rest of the team listens and prepares, unless there is an immediate life threat.
 - [ ] Catastrophic haemorrhage is checked first.
 - [ ] Time of arrival is recorded.
 
-> **[AUTHOR CHECK]** A "hands-off" pre-hospital handover is widely taught but is not described explicitly in the chapters. Either add it to Chapter 7 or 10, or remove it here.
+*(Chapter 7)*
 
 ---
 
@@ -129,4 +126,4 @@ If any of these are true, stop and reassess:
 - An unstable patient is about to go to CT without a clear reason.
 - Someone has raised a concern and it has not been acknowledged.
 
-> **[AUTHOR CHECK]** The "Red Flags" list is assembled from the Common Errors sections of Chapters 3, 10, 13 and 29 rather than taken from a single list in the text.
+*(Chapters 3, 10, 13 and 29)*

@@ -4,7 +4,7 @@
 
 This checklist supports the Trauma Team Leader during major traumatic haemorrhage.
 
-It is based on Chapter 13 (Circulation and Haemorrhage), Chapter 16 (Pelvic and Genitourinary Trauma) and Chapter 26 (Anticipating the Next Problem).
+It is based on Chapter 13 (Circulation and Haemorrhage), Chapter 16 (Pelvic and Genitourinary Trauma), Chapter 17 (Extremity Trauma and Limb Threats) and Chapter 26 (Anticipating the Next Problem).
 
 It does **not** replace the local major haemorrhage protocol. Blood component choice, ratios, doses and laboratory triggers must follow local policy. Complete the **[Local]** fields for your institution before use.
 
@@ -46,8 +46,6 @@ Consider major haemorrhage when there is:
 - [ ] Chest considered: massive haemothorax, tension pneumothorax, major vascular injury
 - [ ] Abdomen and retroperitoneum considered — **a negative FAST does not exclude bleeding**
 
-> **[AUTHOR CHECK]** "Long-bone fractures splinted" is drawn from Chapter 17 rather than Chapter 13. Confirm you want it in this checklist.
-
 ---
 
 ## 4. Resuscitate
@@ -61,7 +59,7 @@ Consider major haemorrhage when there is:
   - [ ] Biochemistry
   - [ ] Blood gas and lactate
   - [ ] Ionised calcium
-  - [ ] Viscoelastic testing, if available **[AUTHOR CHECK — not mentioned in Chapter 13]**
+  - [ ] Viscoelastic testing, if available **[Local]**
 - [ ] Blood components given according to local protocol: **[Local]**
 - [ ] Crystalloid minimised in active bleeding
 - [ ] Tranexamic acid considered as early as possible — time of injury: ______ time given: ______ **[Local dose]**
@@ -143,4 +141,3 @@ Ask repeatedly:
 - [ ] Unused products returned per local policy **[Local]**
 - [ ] Total products recorded
 
-> **[AUTHOR CHECK]** The stand-down section is not described in Chapter 13. It is common practice in UK major haemorrhage protocols, but please confirm you want to include it.
