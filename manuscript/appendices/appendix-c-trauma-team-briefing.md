@@ -73,7 +73,7 @@ It is based on Chapter 7 (Team Briefing Before Patient Arrival) and Chapter 24 (
 >
 > "Any concerns before arrival?"
 
-*(Chapter 7, Section 30)*
+*(Chapter 7)*
 
 ---
 
@@ -81,7 +81,7 @@ It is based on Chapter 7 (Team Briefing Before Patient Arrival) and Chapter 24 (
 
 > "High-speed collision, hypotensive, reduced GCS, suspected major haemorrhage. I am leading. Airway: [name]. Primary survey: [name]. Nursing team: access, bloods and haemorrhage preparation. Have airway, chest and haemorrhage equipment ready. We will treat immediate threats on arrival and reassess continuously. Any immediate concerns?"
 
-*(Chapter 7, Section 31)*
+*(Chapter 7)*
 
 ---
 
@@ -92,9 +92,9 @@ It is based on Chapter 7 (Team Briefing Before Patient Arrival) and Chapter 24 (
 | Profoundly hypotensive | Immediate haemorrhage control, blood products, major haemorrhage pathway, source identification, surgical or interventional control. |
 | Hypoxic | Airway obstruction, pneumothorax, haemothorax, pulmonary injury, equipment failure. |
 | Neurologically worse | Hypoxia, hypotension, intracranial injury, seizure, hypoglycaemia, other reversible causes. |
-| In traumatic cardiac arrest | The local traumatic cardiac arrest algorithm, with roles for the reversible causes allocated in advance. **[AUTHOR CHECK — Chapter 7 does not include this contingency; Chapter 29 Section 29.51 covers the human factors. Confirm wording.]** |
+| In traumatic cardiac arrest | The local traumatic cardiac arrest algorithm, with roles for the reversible causes allocated in advance. |
 
-*(Chapter 7, Section 26; Chapter 26)*
+*(Chapter 7; Chapter 26; Chapter 29; Chapter 33)*
 
 ---
 
@@ -105,7 +105,7 @@ It is based on Chapter 7 (Team Briefing Before Patient Arrival) and Chapter 24 (
 - **Burns:** airway risk from inhalation injury, burn assessment, warming, burns-centre referral.
 - **Penetrating trauma:** early surgical involvement, minimal delay to theatre.
 
-*(Chapter 7, Section 37)*
+*(Chapter 7)*
 
 ---
 
@@ -117,4 +117,4 @@ It is based on Chapter 7 (Team Briefing Before Patient Arrival) and Chapter 24 (
 - Not asking for concerns, or asking without waiting for an answer.
 - Rigidly following the briefing when the patient arrives in a different condition.
 
-*(Chapter 7, Sections 29 and 36)*
+*(Chapter 7)*

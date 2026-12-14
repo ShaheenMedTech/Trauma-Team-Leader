@@ -8,8 +8,6 @@ It is based on Chapter 5 (Trauma Team Activation), Chapter 6 (Roles and Responsi
 
 The checklist is not a script. If time is short, complete the sections marked **★** first.
 
-> **[AUTHOR CHECK]** The ★ priority marking for time-limited preparation is an editorial suggestion, not a convention used in the chapters.
-
 ---
 
 ## 1. The Pre-Alert ★
@@ -37,7 +35,7 @@ Number of patients: ______ Received by: ______ Time: ______
 - [ ] **What resources might be required?**
 - [ ] **What is the contingency plan if the patient arrives worse than described?**
 
-*(Chapter 5, Section 11)*
+*(Chapter 5)*
 
 ---
 
@@ -60,7 +58,7 @@ Number of patients: ______ Received by: ______ Time: ______
 ## 4. Team and Roles ★
 
 - [ ] Trauma Team Leader identified and stated aloud
-- [ ] Name stickers or role labels on **[AUTHOR CHECK — not described in chapters]**
+- [ ] Name stickers or role labels on **[Local]**
 
 | Role | Name | Confirmed |
 |---|---|---|

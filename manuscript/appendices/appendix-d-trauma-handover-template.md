@@ -88,7 +88,7 @@ Destination ______ Definitive treatment ______ Monitoring ______ Pending decisio
 - [ ] Transfer of responsibility stated explicitly: **"You now have this patient."**
 - [ ] Time of handover recorded: ______
 
-*(Chapter 31, Sections 3, 13 and 33)*
+*(Chapter 31)*
 
 ---
 
@@ -110,8 +110,6 @@ Destination ______ Definitive treatment ______ Monitoring ______ Pending decisio
 | **ICU** | Injuries identified and those not yet excluded, outstanding imaging and specialist reviews, and who will complete any examination not yet finished. |
 | **Another hospital** | Accepting clinician's name, what has and has not been done, imaging sent, family informed. |
 
-> **[AUTHOR CHECK]** The ICU and inter-hospital rows summarise Chapter 31 Sections 20 and 22 to 33. The book does not currently use the term "tertiary survey"; consider whether Chapter 4 should introduce it, in which case add it to the ICU row.
-
 ---
 
 ## Part 4 — The Pre-Transfer Pause
@@ -130,4 +128,4 @@ Before leaving the resuscitation room, stop and check:
 | **Team** | Who is leading? Who has the airway, the circulation and the monitoring? |
 | **Destination** | Is the receiving team ready? |
 
-*(Chapter 31, Section 23)*
+*(Chapter 31)*

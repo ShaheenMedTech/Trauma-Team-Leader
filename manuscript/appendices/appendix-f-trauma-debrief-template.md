@@ -10,9 +10,7 @@ It is based on Chapter 28 (Debriefing and Team Reflection), Chapter 29 (Team Per
 
 ---
 
-## Part 1 — The Hot Debrief (5 to 10 minutes)
-
-> **[AUTHOR CHECK]** The "5 to 10 minutes" duration is a suggestion. Chapter 28 describes the hot debrief as brief but does not give a time.
+## Part 1 — The Hot Debrief (usually 5 to 10 minutes)
 
 ### Before you start
 
@@ -50,7 +48,7 @@ It is based on Chapter 28 (Debriefing and Team Reflection), Chapter 29 (Team Per
 - [ ] Wellbeing follow-up offered **[Local — staff support contact]**
 - [ ] Need for a cold debrief or formal review considered
 
-*(Chapter 28, Sections 28.6 to 28.12)*
+*(Chapter 28)*
 
 ---
 
@@ -66,7 +64,7 @@ Held later, with time to reconstruct events and involve the wider system.
 4. **Why did this happen?**
 5. **What will we change?**
 
-*(Chapter 28, Section 28.13)*
+*(Chapter 28)*
 
 ### Reconstruct the timeline
 
@@ -84,7 +82,7 @@ Held later, with time to reconstruct events and involve the wider system.
 | | Left the resuscitation room | | |
 | | Definitive haemorrhage control | | |
 
-*(Chapter 28, Sections 28.35 and 28.36)*
+*(Chapter 28)*
 
 ---
 
@@ -117,7 +115,7 @@ Use only the prompts relevant to the case.
 - **Imaging:** Was CT used appropriately, and did it delay definitive care?
 - **Theatre and transfer:** Was the destination ready? Was handover effective?
 
-*(Chapter 28, Sections 28.18 to 28.34)*
+*(Chapter 28)*
 
 ---
 
@@ -142,4 +140,4 @@ Use only the prompts relevant to the case.
 - Focus on systems and behaviours, not individuals.
 - End with clear, owned actions.
 
-*(Chapter 28, Sections 28.14 to 28.17)*
+*(Chapter 28)*

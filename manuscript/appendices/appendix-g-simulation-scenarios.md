@@ -19,7 +19,7 @@ They can be run with a high-fidelity manikin, a low-fidelity manikin with a facu
 - **Confederates (optional):** pre-hospital clinician, blood bank, radiographer, specialist on the phone, relative.
 - **Participants:** a Trauma Team Leader and a team of three to six. Allocate roles using Appendix B.
 
-### Structure (approximately 45 minutes)
+### Structure (suggested timings, about 45 minutes)
 
 | Phase | Time |
 |---|---|
@@ -28,16 +28,12 @@ They can be run with a high-fidelity manikin, a low-fidelity manikin with a facu
 | Scenario | 10–15 min |
 | Debrief using Appendix F | 20 min |
 
-> **[AUTHOR CHECK]** Timings are suggestions, not drawn from the text.
-
 ### Ground rules for the pre-brief
 
-- "We assume everyone here is intelligent, capable and wants to do their best."
+- "We start from the view that everyone here is capable, wants to do well and is here to learn."
 - Treat the manikin as a patient; say aloud what you are looking at, feeling or doing.
 - Anything you need that is not physically present, ask for — the faculty will tell you.
 - What happens in the scenario stays in the room.
-
-> **[AUTHOR CHECK]** The first ground rule paraphrases a widely used simulation "basic assumption" (Center for Medical Simulation, Boston). Attribute it, or rephrase it, before publication.
 
 ### Scenario format
 
@@ -55,7 +51,7 @@ Each scenario contains:
 
 ## Scenario 1 — Blunt Polytrauma With Pelvic Haemorrhage
 
-**Source chapters:** 1, 7, 10, 13, 16, 21
+**Source chapters:** 1, 7, 10, 13, 16, 22
 
 ### Learning objectives
 
@@ -108,7 +104,7 @@ Each scenario contains:
 
 ## Scenario 2 — The Airway That Is Patent But Not Safe
 
-**Source chapters:** 11, 10, 22
+**Source chapters:** 11, 10, 24
 
 ### Learning objectives
 
@@ -155,7 +151,7 @@ Each scenario contains:
 
 ## Scenario 3 — Breathing: The Evolving Chest
 
-**Source chapters:** 12, 3, 23
+**Source chapters:** 12, 3, 25
 
 ### Learning objectives
 
@@ -200,7 +196,7 @@ Each scenario contains:
 
 ## Scenario 4 — The Falling GCS
 
-**Source chapters:** 14, 4, 24
+**Source chapters:** 14, 4, 26
 
 ### Learning objectives
 
@@ -247,7 +243,7 @@ Each scenario contains:
 
 ## Scenario 5 — Paediatric Road Traffic Collision
 
-**Source chapters:** 19, 7, 22
+**Source chapters:** 19, 7, 24
 
 ### Learning objectives
 
@@ -321,7 +317,7 @@ Each scenario contains:
 | Ongoing haemorrhage, no blood products | Patient arrests (PEA) |
 | Arrest managed with reversible causes addressed | Leader must decide on and allocate resuscitative hysterotomy |
 
-> **[AUTHOR CHECK]** Progressing this scenario to cardiac arrest makes it suitable for experienced teams only. Consider an alternative ending (placental abruption with fetal distress) for less experienced groups.
+> **Alternative ending for less experienced teams:** the patient stays in compensated shock, and fetal monitoring shows distress from placental abruption. The leader must coordinate maternal resuscitation with an urgent obstetric decision.
 
 ### Critical actions
 
@@ -364,7 +360,7 @@ Each scenario contains:
 |---|---|
 | Airway not prioritised within 5 minutes | Stridor develops; SpO₂ 88% |
 | Team focuses on burn area calculation first | Confederate nurse: "His voice is getting worse" |
-| Blood gas sent | Raised carboxyhaemoglobin and lactate **[AUTHOR CHECK — values to be set by faculty]** |
+| Blood gas sent | Raised carboxyhaemoglobin and lactate (faculty to set values) |
 | Patient not kept warm during exposure | Temperature 35.0 °C |
 
 ### Critical actions
@@ -385,7 +381,7 @@ Each scenario contains:
 
 ## Scenario 8 — The Leader Under Pressure: Two Patients, One Team
 
-**Source chapters:** 21, 23, 25, 27, 29, 30
+**Source chapters:** 22, 25, 27, 29, 32, 34, 35
 
 ### Learning objectives
 
@@ -440,5 +436,3 @@ Each scenario contains:
 - **For experienced teams:** add a confederate who brings wrong information, an equipment failure, or a delay in blood products.
 - **For in-situ simulation:** use the department's real equipment, phones and activation process to identify latent safety threats; record them for the governance process (Chapter 30).
 - **For tabletop exercises:** read the pre-alert, ask the leader to deliver the briefing (Appendix C), then reveal each progression on a card.
-
-> **[AUTHOR CHECK]** Consider whether the book needs a scenario on penetrating trauma (stab wound to the torso, direct to theatre) or on traumatic cardiac arrest. Both are now covered in Chapter 33 (Rare and High-Risk Scenarios) and referred to in Chapters 7 and 29.
