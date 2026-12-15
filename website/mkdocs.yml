@@ -1,0 +1,127 @@
+site_name: The Trauma Team Leader
+site_description: A Practical Guide to Major Trauma Resuscitation — leadership, communication and human factors in the trauma bay.
+site_author: Dr. Shaheen Ahmed
+site_url: https://shaheenmedtech.github.io/Trauma-Team-Leader/
+repo_url: https://github.com/ShaheenMedTech/Trauma-Team-Leader
+repo_name: ShaheenMedTech/Trauma-Team-Leader
+copyright: "© 2026 Dr. Shaheen Salih Abdalaziz Ahmed — All rights reserved. Draft manuscript under active development."
+
+# The chapters live in ../manuscript and are copied into docs/ by build.sh
+# (locally) or by the GitHub Actions workflow, so the manuscript stays the
+# single source of truth.
+docs_dir: docs
+
+theme:
+  name: material
+  language: en
+  icon:
+    logo: material/heart-pulse
+    repo: fontawesome/brands/github
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.footer
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+hooks:
+  - hooks.py
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - footnotes
+  - def_list
+  - admonition
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Home: index.md
+  - "Part I — Trauma Foundations":
+      - "1. The Major Trauma Patient": 01-the-major-trauma-patient.md
+      - "2. The First Minutes of Trauma Resuscitation": 02-first-minutes-of-trauma-resuscitation.md
+      - "3. Primary Survey: &lt;C&gt;ABCDE": 03-primary-survey-cABCDE.md
+      - "4. Secondary Survey and Definitive Assessment": 04-secondary-survey-and-definitive-assessment.md
+  - "Part II — The Trauma Team":
+      - "5. Trauma Team Activation": 05-the-trauma-team-and-team-activation.md
+      - "6. Roles and Responsibilities": 06-roles-and-responsibilities.md
+      - "7. Team Briefing Before Patient Arrival": 07-team-briefing-before-patient-arrival.md
+  - "Part III — The Trauma Team Leader":
+      - "8. Who Is the Trauma Team Leader?": 08-the-trauma-team-leader.md
+      - "9. Responsibilities of the Trauma Team Leader": 09-responsibilities-of-the-trauma-team-leader.md
+      - "10. Leading the Primary Survey": 10-leading-the-primary-survey.md
+  - "Part IV — Clinical Resuscitation by System":
+      - "11. Airway Management in Major Trauma": 11-airway-management-in-major-trauma.md
+      - "12. Breathing and Chest Trauma": 12-breathing-and-chest-trauma.md
+      - "13. Circulation and Haemorrhage": 13-circulation-and-haemorrhage.md
+      - "14. Disability, Neurological Assessment and Head Injury": 14-disability-neurological-assessment-and-head-injury.md
+      - "15. Exposure, Environment and Temperature Control": 15-exposure-environment-and-temperature-control.md
+      - "16. Pelvic Trauma, Genitourinary Injury and Perineal Assessment": 16-pelvic-and-genitourinary-trauma.md
+      - "17. Extremity Trauma and Limb Threats": 17-extremity-trauma-and-limb-threats.md
+  - "Part V — Special Injuries and Populations":
+      - "18. Burns and Thermal Trauma": 18-burns-and-thermal-trauma.md
+      - "19. Paediatric Trauma": 19-paediatric-trauma.md
+      - "20. Pregnancy and Trauma": 20-pregnancy-and-trauma.md
+      - "21. Older, Frail and Other Special Populations": 21-older-frail-and-other-special-populations.md
+  - "Part VI — Leadership Skills During Resuscitation":
+      - "22. Prioritisation and Delegation": 22-prioritisation-and-delegation.md
+      - "23. Decision-Making Under Pressure": 23-decision-making-under-pressure.md
+      - "24. Communication and Closed-Loop Communication": 24-communication-and-closed-loop-communication.md
+      - "25. Situational Awareness": 25-situational-awareness.md
+      - "26. Anticipating the Next Problem": 26-anticipating-the-next-problem.md
+      - "27. Managing the Team During Crisis": 27-managing-the-team-during-crisis.md
+  - "Part VII — Human Factors, Safety and Learning":
+      - "28. Debriefing and Team Reflection": 28-debriefing-and-team-reflection.md
+      - "29. Team Performance and Human Factors": 29-team-performance-and-human-factors.md
+      - "30. Error Management, Safety, and Clinical Governance": 30-error-management-safety-and-clinical-governance.md
+  - "Part VIII — Beyond the Resuscitation Room":
+      - "31. Handover and Transfer": 31-handover-and-transfer.md
+      - "32. Leading Complex and Multi-System Trauma": 32-complex-and-multi-system-trauma.md
+      - "33. Leading the Trauma Team in Rare and High-Risk Scenarios": 33-rare-and-high-risk-scenarios.md
+      - "34. Leading in Resource-Limited and Constrained Environments": 34-resource-limited-and-constrained-environments.md
+      - "35. Leading the Trauma Team in Uncertain and Evolving Situations": 35-uncertain-and-evolving-situations.md
+      - "36. Leading the Trauma Team in Mass-Casualty and Disaster Incidents": 36-mass-casualty-and-disaster-incidents.md
+  - "Appendices":
+      - "About the Appendices": appendices/00-about-the-appendices.md
+      - "A. Trauma Team Leader Cognitive Aid": appendices/appendix-a-trauma-team-leader-cognitive-aid.md
+      - "B. Trauma Team Pre-Arrival Checklist": appendices/appendix-b-trauma-team-pre-arrival-checklist.md
+      - "C. Trauma Team Briefing": appendices/appendix-c-trauma-team-briefing.md
+      - "D. Trauma Handover Template": appendices/appendix-d-trauma-handover-template.md
+      - "E. Massive Haemorrhage Checklist": appendices/appendix-e-massive-haemorrhage-checklist.md
+      - "F. Trauma Debrief Template": appendices/appendix-f-trauma-debrief-template.md
+      - "G. Simulation Scenarios": appendices/appendix-g-simulation-scenarios.md

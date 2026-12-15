@@ -1,0 +1,34 @@
+/* Colours taken from the book cover: midnight navy with trauma red. */
+:root {
+  --md-primary-fg-color: #0d1424;
+  --md-primary-fg-color--light: #1b2540;
+  --md-primary-fg-color--dark: #070b15;
+  --md-accent-fg-color: #d62828;
+  --md-typeset-a-color: #c1121f;
+}
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #0b1020;
+  --md-typeset-a-color: #ff5a5f;
+  --md-accent-fg-color: #ff5a5f;
+}
+.md-typeset h1 { font-weight: 700; }
+.md-typeset { font-size: 0.86rem; line-height: 1.7; }
+
+/* Home page */
+.ttl-hero { display: flex; gap: 2.5rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+.ttl-hero img { width: 300px; max-width: 100%; border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+.ttl-hero .ttl-text { flex: 1; min-width: 260px; }
+.ttl-hero .ttl-tagline { color: #d62828; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: .75rem; }
+.ttl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .8rem; margin: 1.5rem 0; }
+.ttl-grid a { display: block; padding: .9rem 1rem; border: 1px solid var(--md-default-fg-color--lightest);
+  border-left: 4px solid #d62828; border-radius: 4px; color: var(--md-default-fg-color) !important; }
+.ttl-grid a:hover { background: var(--md-default-fg-color--lightest); }
+.ttl-grid strong { display: block; font-size: .8rem; margin-bottom: .2rem; }
+.ttl-grid span { display: block; }
+.ttl-grid span { font-size: .7rem; opacity: .75; }
+.md-typeset .ttl-hero h1 { margin-bottom: .2rem; }
+
+[data-md-color-scheme="slate"] .md-typeset h1 { color: #f1f3f8; }
+.md-typeset .md-button { color: #ff5a5f; border-color: #d62828; }
+.md-typeset .md-button--primary { background: #d62828; border-color: #d62828; color: #fff; }
+.md-typeset .md-button:hover { background: #b51d1d; border-color: #b51d1d; color: #fff; }

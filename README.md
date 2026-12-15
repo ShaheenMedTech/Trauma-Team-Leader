@@ -10,6 +10,14 @@
 
 ---
 
+## 📖 Read the Book Online
+
+**[shaheenmedtech.github.io/Trauma-Team-Leader](https://shaheenmedtech.github.io/Trauma-Team-Leader/)**
+
+The website is built from the `manuscript/` folder with MkDocs Material and is republished automatically whenever the manuscript changes. To preview it locally: `pip install -r website/requirements.txt` then `./website/build.sh serve`.
+
+---
+
 ## About the Project
 
 **The Trauma Team Leader** is a developing clinical manuscript focused on the practical leadership of major trauma resuscitation.
@@ -56,6 +64,7 @@ The manuscript is currently under active development and restructuring.
 ```text
 Trauma-Team-Leader/
 ├── manuscript/
+├── website/            # book website (MkDocs) — built from manuscript/
 ├── Cover/
 ├── BOOK-BLUEPRINT.md
 ├── CONTENT-MAP.md
