@@ -686,6 +686,25 @@ Transfer to theatre
 
 ```
 
+
+*[AUTHOR CHECK: the text from here to the end of this section was drafted on 15 December 2026 for the author's clinical review. It is not from the author's own text.]*
+
+Laid out in this way, the timeline turns impressions into questions.
+
+In this example, the team can ask:
+
+- How long was the gap between the request for blood and its arrival, and what caused it?
+- Was the pelvic binder applied as soon as pelvic injury was suspected?
+- Why was CT considered while the patient was still haemodynamically unstable?
+- Could the deterioration have been anticipated earlier?
+- Was the decision to go to theatre made at the right time, or did it follow the deterioration?
+
+The timeline should be built from the trauma record, the scribe's notes, monitor data and the team's own recollections.
+
+Where these sources disagree, the disagreement is itself worth discussing.
+
+The aim is to understand the delays in the system and the decisions that shaped them, not to time individual clinicians.
+
 ---
 
 ## Role of the Trauma Team Leader
@@ -804,6 +823,89 @@ Possible explanations may include:
 - or the instruction was never closed-loop confirmed.
 
 The goal is to identify the barrier.
+
+---
+
+## Case-Based Discussion
+
+*[AUTHOR CHECK: this section was drafted on 15 December 2026 for the author's clinical review. It is not from the author's own text.]*
+
+### Scenario
+
+A 52-year-old man is brought in after a high-speed collision.
+
+He has a suspected pelvic fracture and is hypotensive on arrival.
+
+The major haemorrhage protocol is activated, but the first blood products take longer than expected to reach the bedside. The patient is taken towards CT while still hypotensive, deteriorates in the scanner and is transferred to theatre for haemorrhage control.
+
+He survives to the intensive care unit.
+
+After the handover, the team returns to the resuscitation room. A junior nurse who was responsible for the blood products is visibly upset.
+
+### Question 1 — Should the leader hold a debrief now?
+
+Yes, if the team's immediate needs allow it.
+
+A short hot debrief captures concerns, equipment and system problems and emotional reactions while they are fresh.
+
+The leader should first make sure that the patient has been handed over, the room is safe and team members who are needed elsewhere can leave or return later.
+
+### Question 2 — How should the delay in blood products be discussed?
+
+As a process, not as an individual's failure.
+
+A question such as:
+
+> "We expected blood at the bedside earlier. What got in the way?"
+
+invites the team to identify the barrier, whether that was the request, the communication with the blood bank, the porter route or competing tasks.
+
+The leader should also acknowledge the nurse's distress directly and privately, and make sure they have support after the debrief.
+
+### Question 3 — Which issues belong in a hot debrief and which in a cold one?
+
+The hot debrief should identify immediate safety concerns and one or two changes for the next case, such as how blood reaches the bedside.
+
+The decision to take an unstable patient towards CT needs a fuller review of the timeline, the protocol and the decision-making. That belongs in a cold debrief or a morbidity and mortality review, with the records available.
+
+### Question 4 — How should the debrief end?
+
+With actions that have owners.
+
+For example:
+
+- the nurse in charge will raise the delay with the blood bank today;
+- the leader will request a case review for the CT decision;
+- and the team will be told when the review will take place.
+
+A debrief that ends without owners often produces no change.
+
+### Leadership Point
+
+The patient survived, but the case still contained important lessons.
+
+Debriefing is how a team turns a difficult resuscitation into better care for the next patient, while looking after the people who delivered it.
+
+---
+
+## Key Takeaways
+
+*[AUTHOR CHECK: this section was drafted on 15 December 2026 for the author's clinical review. It is not from the author's own text.]*
+
+1. **Debriefing is part of clinical leadership, not an administrative extra.**
+2. **The purpose is to understand what happened and improve, not to find someone to blame.**
+3. **Good outcomes can hide poor processes, and poor outcomes can follow excellent care.**
+4. **A hot debrief should be brief, structured, psychologically safe and actionable.**
+5. **A cold debrief allows detailed review of decisions, records and systems.**
+6. **The leader sets the tone, and showing their own vulnerability makes honesty easier for others.**
+7. **Questions should explore barriers and processes rather than individual fault.**
+8. **A reconstructed timeline turns impressions into specific questions.**
+9. **Every debrief should end with a small number of actions, each with an owner.**
+10. **The wellbeing of the team is part of the debrief.**
+
+### Clinical Pearl
+
+> **The resuscitation ends when the patient leaves the room. The team's learning should not.**
 
 ---
 
