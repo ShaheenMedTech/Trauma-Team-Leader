@@ -162,6 +162,40 @@ The practical question is:
 
 > **"Is the patient stable enough for the next step?"**
 
+### Decide Whether the Patient Is Ready for the Secondary Survey
+
+The secondary survey should begin only when the patient's immediate physiological threats have been addressed sufficiently to allow further assessment.
+
+The Trauma Team Leader should confirm that:
+
+- the airway remains secure;
+- breathing is adequately supported;
+- major haemorrhage is recognised and being managed;
+- circulation is responding appropriately to resuscitation;
+- and there is no immediate indication for life-saving intervention that takes priority over further assessment.
+
+The decision is dynamic.
+
+A patient who was stable enough to undergo a secondary survey may become unstable during the assessment.
+
+If this occurs, the team should stop the secondary survey and return immediately to the primary survey.
+
+### Establish the Clinical Context
+
+Before proceeding, the leader should establish a concise working picture of the patient.
+
+This should integrate:
+
+- mechanism of injury;
+- pre-hospital information;
+- known injuries;
+- physiological trends;
+- interventions already performed;
+- response to treatment;
+- and unresolved concerns.
+
+The purpose is to identify what the team already knows and, more importantly, what remains uncertain.
+
 ### Perform a Structured Head-to-Toe Assessment
 
 The secondary survey should follow a consistent structure so that important injuries are less likely to be overlooked.
@@ -362,6 +396,26 @@ This is not a rigid sequence.
 
 The process should be interrupted whenever the patient's physiology deteriorates or a new immediate threat is identified.
 
+### Perform a Structured Head-to-Toe Assessment
+
+The secondary survey should follow a consistent structure so that important injuries are not overlooked.
+
+The assessment should include:
+
+- head and face;
+- neck;
+- chest;
+- abdomen;
+- pelvis;
+- perineum;
+- back;
+- limbs;
+- and neurological status.
+
+The examination should be adapted to the mechanism of injury and the patient's clinical condition.
+
+Particular attention should be given to findings that may change immediate management.
+
 ### Head and Face
 
 The team should assess for:
@@ -469,6 +523,20 @@ The leader should consider:
 
 A deterioration in neurological status should trigger immediate reassessment rather than simply being documented as another secondary-survey finding.
 
+### AMPLE History
+
+A focused AMPLE history should be obtained when possible.
+
+The team should establish:
+
+- Allergies;
+- Medications;
+- Past medical history and pregnancy where relevant;
+- Last meal;
+- Events and environment surrounding the injury.
+
+Information should be obtained from the patient whenever possible and supplemented by relatives, witnesses, pre-hospital clinicians, and available records.
+
 ### Review the Response to Resuscitation
 
 The response to treatment is an important part of the secondary assessment.
@@ -534,6 +602,16 @@ The team should communicate:
 - and the anticipated next steps.
 
 Transfer should not create a period in which responsibility becomes unclear.
+
+### Practical Mental Model
+
+The secondary survey can be summarised as:
+
+> **Stabilise → Assess → Integrate → Investigate → Reassess → Decide → Definitive Care**
+
+This is not a rigid sequence.
+
+If the patient's physiology deteriorates at any stage, the team should return immediately to the primary survey and treat the new threat.
 
 ---
 

@@ -133,6 +133,43 @@ The leader should avoid becoming absorbed in a single examination finding or pro
 
 The objective is to establish the immediate priorities while ensuring that the team continues parallel assessment and treatment.
 
+### The First Look
+
+When the patient arrives, the leader should obtain an immediate overall impression while the team begins the structured assessment.
+
+The first look should consider:
+
+- appearance and level of consciousness;
+- airway patency and ability to communicate;
+- work of breathing;
+- obvious major haemorrhage;
+- skin colour and peripheral perfusion;
+- and the overall trajectory suggested by the available history and physiology.
+
+A patient who is speaking may have a currently patent airway, but this does not guarantee that the airway will remain adequate.
+
+Similarly, a patient with a currently acceptable blood pressure may still have significant haemorrhage or evolving circulatory compromise.
+
+The first impression should therefore generate hypotheses rather than premature diagnostic closure.
+
+### Identify the Immediate Threats
+
+The team should rapidly identify conditions that can cause death or irreversible deterioration if treatment is delayed.
+
+These may include:
+
+- catastrophic external haemorrhage;
+- airway obstruction;
+- severe respiratory compromise;
+- tension pneumothorax;
+- massive haemothorax;
+- severe traumatic brain injury;
+- and major internal haemorrhage.
+
+The exact threats will depend on the patient's presentation.
+
+The leader should not wait for completion of the entire primary survey before treating an immediately life-threatening problem that has already been recognised.
+
 ### Establish Immediate Priorities
 
 The initial priorities should be based on the combination of:
@@ -152,6 +189,26 @@ A useful question is:
 
 This question should help the team focus on reversible, time-critical pathology without losing sight of the broader assessment.
 
+### Establish a Working Priority List
+
+The leader should maintain a short, dynamic list of the patient's most important active problems.
+
+For example:
+
+1. Airway currently patent but potentially at risk.
+2. Increasing respiratory distress with suspected chest injury.
+3. Suspected haemorrhagic shock.
+4. Possible pelvic injury.
+5. Need for early definitive haemorrhage control.
+
+This list is not a substitute for the primary survey.
+
+It is a leadership tool that helps the team maintain a shared understanding of what matters most at that moment.
+
+The leader should distinguish between problems that require immediate intervention, problems that require active monitoring, and problems that can safely be deferred.
+
+The list should change as new information becomes available.
+
 ### Start Parallel Processing
 
 Once immediate priorities have been established, the team should work on several critical tasks simultaneously.
@@ -169,6 +226,50 @@ The Trauma Team Leader should coordinate these activities rather than personally
 Parallel processing should remain structured.
 
 Each important task should have an identifiable owner, and the leader should know when an update or reassessment is expected.
+
+### Start Assessment and Treatment Together
+
+Once the patient is in the resuscitation room, assessment and treatment should proceed together.
+
+One clinician may assess the airway while another evaluates breathing and another establishes vascular access.
+
+At the same time, the team may obtain monitoring, prepare blood products, control external haemorrhage, administer appropriate interventions, and obtain additional information.
+
+The leader should coordinate these activities around the highest current priorities.
+
+The question is not:
+
+> **"Which step of the checklist are we on?"**
+
+The more useful questions are:
+
+> **"What can kill this patient now?"**
+
+and
+
+> **"What needs to happen next to prevent that outcome?"**
+
+### Assign Ownership of Critical Tasks
+
+A critical task should have a clearly identifiable owner.
+
+Delegation should specify:
+
+- who is responsible;
+- what needs to be done;
+- and, when appropriate, when the leader expects an update or reassessment.
+
+For example:
+
+> **"Sarah, obtain two large-bore IVs, send the trauma bloods, and tell me when access is established."**
+
+This is more reliable than giving a general instruction to the room.
+
+For time-critical tasks, the leader should also make clear what constitutes completion and when the result should be communicated back.
+
+The leader should also avoid unnecessary micromanagement.
+
+Once a competent team member has been assigned a task, the leader should maintain oversight while allowing that clinician to perform the task.
 
 ### Treat Life-Threatening Problems Immediately
 
@@ -225,6 +326,24 @@ Reprioritisation is not a failure of the original plan.
 
 It is an essential part of managing a changing clinical situation.
 
+### Reassess as the Situation Changes
+
+The initial plan should remain provisional.
+
+A change in blood pressure, respiratory effort, oxygenation, mental state, perfusion, or response to treatment may represent a change in the underlying pathology.
+
+When this occurs, the leader should pause long enough to establish what has changed and whether the priority order needs to change with it.
+
+The team should not continue mechanically with the original plan when the patient's physiology is moving in a different direction.
+
+A useful mental model is:
+
+> **Recognise → Prioritise → Delegate → Intervene → Reassess → Reprioritise**
+
+This cycle should continue throughout the early resuscitation.
+
+Reassessment should occur after significant interventions and whenever the patient's physiology, examination, or response differs from what was expected.
+
 ### Anticipate the Next Problem
 
 Even in the first minutes, blood products, advanced airway expertise and operative or interventional teams may need to be prepared before collapse occurs. Anticipation (Chapter 26) converts a reactive resuscitation into a proactive one.
@@ -248,6 +367,28 @@ The key question is:
 > **"What does this patient need next, and what needs to happen now to get them there safely?"**
 
 Definitive care should be planned while resuscitation continues.
+
+### Begin Planning Definitive Care Early
+
+The first minutes should also establish the likely direction of definitive management.
+
+Depending on the patient's injuries and physiology, this may involve:
+
+- operating theatre;
+- interventional radiology;
+- critical care;
+- specialist surgical management;
+- or transfer to another trauma facility.
+
+The leader should avoid allowing diagnostic processes to become an endpoint.
+
+The important question is:
+
+> **"What does this patient need next, and what needs to happen now to get them there safely?"**
+
+Definitive management should be anticipated while resuscitation is ongoing rather than considered only after the initial assessment has been completed.
+
+Early planning does not require diagnostic certainty; it requires recognition of the most likely definitive pathway and timely preparation for it.
 
 ### Maintain a Shared Mental Model
 

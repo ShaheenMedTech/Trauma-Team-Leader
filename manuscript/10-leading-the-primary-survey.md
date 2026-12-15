@@ -714,6 +714,159 @@ The leader needs information, not merely confirmation that a task occurred.
 
 ---
 
+## Common Pitfalls
+
+*[AUTHOR CHECK: this section was drafted on 15 December 2026 for the author's clinical review. It is not from the author's own text.]*
+
+Clinical errors during the primary survey are described in Chapter 3. This section covers the ways in which leadership of the survey fails.
+
+### The Leader Performs Instead of Leading
+
+When the leader steps in to perform a procedure, nobody is left holding the overall picture.
+
+If the leader must perform a procedure, leadership should be handed over explicitly:
+
+> "Dr Ali, you are leading while I place this drain."
+
+### Everyone Acts, Nobody Coordinates
+
+Several competent clinicians working at the same time do not make a coordinated resuscitation.
+
+Without a stated sequence and named owners, tasks are duplicated, missed or performed in the wrong order.
+
+### Fixation on the Most Visible Injury
+
+An obvious deformity, a dramatic wound or an anxious request from one team member can draw the team's attention away from hypoxia or shock.
+
+The leader should keep asking which problem is most likely to kill the patient now.
+
+### Intubating Before the Patient Is Ready
+
+Induction and positive-pressure ventilation in a patient who is hypotensive, hypovolaemic or has an undrained tension pneumothorax can precipitate cardiovascular collapse.
+
+Unless the airway itself cannot wait, the leader should make sure that life-threatening chest problems are treated, circulation is being supported and the team is prepared for peri-intubation deterioration before induction begins (Chapter 11).
+
+### Moving On Without Confirmation
+
+A task that has been requested has not necessarily been done.
+
+The leader should not move the survey forward on the assumption that an instruction was heard, understood and completed.
+
+### Failing to Reassess After an Intervention
+
+Decompression, airway management, haemorrhage control and blood transfusion are not endpoints.
+
+Each should be followed by a stated reassessment of its effect.
+
+### Letting Investigations Stall the Survey
+
+Waiting for a chest radiograph or ultrasound result before treating a compelling clinical picture delays treatment.
+
+Investigations should answer a clinical question, not hold the survey in place.
+
+### Losing Track of Time
+
+Without explicit time points, a team can spend many minutes on one problem without noticing.
+
+The leader should state times aloud and ask for them to be recorded.
+
+---
+
+## Case-Based Discussion
+
+*[AUTHOR CHECK: this section was drafted on 15 December 2026 for the author's clinical review. It is not from the author's own text.]*
+
+### Scenario
+
+Return to the patient described at the start of this chapter.
+
+A 34-year-old restrained driver arrives after a high-speed frontal collision with prolonged extrication.
+
+He is agitated and speaking in short phrases. His respiratory rate is 30/min, SpO₂ is 91% on high-flow oxygen and air entry is reduced on the right. His heart rate is 128/min, blood pressure is 88/54 mmHg and his peripheries are cool. His GCS is 13/15. His right thigh is deformed, and there is blood on the floor beneath him.
+
+Several clinicians have started working at once: the airway doctor is preparing to intubate, the procedure doctor is asking for a chest drain, the nurse is asking for blood, and the orthopaedic clinician is focused on the thigh.
+
+### Question 1 — What should the leader do first?
+
+The leader should take control of the room before adding more instructions.
+
+A short statement of the immediate picture and the order of priorities gives the team one plan:
+
+> "I am leading. This patient is hypoxic and shocked. First, find the source of the blood on the floor. Then the right chest. Hold intubation until I say. Activate the major haemorrhage protocol."
+
+Each task should then be given to a named person.
+
+### Question 2 — What is the `<C>` priority?
+
+The blood beneath the patient must be explained before the team moves on.
+
+If there is catastrophic external haemorrhage, it should be controlled immediately with direct pressure, a haemostatic dressing or a tourniquet as appropriate (Chapter 13).
+
+The deformed thigh may also be hiding substantial closed blood loss. Once the immediate threats have been addressed, alignment and splinting can reduce bleeding and pain (Chapter 17).
+
+### Question 3 — Should intubation go ahead now?
+
+Not yet, if the airway can be maintained.
+
+The patient is speaking, so the airway is currently patent. His agitation may reflect hypoxia, shock or head injury.
+
+Hypoxia, reduced right air entry and hypotension together suggest a tension pneumothorax or a massive haemothorax. The right chest should be decompressed, with a chest drain prepared, and blood should be running before induction.
+
+If intubation is then needed, the airway team should proceed with a plan for peri-intubation collapse, and the leader should be told before induction.
+
+### Question 4 — How should circulation be managed?
+
+The patient has signs of haemorrhagic shock.
+
+The leader should make sure that:
+
+- blood products are given early through the major haemorrhage protocol;
+- tranexamic acid is considered as soon as possible, in line with current guidance and the local protocol (Chapter 13);
+- a pelvic binder is considered, given the high-energy mechanism and shock;
+- and the team searches for the source of bleeding in the chest, abdomen, pelvis, long bones and on the floor.
+
+The surgical and interventional teams should be alerted early, because this patient may need definitive haemorrhage control rather than further investigation.
+
+### Question 5 — What should happen after the chest is decompressed?
+
+The leader should ask for the findings, not only for confirmation that the procedure is done:
+
+> "What is the oxygen saturation now? What is the blood pressure? Has air entry changed?"
+
+If the patient improves, the leader should summarise the new picture and move the survey on.
+
+If the patient does not improve, the leader should treat that as information: the diagnosis may be incomplete, the intervention may not have worked, or there may be a second life-threatening problem.
+
+### Leadership Point
+
+This patient did not need more expertise.
+
+He needed one person to set the order of priorities, give each task an owner, hold back an intervention that could have harmed him, and keep reassessing as the picture changed.
+
+---
+
+## Key Takeaways
+
+*[AUTHOR CHECK: this section was drafted on 15 December 2026 for the author's clinical review. It is not from the author's own text.]*
+
+1. **Performing the primary survey and leading it are different tasks.**
+2. **The leader's first task is to establish control and a single order of priorities.**
+3. **Every survey task should have a named owner and a reported result.**
+4. **Life-threatening problems are treated when they are found, not when the survey is complete.**
+5. **The leader should see the whole room: patient, monitor, team and environment.**
+6. **Fixation on the most visible injury is a leadership failure, not only a clinical one.**
+7. **Induction should wait until life-threatening chest problems are treated and circulation is supported, unless the airway cannot wait.**
+8. **Every major intervention should be followed by a stated reassessment.**
+9. **Failure to improve is information and should prompt a search for another cause.**
+10. **The leader should ask for findings, not only for confirmation that a task was done.**
+11. **Explicit time points keep the team aware of how long the survey is taking.**
+
+### Clinical Pearl
+
+> **A team can perform every task correctly and still fail the patient. The leader's job is to make sure the right tasks happen in the right order, and that everyone knows what the plan is.**
+
+---
+
 ## References
 
 1. American College of Surgeons Committee on Trauma. *Advanced Trauma Life Support (ATLS®) Student Course Manual*. 11th ed. Chicago, IL: American College of Surgeons; 2025.
